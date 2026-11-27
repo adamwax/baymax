@@ -7042,7 +7042,7 @@
     "carbs": 351,
     "fat": 102,
     "meals": [],
-    "method": "reported-as-eaten. DAY OPEN.",
+    "method": "reported-as-eaten. Thanksgiving estimated from photos; thigh skin not counted.",
     "deviations": [
       {
         "desc": "14:34 Fage bowl (honey, granola, grapes) per the plan: 200g Fage BestSelf 0% lactose-free plain Greek yogurt + 20g Honey + 30g Cascadian Farm No Added Sugar Blueberry Vanilla Granola + 120g Blackberries.",
@@ -7142,6 +7142,48 @@
         "protein": 20,
         "carbs": 14,
         "fat": 3
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "date": "2026-11-27",
+    "kcal": 339,
+    "protein": 29,
+    "carbs": 50,
+    "fat": 5,
+    "meals": [],
+    "method": "reported-as-eaten. DAY OPEN.",
+    "deviations": [
+      {
+        "desc": "11:00 Fage bowl (honey, granola, grapes) per the plan: 250g Fage BestSelf 0% lactose-free plain Greek yogurt + 20g Honey + 30g Cascadian Farm No Added Sugar Blueberry Vanilla Granola + 60g Strawberries. Time ASSUMED (woke 10:30). No eggs reported.",
+        "at": "2026-11-27T11:00",
+        "items": [
+          {
+            "food": "fage-bestself-0",
+            "g": 250,
+            "at": "2026-11-27T11:00"
+          },
+          {
+            "food": "honey",
+            "g": 20,
+            "at": "2026-11-27T11:00"
+          },
+          {
+            "food": "granola-cascadian-blueberry",
+            "g": 30,
+            "at": "2026-11-27T11:00"
+          },
+          {
+            "food": "strawberries",
+            "g": 60,
+            "at": "2026-11-27T11:00"
+          }
+        ],
+        "kcal": 339,
+        "protein": 29,
+        "carbs": 50,
+        "fat": 5
       }
     ],
     "notes": ""
