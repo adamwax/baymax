@@ -1889,6 +1889,18 @@
       "g": 363,
       "to": "fridge",
       "source": "chat"
+    },
+    {
+      "id": "k193",
+      "at": "2026-11-26T22:03",
+      "type": "count",
+      "food": "chicken-thigh",
+      "g": 460,
+      "where": "fridge",
+      "thawedOn": "2026-11-26",
+      "est": true,
+      "source": "photo-2026-11-26",
+      "note": "Empire Kosher thighs WITH BACK, bone-in skin-on, 1.72 lb (780g) pack, 2 pieces; label use-by Nov 19, frozen before then. g = est. edible meat (~60% of pack)"
     }
   ],
   "legacy": [
