@@ -4239,6 +4239,31 @@
           "gcal": "06i1h2dqhio9sj2f0j4fij4on0"
         },
         {
+          "slot": "late-snack",
+          "meal": "nj-buffalo-chicken-rice",
+          "items": [
+            {
+              "food": "ready-rice-jasmine",
+              "g": 241
+            },
+            {
+              "food": "broccoli-frozen",
+              "g": 100
+            },
+            {
+              "food": "franks-redhot",
+              "g": 15
+            },
+            {
+              "food": "chicken-thigh",
+              "g": 200
+            }
+          ],
+          "time": "22:35",
+          "status": "planned",
+          "gcal": "i7n925d55n2e9bjqgi1lbdh55s"
+        },
+        {
           "slot": "nightcap",
           "meal": "nj-fage-bowl",
           "items": [
@@ -4263,34 +4288,9 @@
               "g": 296
             }
           ],
-          "time": "22:30",
+          "time": "23:30",
           "status": "planned",
           "gcal": "i0lmbi6tvsor3cs0t5c6q2oa3k"
-        },
-        {
-          "slot": "late-snack",
-          "meal": "nj-buffalo-chicken-rice",
-          "items": [
-            {
-              "food": "chicken-breast-raw",
-              "g": 200
-            },
-            {
-              "food": "ready-rice-jasmine",
-              "g": 241
-            },
-            {
-              "food": "broccoli-frozen",
-              "g": 100
-            },
-            {
-              "food": "franks-redhot",
-              "g": 15
-            }
-          ],
-          "time": "23:20",
-          "status": "planned",
-          "gcal": "i7n925d55n2e9bjqgi1lbdh55s"
         }
       ]
     },
@@ -4469,10 +4469,6 @@
           "status": "planned",
           "items": [
             {
-              "food": "chicken-breast-raw",
-              "g": 270
-            },
-            {
               "food": "ready-rice-jasmine",
               "g": 241
             },
@@ -4483,6 +4479,10 @@
             {
               "food": "franks-redhot",
               "g": 15
+            },
+            {
+              "food": "chicken-thigh",
+              "g": 270
             }
           ],
           "gcal": "n8p10hulor8bmsmn4s704hq2uk"
@@ -4611,16 +4611,16 @@
           "meal": "nj-salsa-chicken-bowl",
           "items": [
             {
-              "food": "chicken-breast-raw",
-              "g": 270
-            },
-            {
               "food": "pasta-dry",
               "g": 70
             },
             {
               "food": "marinara-raos",
               "g": 100
+            },
+            {
+              "food": "chicken-thigh",
+              "g": 270
             }
           ],
           "time": "19:15",
