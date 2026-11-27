@@ -7037,10 +7037,10 @@
   },
   {
     "date": "2026-11-26",
-    "kcal": 344,
-    "protein": 25,
-    "carbs": 55,
-    "fat": 5,
+    "kcal": 2024,
+    "protein": 98,
+    "carbs": 259,
+    "fat": 69,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -7073,6 +7073,30 @@
         "protein": 25,
         "carbs": 55,
         "fat": 5
+      },
+      {
+        "desc": "~16:00 Thanksgiving starter (time ASSUMED from the 4 PM start): butternut squash soup, ~1 cup with fried leek garnish (~180 kcal, cream/butter amount unknown) + 1 cheese straw (~8g, ~40 kcal). ESTIMATE from photos.",
+        "at": "2026-11-26T16:00",
+        "kcal": 220,
+        "protein": 4,
+        "carbs": 25,
+        "fat": 12
+      },
+      {
+        "desc": "~16:30 Thanksgiving plate (time ASSUMED): roast turkey breast with a little skin ~170g + gravy ~40g (~340 kcal, 51P), mashed potatoes ~200g (~230), candied sweet potato rounds ~150g (~200), corn pudding ~100g (~180), cranberry-orange relish ~70g (~110). ESTIMATE from photo; butter/cream amounts unknown.",
+        "at": "2026-11-26T16:30",
+        "kcal": 1060,
+        "protein": 62,
+        "carbs": 127,
+        "fat": 34
+      },
+      {
+        "desc": "~18:00 Homemade pumpkin pie, 1 large slice (~1/8 of a deep pie, crust + custard). ESTIMATE from photo; recipe not known (host's special style, name not remembered). Time ASSUMED.",
+        "at": "2026-11-26T18:00",
+        "kcal": 400,
+        "protein": 7,
+        "carbs": 52,
+        "fat": 18
       }
     ],
     "notes": ""
