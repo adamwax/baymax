@@ -4243,10 +4243,6 @@
           "meal": "nj-buffalo-chicken-rice",
           "items": [
             {
-              "food": "ready-rice-jasmine",
-              "g": 241
-            },
-            {
               "food": "broccoli-frozen",
               "g": 100
             },
@@ -4256,7 +4252,7 @@
             },
             {
               "food": "chicken-thigh",
-              "g": 200
+              "g": 300
             }
           ],
           "time": "22:50",
@@ -4482,7 +4478,11 @@
             },
             {
               "food": "chicken-thigh",
-              "g": 260
+              "g": 150
+            },
+            {
+              "food": "egg",
+              "g": 150
             }
           ],
           "gcal": "n8p10hulor8bmsmn4s704hq2uk"
