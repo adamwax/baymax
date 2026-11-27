@@ -4253,6 +4253,10 @@
             {
               "food": "chicken-thigh",
               "g": 300
+            },
+            {
+              "food": "ready-rice-jasmine",
+              "g": 241
             }
           ],
           "time": "22:50",
@@ -4263,22 +4267,6 @@
           "slot": "nightcap",
           "meal": "nj-fage-bowl",
           "items": [
-            {
-              "food": "honey",
-              "g": 20
-            },
-            {
-              "food": "granola-cascadian-blueberry",
-              "g": 30
-            },
-            {
-              "food": "grapes",
-              "g": 100
-            },
-            {
-              "food": "fage-bestself-0",
-              "g": 200
-            },
             {
               "food": "chobani-20g-strawberry",
               "g": 296
