@@ -7037,10 +7037,10 @@
   },
   {
     "date": "2026-11-26",
-    "kcal": 2024,
-    "protein": 98,
-    "carbs": 259,
-    "fat": 69,
+    "kcal": 3048,
+    "protein": 184,
+    "carbs": 351,
+    "fat": 102,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -7097,6 +7097,51 @@
         "protein": 7,
         "carbs": 52,
         "fat": 18
+      },
+      {
+        "desc": "23:05 Buffalo chicken, rice + broccoli per the plan: 100g Broccoli florets, frozen (Bowl & Basket) + 15g Frank's RedHot Original + 300g Chicken thigh, boneless skinless, raw + 241g Ben's Original Ready Rice Jasmine (microwave pouch, 8.5 oz). Bone-in skin-on Empire thighs; meat ESTIMATED off the bone, skin eaten (the registry entry is skinless, so fat runs low). Broccoli and sauce assumed as planned.",
+        "at": "2026-11-26T23:05",
+        "items": [
+          {
+            "food": "broccoli-frozen",
+            "g": 100,
+            "at": "2026-11-26T23:05"
+          },
+          {
+            "food": "franks-redhot",
+            "g": 15,
+            "at": "2026-11-26T23:05"
+          },
+          {
+            "food": "chicken-thigh",
+            "g": 300,
+            "at": "2026-11-26T23:05"
+          },
+          {
+            "food": "ready-rice-jasmine",
+            "g": 241,
+            "at": "2026-11-26T23:05"
+          }
+        ],
+        "kcal": 854,
+        "protein": 66,
+        "carbs": 78,
+        "fat": 30
+      },
+      {
+        "desc": "23:30 Fage bowl (honey, granola, grapes) per the plan: 296g Chobani 20g Protein drink, Strawberries & Cream (10 fl oz).",
+        "at": "2026-11-26T23:30",
+        "items": [
+          {
+            "food": "chobani-20g-strawberry",
+            "g": 296,
+            "at": "2026-11-26T23:30"
+          }
+        ],
+        "kcal": 170,
+        "protein": 20,
+        "carbs": 14,
+        "fat": 3
       }
     ],
     "notes": ""
