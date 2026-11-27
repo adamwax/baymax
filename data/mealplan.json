@@ -4237,6 +4237,60 @@
           "status": "planned",
           "items": [],
           "gcal": "06i1h2dqhio9sj2f0j4fij4on0"
+        },
+        {
+          "slot": "nightcap",
+          "meal": "nj-fage-bowl",
+          "items": [
+            {
+              "food": "honey",
+              "g": 20
+            },
+            {
+              "food": "granola-cascadian-blueberry",
+              "g": 30
+            },
+            {
+              "food": "grapes",
+              "g": 100
+            },
+            {
+              "food": "fage-bestself-0",
+              "g": 200
+            },
+            {
+              "food": "chobani-20g-strawberry",
+              "g": 296
+            }
+          ],
+          "time": "22:30",
+          "status": "planned",
+          "gcal": "i0lmbi6tvsor3cs0t5c6q2oa3k"
+        },
+        {
+          "slot": "late-snack",
+          "meal": "nj-buffalo-chicken-rice",
+          "items": [
+            {
+              "food": "chicken-breast-raw",
+              "g": 200
+            },
+            {
+              "food": "ready-rice-jasmine",
+              "g": 241
+            },
+            {
+              "food": "broccoli-frozen",
+              "g": 100
+            },
+            {
+              "food": "franks-redhot",
+              "g": 15
+            }
+          ],
+          "time": "23:20",
+          "status": "planned",
+          "gcal": "i7n925d55n2e9bjqgi1lbdh55s"
         }
       ]
     },
