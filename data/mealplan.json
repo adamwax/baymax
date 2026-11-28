@@ -4421,7 +4421,7 @@
           "slot": "breakfast",
           "meal": "nj-fage-bowl",
           "time": "09:30",
-          "status": "planned",
+          "status": "eaten",
           "items": [
             {
               "food": "fage-bestself-0",

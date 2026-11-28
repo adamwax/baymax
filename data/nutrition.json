@@ -7271,5 +7271,32 @@
       }
     ],
     "notes": ""
+  },
+  {
+    "date": "2026-11-28",
+    "kcal": 120,
+    "protein": 13,
+    "carbs": 6,
+    "fat": 5,
+    "meals": [],
+    "method": "reported-as-eaten. DAY OPEN.",
+    "deviations": [
+      {
+        "desc": "12:00 Fage bowl (honey, granola, grapes) per the plan: 240g Fairlife ultra-filtered milk 2%. Glass of Fairlife replaced the Fage bowl.",
+        "at": "2026-11-28T12:00",
+        "items": [
+          {
+            "food": "fairlife-milk-2",
+            "g": 240,
+            "at": "2026-11-28T12:00"
+          }
+        ],
+        "kcal": 120,
+        "protein": 13,
+        "carbs": 6,
+        "fat": 5
+      }
+    ],
+    "notes": ""
   }
 ]
