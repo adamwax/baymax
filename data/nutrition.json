@@ -7148,12 +7148,12 @@
   },
   {
     "date": "2026-11-27",
-    "kcal": 1604,
-    "protein": 103,
-    "carbs": 136,
-    "fat": 71,
+    "kcal": 2779,
+    "protein": 157,
+    "carbs": 199,
+    "fat": 107,
     "meals": [],
-    "method": "reported-as-eaten. DAY OPEN.",
+    "method": "reported-as-eaten. Party food + drinks estimated; lunch dressing and CFA sauces not reported.",
     "deviations": [
       {
         "desc": "11:00 Fage bowl (honey, granola, grapes) per the plan: 200g Fage BestSelf 0% lactose-free plain Greek yogurt + 20g Honey + 30g Cascadian Farm No Added Sugar Blueberry Vanilla Granola + 60g Strawberries. Time ASSUMED (woke 10:30). No eggs reported.",
@@ -7212,6 +7212,38 @@
         "protein": 8,
         "carbs": 16,
         "fat": 8
+      },
+      {
+        "desc": "~21:30 Chick-fil-A nuggets, ~12 count, at a party (\"definitely like 12\"). CFA published 12-ct: 380 kcal/40P/16C/17F. Fried in refined peanut oil. Sauces not reported. Time ASSUMED.",
+        "at": "2026-11-27T21:30",
+        "kcal": 380,
+        "protein": 40,
+        "carbs": 16,
+        "fat": 17
+      },
+      {
+        "desc": "~21:30 Chick-fil-A mac & cheese, 1 large party serving spoon (~3/4 cup). ESTIMATE scaled from CFA's small/medium published values. Time ASSUMED.",
+        "at": "2026-11-27T21:30",
+        "kcal": 300,
+        "protein": 13,
+        "carbs": 19,
+        "fat": 19
+      },
+      {
+        "desc": "~22:00 BeatBox, 1 box. Size not reported; ASSUMED the standard 500 mL at 11.1% ABV (~44g alcohol ≈ 310 kcal) plus ~25g sugar. ESTIMATE; kcal mostly from alcohol, not in the macros.",
+        "at": "2026-11-27T22:00",
+        "kcal": 400,
+        "protein": 0,
+        "carbs": 25,
+        "fat": 0
+      },
+      {
+        "desc": "~23:00 Michelob Ultra, 12 oz (\"maybe a Michelob Ultra or something\"). Published 95 kcal/0.6P/2.6C; kcal mostly from alcohol. Brand uncertain.",
+        "at": "2026-11-27T23:00",
+        "kcal": 95,
+        "protein": 1,
+        "carbs": 3,
+        "fat": 0
       }
     ],
     "notes": ""
