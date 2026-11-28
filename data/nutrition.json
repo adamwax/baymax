@@ -7274,10 +7274,10 @@
   },
   {
     "date": "2026-11-28",
-    "kcal": 120,
-    "protein": 13,
-    "carbs": 6,
-    "fat": 5,
+    "kcal": 970,
+    "protein": 81,
+    "carbs": 36,
+    "fat": 55,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -7295,6 +7295,21 @@
         "protein": 13,
         "carbs": 6,
         "fat": 5
+      },
+      {
+        "desc": "~13:45 Pre-lift lunch: Mom's homemade brisket ~150g cooked (ESTIMATE ~250 kcal/28P/15F per 100g; trim/sauce unknown) + Bob Evans Original mashed potatoes ~200g (~225 kcal/4P/29C/11F) + last Empire chicken thigh, skin-on, ~150g meat off the bone (~250 kcal/22P/17F). Portions ASSUMED as instructed (weights not reported). Creatine, D3 and a caffeine pill taken with it.",
+        "at": "2026-11-28T13:45",
+        "items": [
+          {
+            "food": "chicken-thigh",
+            "g": 160,
+            "at": "2026-11-28T13:45"
+          }
+        ],
+        "kcal": 850,
+        "protein": 68,
+        "carbs": 30,
+        "fat": 50
       }
     ],
     "notes": ""
