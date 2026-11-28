@@ -7148,10 +7148,10 @@
   },
   {
     "date": "2026-11-27",
-    "kcal": 1434,
-    "protein": 95,
-    "carbs": 120,
-    "fat": 63,
+    "kcal": 1604,
+    "protein": 103,
+    "carbs": 136,
+    "fat": 71,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -7204,6 +7204,14 @@
         "protein": 71,
         "carbs": 72,
         "fat": 58
+      },
+      {
+        "desc": "~20:00 Clio strawberry Greek yogurt bar, 1 bar. Retailer listing 170 kcal; label not read. Listings say made on a line that processes peanuts and tree nuts.",
+        "at": "2026-11-27T20:00",
+        "kcal": 170,
+        "protein": 8,
+        "carbs": 16,
+        "fat": 8
       }
     ],
     "notes": ""
