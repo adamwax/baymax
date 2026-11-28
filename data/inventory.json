@@ -1911,6 +1911,16 @@
       "where": "pantry",
       "source": "chat",
       "note": "Adam: no oats at the NJ house"
+    },
+    {
+      "id": "k195",
+      "at": "2026-11-28T11:54",
+      "type": "count",
+      "food": "franks-redhot",
+      "g": 0,
+      "where": "fridge",
+      "source": "chat",
+      "note": "Adam: no Frank's here"
     }
   ],
   "legacy": [
