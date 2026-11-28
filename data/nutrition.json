@@ -7148,12 +7148,12 @@
   },
   {
     "date": "2026-11-27",
-    "kcal": 2779,
-    "protein": 157,
-    "carbs": 199,
-    "fat": 107,
+    "kcal": 3354,
+    "protein": 187,
+    "carbs": 250,
+    "fat": 138,
     "meals": [],
-    "method": "reported-as-eaten. Party food + drinks estimated; lunch dressing and CFA sauces not reported.",
+    "method": "reported-as-eaten. Party food + drinks estimated; sauce type/count assumed.",
     "deviations": [
       {
         "desc": "11:00 Fage bowl (honey, granola, grapes) per the plan: 200g Fage BestSelf 0% lactose-free plain Greek yogurt + 20g Honey + 30g Cascadian Farm No Added Sugar Blueberry Vanilla Granola + 60g Strawberries. Time ASSUMED (woke 10:30). No eggs reported.",
@@ -7186,7 +7186,7 @@
         "fat": 5
       },
       {
-        "desc": "14:20 Beef rice bowl + salsa per the plan: 346g Ground beef 85/15, raw + 241g Ben's Original Ready Rice Jasmine (microwave pouch, 8.5 oz). Leftover cooked beef: the other 2/3 of Tuesday's 80/20 tray (Tue's 1/3 was logged as 173g), strained, logged as 85/15. Dressing TBD.",
+        "desc": "14:20 Beef rice bowl + salsa per the plan: 346g Ground beef 85/15, raw + 241g Ben's Original Ready Rice Jasmine (microwave pouch, 8.5 oz). Leftover cooked beef: the other 2/3 of Tuesday's 80/20 tray (Tue's 1/3 was logged as 173g), strained, logged as 85/15. Plus a small amount of teriyaki (separate entry).",
         "at": "2026-11-27T14:20",
         "items": [
           {
@@ -7244,6 +7244,30 @@
         "protein": 1,
         "carbs": 3,
         "fat": 0
+      },
+      {
+        "desc": "14:20 Teriyaki sauce on the beef + rice, \"a small amount\": ASSUMED ~1 tbsp (bottled teriyaki ~15 kcal/1P/3C per tbsp). Brand not reported.",
+        "at": "2026-11-27T14:20",
+        "kcal": 15,
+        "protein": 1,
+        "carbs": 3,
+        "fat": 0
+      },
+      {
+        "desc": "~21:30 Chick-fil-A chicken sandwich (classic), at the party. CFA published 420 kcal/29P/41C/18F. Fried in refined peanut oil.",
+        "at": "2026-11-27T21:30",
+        "kcal": 420,
+        "protein": 29,
+        "carbs": 41,
+        "fat": 18
+      },
+      {
+        "desc": "~21:30 Chick-fil-A sauce with the nuggets, \"definitely had some\": ASSUMED 1 packet of Chick-fil-A Sauce (140 kcal/0P/7C/13F). Type and count not reported.",
+        "at": "2026-11-27T21:30",
+        "kcal": 140,
+        "protein": 0,
+        "carbs": 7,
+        "fat": 13
       }
     ],
     "notes": ""
