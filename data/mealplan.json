@@ -4361,7 +4361,7 @@
           "slot": "dinner",
           "meal": "nj-lamb-chops-rice",
           "time": "18:00",
-          "status": "planned",
+          "status": "skipped",
           "items": [
             {
               "food": "lamb-shoulder-chop",
@@ -4498,25 +4498,25 @@
         },
         {
           "slot": "dinner",
-          "meal": "nj-bolognese-80",
+          "meal": "nj-lamb-chops-rice",
           "time": "17:30",
           "status": "planned",
           "items": [
             {
-              "food": "ground-beef-85",
-              "g": 173
+              "food": "lamb-shoulder-chop",
+              "g": 363
             },
             {
-              "food": "pasta-dry",
-              "g": 100
-            },
-            {
-              "food": "marinara-raos",
-              "g": 150
+              "food": "ready-rice-jasmine",
+              "g": 241
             },
             {
               "food": "broccoli-frozen",
               "g": 100
+            },
+            {
+              "food": "lettuce",
+              "g": 60
             }
           ],
           "gcal": "2r0v5pveajo9redgkfs8qd0n9c"
