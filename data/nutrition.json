@@ -7363,28 +7363,28 @@
   },
   {
     "date": "2026-11-29",
-    "kcal": 1250,
-    "protein": 70,
-    "carbs": 104,
-    "fat": 58,
+    "kcal": 1220,
+    "protein": 66,
+    "carbs": 100,
+    "fat": 60,
     "meals": [],
-    "method": "reported-as-eaten. Restaurant sandwich estimated from a photo.",
+    "method": "reported-as-eaten. Restaurant sandwich estimated from photo + published menu ingredients.",
     "deviations": [
       {
-        "desc": "12:00 Half of a Marino's \"Becky\" (breaded chicken cutlet, tomato, arugula, cured ham/prosciutto, white spread + green spread, seeded Italian roll), from photo. Whole sandwich ESTIMATE ~1250 kcal/70P/105C/58F (roll ~450, cutlet ~200g cooked ~450, ham ~30g, spreads ~2 tbsp); recipe and cheese not confirmed. Green spread may be pesto: ask Marino's whether it has pine nuts or walnuts.",
+        "desc": "12:00 Half of a Marino's of Mullica Hill \"The Becky\". Menu (Toast): fresh chicken cutlet, lemon herb vinaigrette, fresh mozzarella, baby arugula, tomato & mayo on crusty Italian bread. Whole sandwich ESTIMATE ~1220 kcal/66P/100C/60F (roll ~450, breaded cutlet ~200g cooked ~450/45P, fresh mozz ~60g 170/13P, mayo ~1 tbsp 90, vinaigrette ~1 tbsp 60). Green spread was the herb vinaigrette, not pesto; no nuts listed on the menu.",
         "at": "2026-11-29T12:00",
-        "kcal": 625,
-        "protein": 35,
-        "carbs": 52,
-        "fat": 29
+        "kcal": 610,
+        "protein": 33,
+        "carbs": 50,
+        "fat": 30
       },
       {
-        "desc": "15:00 Second half of the Marino's Becky (see 12:00 entry for the estimate).",
+        "desc": "15:00 Second half of the Marino's Becky (see 12:00 entry for the menu and estimate).",
         "at": "2026-11-29T15:00",
-        "kcal": 625,
-        "protein": 35,
-        "carbs": 52,
-        "fat": 29
+        "kcal": 610,
+        "protein": 33,
+        "carbs": 50,
+        "fat": 30
       }
     ],
     "notes": ""
