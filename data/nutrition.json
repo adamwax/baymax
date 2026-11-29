@@ -7274,10 +7274,10 @@
   },
   {
     "date": "2026-11-28",
-    "kcal": 1980,
-    "protein": 111,
-    "carbs": 158,
-    "fat": 101,
+    "kcal": 2320,
+    "protein": 139,
+    "carbs": 188,
+    "fat": 112,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -7334,6 +7334,29 @@
         "protein": 28,
         "carbs": 78,
         "fat": 42
+      },
+      {
+        "desc": "23:45 Ad-hoc: 296g Chobani 20g Protein drink, Strawberries & Cream (10 fl oz). Chobani drink only (+ Clio, separate entry).",
+        "at": "2026-11-28T23:45",
+        "items": [
+          {
+            "food": "chobani-20g-strawberry",
+            "g": 296,
+            "at": "2026-11-28T23:45"
+          }
+        ],
+        "kcal": 170,
+        "protein": 20,
+        "carbs": 14,
+        "fat": 3
+      },
+      {
+        "desc": "23:45 Clio strawberry Greek yogurt bar, 1 bar (the last one). Retailer listing 170 kcal; label not read.",
+        "at": "2026-11-28T23:45",
+        "kcal": 170,
+        "protein": 8,
+        "carbs": 16,
+        "fat": 8
       }
     ],
     "notes": ""
