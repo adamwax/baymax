@@ -7274,10 +7274,10 @@
   },
   {
     "date": "2026-11-28",
-    "kcal": 720,
-    "protein": 59,
-    "carbs": 36,
-    "fat": 38,
+    "kcal": 1980,
+    "protein": 111,
+    "carbs": 158,
+    "fat": 101,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -7303,6 +7303,37 @@
         "protein": 46,
         "carbs": 30,
         "fat": 33
+      },
+      {
+        "desc": "~16:15 Post-lift Fairlife 2%, 240g (replaced the planned Fage bowl + Chobani). Time ASSUMED.",
+        "at": "2026-11-28T16:15",
+        "items": [
+          {
+            "food": "fairlife-milk-2",
+            "g": 240,
+            "at": "2026-11-28T16:15"
+          }
+        ],
+        "kcal": 120,
+        "protein": 13,
+        "carbs": 6,
+        "fat": 5
+      },
+      {
+        "desc": "~19:00 Viral baked feta pasta, ~200g as served (pasta + feta + cherry tomatoes + olive oil). ESTIMATE ~170 kcal/100g; recipe/oil amount not reported. Time ASSUMED.",
+        "at": "2026-11-28T19:00",
+        "kcal": 340,
+        "protein": 11,
+        "carbs": 38,
+        "fat": 16
+      },
+      {
+        "desc": "~22:00 McDonald's McChicken x2. Published 400 kcal/14P/39C/21F each. Time ASSUMED.",
+        "at": "2026-11-28T22:00",
+        "kcal": 800,
+        "protein": 28,
+        "carbs": 78,
+        "fat": 42
       }
     ],
     "notes": ""

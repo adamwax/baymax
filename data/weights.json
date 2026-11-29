@@ -13911,6 +13911,80 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-11-28",
+      "type": "upper",
+      "gym": "la fitness glassboro",
+      "notes": "Upper B (volume), first session of it. ~3:00 PM, first lift since the 11/25 sick day; planned 2 sets/exercise at RPE 7-8 but did 3 on several. Incline fly not done (or not recorded). Pre-lift: 150g brisket + 200g mashed ~1:45, caffeine pill, 20-min nap.",
+      "exercises": [
+        {
+          "name": "Incline DB Press",
+          "sets": [
+            {
+              "lb": 50,
+              "perSide": true,
+              "reps": [
+                10,
+                10,
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Chest-Supported Row",
+          "sets": [
+            {
+              "lb": 160,
+              "reps": [
+                10,
+                10,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "name": "DB Lateral Raise",
+          "sets": [
+            {
+              "lb": 25,
+              "perSide": true,
+              "reps": [
+                12,
+                12,
+                11
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Unilateral DB Curl",
+          "sets": [
+            {
+              "lb": 30,
+              "perSide": true,
+              "reps": [
+                11,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "name": "EZ Bar Skull Crusher",
+          "sets": [
+            {
+              "lb": 50,
+              "reps": [
+                12
+              ]
+            }
+          ],
+          "notes": "Second set not recorded."
+        }
+      ]
     }
   ]
 }
