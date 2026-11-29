@@ -1493,5 +1493,250 @@
       }
     ],
     "notes": "One WHOLE tray (~0.8 lb, bone-in). Sear 4-5 min a side, slice off the bone over pasta (DRY weight) in Rao's."
+  },
+  {
+    "id": "nj-egg-rice-breakfast",
+    "name": "Egg scramble + rice + Fairlife",
+    "items": [
+      {
+        "food": "egg",
+        "g": 150
+      },
+      {
+        "food": "ready-rice-jasmine",
+        "g": 120
+      },
+      {
+        "food": "salsa-tostitos-mild",
+        "g": 40
+      },
+      {
+        "food": "fairlife-milk-2",
+        "g": 250
+      }
+    ],
+    "notes": "3 eggs scrambled, half a Ready Rice pouch, salsa on top. Glass of Fairlife."
+  },
+  {
+    "id": "chobani-drink-snack",
+    "name": "Chobani 20g protein drink",
+    "items": [
+      {
+        "food": "chobani-20g-strawberry",
+        "count": 1
+      }
+    ],
+    "notes": "Grab-and-go for the car."
+  },
+  {
+    "id": "nj-fage-bowl-bs",
+    "name": "Fage bowl (honey, granola, grapes)",
+    "items": [
+      {
+        "food": "fage-bestself-0",
+        "g": 250
+      },
+      {
+        "food": "honey",
+        "g": 20
+      },
+      {
+        "food": "granola-cascadian-blueberry",
+        "g": 30
+      },
+      {
+        "food": "grapes",
+        "g": 80
+      }
+    ]
+  },
+  {
+    "id": "nj-fage-nightcap-bs",
+    "name": "Fage + honey + grapes nightcap",
+    "items": [
+      {
+        "food": "fage-bestself-0",
+        "g": 200
+      },
+      {
+        "food": "honey",
+        "g": 15
+      },
+      {
+        "food": "grapes",
+        "g": 80
+      }
+    ]
+  },
+  {
+    "id": "nj-teriyaki-chicken-rice",
+    "name": "Teriyaki chicken, rice + broccoli",
+    "slot": "main",
+    "meat": "chicken",
+    "items": [
+      {
+        "food": "chicken-breast-raw",
+        "g": 250
+      },
+      {
+        "food": "white-rice-dry",
+        "g": 80
+      },
+      {
+        "food": "broccoli-frozen",
+        "g": 100
+      },
+      {
+        "food": "teriyaki-kikkoman",
+        "g": 40
+      }
+    ],
+    "notes": "Chicken RAW weight. Cube, sear 6-8 min, toss in teriyaki for the last minute. Rice weighed dry (batch-cooked). Broccoli microwaved from frozen."
+  },
+  {
+    "id": "nj-salsa-chicken-rice",
+    "name": "Salsa chicken, rice + broccoli",
+    "slot": "main",
+    "meat": "chicken",
+    "items": [
+      {
+        "food": "chicken-breast-raw",
+        "g": 250
+      },
+      {
+        "food": "white-rice-dry",
+        "g": 80
+      },
+      {
+        "food": "broccoli-frozen",
+        "g": 100
+      },
+      {
+        "food": "salsa-tostitos-mild",
+        "g": 50
+      }
+    ],
+    "notes": "Chicken RAW weight. Season, sear or bake, slice over rice; salsa on top."
+  },
+  {
+    "id": "nj-buffalo-chicken-rice-cut",
+    "name": "Buffalo chicken, rice + broccoli",
+    "slot": "main",
+    "meat": "chicken",
+    "items": [
+      {
+        "food": "chicken-breast-raw",
+        "g": 250
+      },
+      {
+        "food": "white-rice-dry",
+        "g": 80
+      },
+      {
+        "food": "broccoli-frozen",
+        "g": 100
+      },
+      {
+        "food": "franks-redhot",
+        "g": 20
+      }
+    ],
+    "notes": "Chicken RAW weight. Sear, toss in Frank's off the heat."
+  },
+  {
+    "id": "nj-bolognese-cut",
+    "name": "Beef bolognese + broccoli",
+    "slot": "main",
+    "meat": "beef",
+    "items": [
+      {
+        "food": "ground-beef-85",
+        "g": 150
+      },
+      {
+        "food": "pasta-dry",
+        "g": 60
+      },
+      {
+        "food": "marinara-raos",
+        "g": 100
+      },
+      {
+        "food": "broccoli-frozen",
+        "g": 100
+      }
+    ],
+    "notes": "Beef RAW weight. Brown, drain the fat, simmer in Rao's. Pasta weighed dry."
+  },
+  {
+    "id": "nj-beef-rice-bowl-cut",
+    "name": "Beef rice bowl + salsa",
+    "slot": "main",
+    "meat": "beef",
+    "items": [
+      {
+        "food": "ground-beef-85",
+        "g": 150
+      },
+      {
+        "food": "white-rice-dry",
+        "g": 65
+      },
+      {
+        "food": "broccoli-frozen",
+        "g": 100
+      },
+      {
+        "food": "salsa-tostitos-mild",
+        "g": 40
+      }
+    ],
+    "notes": "Beef RAW weight. Brown and drain. Rice weighed dry."
+  },
+  {
+    "id": "nj-lamb-rice-cut",
+    "name": "Lamb chop, rice + broccoli",
+    "slot": "main",
+    "meat": "lamb",
+    "items": [
+      {
+        "food": "lamb-shoulder-chop",
+        "g": 181
+      },
+      {
+        "food": "white-rice-dry",
+        "g": 70
+      },
+      {
+        "food": "broccoli-frozen",
+        "g": 100
+      }
+    ],
+    "notes": "Half a tray (one chop or so). Salt, pepper, sear 4 min a side to 140F, rest 5 min."
+  },
+  {
+    "id": "nj-lamb-pasta-cut",
+    "name": "Lamb chop + Rao's pasta",
+    "slot": "main",
+    "meat": "lamb",
+    "items": [
+      {
+        "food": "lamb-shoulder-chop",
+        "g": 181
+      },
+      {
+        "food": "pasta-dry",
+        "g": 60
+      },
+      {
+        "food": "marinara-raos",
+        "g": 100
+      },
+      {
+        "food": "broccoli-frozen",
+        "g": 100
+      }
+    ],
+    "notes": "The other half of the tray. Sear, slice off the bone over the pasta."
   }
 ]

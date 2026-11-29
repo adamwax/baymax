@@ -101,6 +101,11 @@
       "id": "2750656",
       "g": 1823,
       "name": "Kirkland Signature Organic Ground Beef, 1.34 lbs, 3-count"
+    },
+    "shoprite": {
+      "sku": "00200502000007",
+      "g": 567,
+      "name": "Freshly Ground Beef 85/15, ~1.25 lb pack"
     }
   },
   {
@@ -1961,7 +1966,12 @@
     "shelfLife": {
       "pantryDays": 120
     },
-    "notes": "macros est from the category; confirm the panel on the bag. Ingredients have no nuts but include coconut oil (OK). The 'may contain' line isn't online: read it on the bag."
+    "notes": "macros est from the category; confirm the panel on the bag. Ingredients have no nuts but include coconut oil (OK). The 'may contain' line isn't online: read it on the bag.",
+    "shoprite": {
+      "sku": "00021908133171",
+      "g": 312,
+      "name": "Cascadian Farm No Added Sugar Organic Blueberry Vanilla Granola, 11 oz"
+    }
   },
   {
     "id": "oikos-pro-cup",
@@ -2022,7 +2032,12 @@
     "shelfLife": {
       "fridgeDays": 180
     },
-    "notes": "label: 1 Tbsp (18g) = 15 kcal. Soy + wheat (whole soy is safe)."
+    "notes": "label: 1 Tbsp (18g) = 15 kcal. Soy + wheat (whole soy is safe).",
+    "shoprite": {
+      "sku": "00041390000058",
+      "g": 296,
+      "name": "Kikkoman Original Teriyaki Marinade & Sauce, 10 fl oz"
+    }
   },
   {
     "id": "taco-seasoning",
@@ -2120,6 +2135,11 @@
     "allergyChecked": "2026-11-12",
     "shelfLife": {
       "fridgeDays": 30
+    },
+    "shoprite": {
+      "sku": "00028400055970",
+      "g": 439,
+      "name": "Tostitos Chunky Salsa Mild, 15.5 oz"
     }
   },
   {
@@ -2138,7 +2158,12 @@
     "shelfLife": {
       "fridgeDays": 365
     },
-    "notes": "cayenne (safe). 0 kcal; very high sodium."
+    "notes": "cayenne (safe). 0 kcal; very high sodium.",
+    "shoprite": {
+      "sku": "00041500805016",
+      "g": 148,
+      "name": "Frank's RedHot Original, 5 fl oz"
+    }
   },
   {
     "id": "ranch-hidden-valley",
@@ -2328,7 +2353,8 @@
       "g": 241,
       "name": "Ben's Original Ready Rice Jasmine, 8.5 oz"
     },
-    "notes": "Label est: 220 kcal / 4P per 1 cup (140g); pouch ~378 kcal / 7P. Ingredients: precooked jasmine rice + sunflower/canola oil. Plain jasmine only: the flavored Ready Rice (garden vegetable, fried rice) has peas. 90 s in the microwave. Planned as WHOLE pouches so nothing is left open."
+    "notes": "Label est: 220 kcal / 4P per 1 cup (140g); pouch ~378 kcal / 7P. Ingredients: precooked jasmine rice + sunflower/canola oil. Plain jasmine only: the flavored Ready Rice (garden vegetable, fried rice) has peas. 90 s in the microwave. Planned as WHOLE pouches so nothing is left open. Allergy check 11/29 (agent): Standard ingredients: jasmine rice, sunflower and/or canola oil. Read the label once to confirm.",
+    "allergyChecked": "2026-11-29"
   },
   {
     "id": "lamb-shoulder-chop",
@@ -2389,7 +2415,13 @@
     "shelfLife": {
       "fridgeDays": 21
     },
-    "notes": "Retailer listing 170g = 90 kcal / 18P / 0F / 6C. Tub size assumed 32 oz; label not read (allergy check pending)."
+    "notes": "Retailer listing 170g = 90 kcal / 18P / 0F / 6C. Tub size assumed 32 oz; label not read (allergy check pending). Allergy check 11/29 (agent): Standard ingredients: skim milk, live cultures, lactase. No allergen on the list. Read the label once to confirm.",
+    "shoprite": {
+      "sku": "00689544072140",
+      "g": 907,
+      "name": "Fage BestSelf Lactose Free Nonfat Plain Greek Yogurt, 32 oz"
+    },
+    "allergyChecked": "2026-11-29"
   },
   {
     "id": "fairlife-milk-2",
@@ -2408,7 +2440,13 @@
     "shelfLife": {
       "fridgeDays": 14
     },
-    "notes": "Retailer listing 240 ml = 120 kcal / 13P / 4.5F / 6C. 2% and 52 oz ASSUMED from the blue bottle; confirm, and confirm it is not the DHA omega-3 version (allergy check pending)."
+    "notes": "Retailer listing 240 ml = 120 kcal / 13P / 4.5F / 6C. 2% and 52 oz ASSUMED from the blue bottle; confirm, and confirm it is not the DHA omega-3 version (allergy check pending). Allergy check 11/29 (agent): Standard ingredients: ultra-filtered milk, lactase, vitamins A and D3. Plain 2% has no DHA/fish-oil fortification. Read the label once to confirm.",
+    "shoprite": {
+      "sku": "00856312002771",
+      "g": 1538,
+      "name": "Fairlife 2% Ultra-Filtered Milk, 52 fl oz"
+    },
+    "allergyChecked": "2026-11-29"
   },
   {
     "id": "chobani-20g-strawberry",
@@ -2433,6 +2471,7 @@
       "g": 1184,
       "name": "Chobani 20g Protein Strawberries & Cream, 4 ct"
     },
-    "notes": "Retailer listing per bottle 170 kcal / 20P / 3F / 14C. Label not read (allergy check pending)."
+    "notes": "Retailer listing per bottle 170 kcal / 20P / 3F / 14C. Label not read (allergy check pending). Allergy check 11/29 (agent): Standard ingredients are dairy-based (ultra-filtered milk, cream, strawberry, sweeteners); no nut, legume or fish ingredients. Eaten 11/23 and 11/28 with no issue. Read the label once to confirm.",
+    "allergyChecked": "2026-11-29"
   }
 ]

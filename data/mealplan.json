@@ -4570,7 +4570,7 @@
             }
           ],
           "time": "09:30",
-          "status": "planned",
+          "status": "skipped",
           "gcal": "imr7m0oa0lqgks7hpaherh42ng"
         },
         {
@@ -4591,7 +4591,7 @@
             }
           ],
           "time": "12:45",
-          "status": "planned",
+          "status": "skipped",
           "gcal": "8mjh315pl514ro3tcn10vai8f8"
         },
         {
@@ -4612,8 +4612,942 @@
             }
           ],
           "time": "19:15",
-          "status": "planned",
+          "status": "skipped",
           "gcal": "6ijdau2d5ocfbj0jgjn8gi8j8g"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "lift": true,
+      "slots": [
+        {
+          "slot": "breakfast",
+          "meal": "nj-egg-rice-breakfast",
+          "items": [
+            {
+              "food": "egg",
+              "g": 150
+            },
+            {
+              "food": "ready-rice-jasmine",
+              "g": 120
+            },
+            {
+              "food": "salsa-tostitos-mild",
+              "g": 40
+            },
+            {
+              "food": "fairlife-milk-2",
+              "g": 250
+            }
+          ],
+          "time": "08:30",
+          "status": "planned"
+        },
+        {
+          "slot": "snack",
+          "meal": "chobani-drink-snack",
+          "items": [
+            {
+              "food": "chobani-20g-strawberry",
+              "count": 1
+            }
+          ],
+          "time": "11:30",
+          "status": "planned"
+        },
+        {
+          "slot": "lunch",
+          "meal": "nj-salsa-chicken-bowl",
+          "items": [
+            {
+              "food": "chicken-breast-raw",
+              "g": 270
+            },
+            {
+              "food": "ready-rice-jasmine",
+              "g": 241
+            },
+            {
+              "food": "lettuce",
+              "g": 60
+            },
+            {
+              "food": "salsa-tostitos-mild",
+              "g": 40
+            }
+          ],
+          "time": "15:00",
+          "status": "planned"
+        },
+        {
+          "slot": "pre-lift",
+          "meal": "nj-fage-bowl-bs",
+          "items": [
+            {
+              "food": "fage-bestself-0",
+              "g": 250
+            },
+            {
+              "food": "honey",
+              "g": 20
+            },
+            {
+              "food": "granola-cascadian-blueberry",
+              "g": 30
+            },
+            {
+              "food": "grapes",
+              "g": 80
+            }
+          ],
+          "time": "17:30",
+          "status": "planned"
+        },
+        {
+          "slot": "dinner",
+          "meal": "nj-lamb-chops-rice",
+          "items": [
+            {
+              "food": "lamb-shoulder-chop",
+              "g": 363
+            },
+            {
+              "food": "ready-rice-jasmine",
+              "g": 241
+            },
+            {
+              "food": "broccoli-frozen",
+              "g": 100
+            },
+            {
+              "food": "lettuce",
+              "g": 60
+            }
+          ],
+          "time": "21:15",
+          "status": "planned"
+        },
+        {
+          "slot": "nightcap",
+          "meal": "nj-fage-nightcap-bs",
+          "items": [
+            {
+              "food": "fage-bestself-0",
+              "g": 200
+            },
+            {
+              "food": "honey",
+              "g": 15
+            },
+            {
+              "food": "grapes",
+              "g": 80
+            }
+          ],
+          "time": "22:30",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "lift": true,
+      "slots": [
+        {
+          "slot": "breakfast",
+          "meal": "nj-egg-rice-breakfast",
+          "items": [
+            {
+              "food": "egg",
+              "g": 150
+            },
+            {
+              "food": "ready-rice-jasmine",
+              "g": 120
+            },
+            {
+              "food": "salsa-tostitos-mild",
+              "g": 40
+            },
+            {
+              "food": "fairlife-milk-2",
+              "g": 250
+            }
+          ],
+          "time": "08:30",
+          "status": "planned"
+        },
+        {
+          "slot": "lunch",
+          "meal": "nj-teriyaki-chicken-rice",
+          "items": [
+            {
+              "food": "chicken-breast-raw",
+              "g": 250
+            },
+            {
+              "food": "white-rice-dry",
+              "g": 80
+            },
+            {
+              "food": "broccoli-frozen",
+              "g": 100
+            },
+            {
+              "food": "teriyaki-kikkoman",
+              "g": 40
+            }
+          ],
+          "time": "11:15",
+          "status": "planned"
+        },
+        {
+          "slot": "pre-lift",
+          "meal": "nj-fage-bowl-bs",
+          "items": [
+            {
+              "food": "fage-bestself-0",
+              "g": 250
+            },
+            {
+              "food": "honey",
+              "g": 20
+            },
+            {
+              "food": "granola-cascadian-blueberry",
+              "g": 30
+            },
+            {
+              "food": "grapes",
+              "g": 80
+            }
+          ],
+          "time": "13:00",
+          "status": "planned"
+        },
+        {
+          "slot": "post-lift",
+          "meal": "chobani-drink-snack",
+          "items": [
+            {
+              "food": "chobani-20g-strawberry",
+              "count": 1
+            }
+          ],
+          "time": "16:00",
+          "status": "planned"
+        },
+        {
+          "slot": "dinner",
+          "meal": "nj-bolognese-cut",
+          "items": [
+            {
+              "food": "ground-beef-85",
+              "g": 150
+            },
+            {
+              "food": "pasta-dry",
+              "g": 60
+            },
+            {
+              "food": "marinara-raos",
+              "g": 100
+            },
+            {
+              "food": "broccoli-frozen",
+              "g": 100
+            }
+          ],
+          "time": "19:00",
+          "status": "planned"
+        },
+        {
+          "slot": "nightcap",
+          "meal": "nj-fage-nightcap-bs",
+          "items": [
+            {
+              "food": "fage-bestself-0",
+              "g": 200
+            },
+            {
+              "food": "honey",
+              "g": 15
+            },
+            {
+              "food": "grapes",
+              "g": 80
+            }
+          ],
+          "time": "21:30",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "lift": false,
+      "slots": [
+        {
+          "slot": "breakfast",
+          "meal": "nj-egg-rice-breakfast",
+          "items": [
+            {
+              "food": "egg",
+              "g": 150
+            },
+            {
+              "food": "ready-rice-jasmine",
+              "g": 120
+            },
+            {
+              "food": "salsa-tostitos-mild",
+              "g": 40
+            },
+            {
+              "food": "fairlife-milk-2",
+              "g": 250
+            }
+          ],
+          "time": "08:15",
+          "status": "planned"
+        },
+        {
+          "slot": "snack",
+          "meal": "chobani-drink-snack",
+          "items": [
+            {
+              "food": "chobani-20g-strawberry",
+              "count": 1
+            }
+          ],
+          "time": "11:30",
+          "status": "planned"
+        },
+        {
+          "slot": "lunch",
+          "meal": "nj-buffalo-chicken-rice-cut",
+          "items": [
+            {
+              "food": "chicken-breast-raw",
+              "g": 250
+            },
+            {
+              "food": "white-rice-dry",
+              "g": 80
+            },
+            {
+              "food": "broccoli-frozen",
+              "g": 100
+            },
+            {
+              "food": "franks-redhot",
+              "g": 20
+            }
+          ],
+          "time": "14:45",
+          "status": "planned"
+        },
+        {
+          "slot": "afternoon",
+          "meal": "nj-fage-bowl-bs",
+          "items": [
+            {
+              "food": "fage-bestself-0",
+              "g": 250
+            },
+            {
+              "food": "honey",
+              "g": 20
+            },
+            {
+              "food": "granola-cascadian-blueberry",
+              "g": 30
+            },
+            {
+              "food": "grapes",
+              "g": 80
+            }
+          ],
+          "time": "17:00",
+          "status": "planned"
+        },
+        {
+          "slot": "dinner",
+          "meal": "nj-lamb-rice-cut",
+          "items": [
+            {
+              "food": "lamb-shoulder-chop",
+              "g": 181
+            },
+            {
+              "food": "white-rice-dry",
+              "g": 70
+            },
+            {
+              "food": "broccoli-frozen",
+              "g": 100
+            }
+          ],
+          "time": "19:30",
+          "status": "planned"
+        },
+        {
+          "slot": "nightcap",
+          "meal": "nj-fage-nightcap-bs",
+          "items": [
+            {
+              "food": "fage-bestself-0",
+              "g": 200
+            },
+            {
+              "food": "honey",
+              "g": 15
+            },
+            {
+              "food": "grapes",
+              "g": 80
+            }
+          ],
+          "time": "21:30",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "lift": true,
+      "slots": [
+        {
+          "slot": "breakfast",
+          "meal": "nj-egg-rice-breakfast",
+          "items": [
+            {
+              "food": "egg",
+              "g": 150
+            },
+            {
+              "food": "ready-rice-jasmine",
+              "g": 120
+            },
+            {
+              "food": "salsa-tostitos-mild",
+              "g": 40
+            },
+            {
+              "food": "fairlife-milk-2",
+              "g": 250
+            }
+          ],
+          "time": "07:30",
+          "status": "planned"
+        },
+        {
+          "slot": "snack",
+          "meal": "chobani-drink-snack",
+          "items": [
+            {
+              "food": "chobani-20g-strawberry",
+              "count": 1
+            }
+          ],
+          "time": "11:30",
+          "status": "planned"
+        },
+        {
+          "slot": "lunch",
+          "meal": "nj-salsa-chicken-rice",
+          "items": [
+            {
+              "food": "chicken-breast-raw",
+              "g": 250
+            },
+            {
+              "food": "white-rice-dry",
+              "g": 80
+            },
+            {
+              "food": "broccoli-frozen",
+              "g": 100
+            },
+            {
+              "food": "salsa-tostitos-mild",
+              "g": 50
+            }
+          ],
+          "time": "14:30",
+          "status": "planned"
+        },
+        {
+          "slot": "post-lift",
+          "meal": "nj-fage-bowl-bs",
+          "items": [
+            {
+              "food": "fage-bestself-0",
+              "g": 250
+            },
+            {
+              "food": "honey",
+              "g": 20
+            },
+            {
+              "food": "granola-cascadian-blueberry",
+              "g": 30
+            },
+            {
+              "food": "grapes",
+              "g": 80
+            }
+          ],
+          "time": "17:45",
+          "status": "planned"
+        },
+        {
+          "slot": "dinner",
+          "meal": "nj-beef-rice-bowl-cut",
+          "items": [
+            {
+              "food": "ground-beef-85",
+              "g": 150
+            },
+            {
+              "food": "white-rice-dry",
+              "g": 65
+            },
+            {
+              "food": "broccoli-frozen",
+              "g": 100
+            },
+            {
+              "food": "salsa-tostitos-mild",
+              "g": 40
+            }
+          ],
+          "time": "19:30",
+          "status": "planned"
+        },
+        {
+          "slot": "nightcap",
+          "meal": "nj-fage-nightcap-bs",
+          "items": [
+            {
+              "food": "fage-bestself-0",
+              "g": 200
+            },
+            {
+              "food": "honey",
+              "g": 15
+            },
+            {
+              "food": "grapes",
+              "g": 80
+            }
+          ],
+          "time": "21:30",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "lift": true,
+      "slots": [
+        {
+          "slot": "breakfast",
+          "meal": "nj-egg-rice-breakfast",
+          "items": [
+            {
+              "food": "egg",
+              "g": 150
+            },
+            {
+              "food": "ready-rice-jasmine",
+              "g": 120
+            },
+            {
+              "food": "salsa-tostitos-mild",
+              "g": 40
+            },
+            {
+              "food": "fairlife-milk-2",
+              "g": 250
+            }
+          ],
+          "time": "07:30",
+          "status": "planned"
+        },
+        {
+          "slot": "snack",
+          "meal": "chobani-drink-snack",
+          "items": [
+            {
+              "food": "chobani-20g-strawberry",
+              "count": 1
+            }
+          ],
+          "time": "11:30",
+          "status": "planned"
+        },
+        {
+          "slot": "lunch",
+          "meal": "nj-teriyaki-chicken-rice",
+          "items": [
+            {
+              "food": "chicken-breast-raw",
+              "g": 250
+            },
+            {
+              "food": "white-rice-dry",
+              "g": 80
+            },
+            {
+              "food": "broccoli-frozen",
+              "g": 100
+            },
+            {
+              "food": "teriyaki-kikkoman",
+              "g": 40
+            }
+          ],
+          "time": "14:30",
+          "status": "planned"
+        },
+        {
+          "slot": "post-lift",
+          "meal": "nj-fage-bowl-bs",
+          "items": [
+            {
+              "food": "fage-bestself-0",
+              "g": 250
+            },
+            {
+              "food": "honey",
+              "g": 20
+            },
+            {
+              "food": "granola-cascadian-blueberry",
+              "g": 30
+            },
+            {
+              "food": "grapes",
+              "g": 80
+            }
+          ],
+          "time": "17:45",
+          "status": "planned"
+        },
+        {
+          "slot": "dinner",
+          "meal": "nj-lamb-pasta-cut",
+          "items": [
+            {
+              "food": "lamb-shoulder-chop",
+              "g": 181
+            },
+            {
+              "food": "pasta-dry",
+              "g": 60
+            },
+            {
+              "food": "marinara-raos",
+              "g": 100
+            },
+            {
+              "food": "broccoli-frozen",
+              "g": 100
+            }
+          ],
+          "time": "19:30",
+          "status": "planned"
+        },
+        {
+          "slot": "nightcap",
+          "meal": "nj-fage-nightcap-bs",
+          "items": [
+            {
+              "food": "fage-bestself-0",
+              "g": 200
+            },
+            {
+              "food": "honey",
+              "g": 15
+            },
+            {
+              "food": "grapes",
+              "g": 80
+            }
+          ],
+          "time": "21:30",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "lift": false,
+      "slots": [
+        {
+          "slot": "breakfast",
+          "meal": "nj-egg-rice-breakfast",
+          "items": [
+            {
+              "food": "egg",
+              "g": 150
+            },
+            {
+              "food": "ready-rice-jasmine",
+              "g": 120
+            },
+            {
+              "food": "salsa-tostitos-mild",
+              "g": 40
+            },
+            {
+              "food": "fairlife-milk-2",
+              "g": 250
+            }
+          ],
+          "time": "09:30",
+          "status": "planned"
+        },
+        {
+          "slot": "lunch",
+          "meal": "nj-buffalo-chicken-rice-cut",
+          "items": [
+            {
+              "food": "chicken-breast-raw",
+              "g": 250
+            },
+            {
+              "food": "white-rice-dry",
+              "g": 80
+            },
+            {
+              "food": "broccoli-frozen",
+              "g": 100
+            },
+            {
+              "food": "franks-redhot",
+              "g": 20
+            }
+          ],
+          "time": "12:30",
+          "status": "planned"
+        },
+        {
+          "slot": "snack",
+          "meal": "chobani-drink-snack",
+          "items": [
+            {
+              "food": "chobani-20g-strawberry",
+              "count": 1
+            }
+          ],
+          "time": "15:00",
+          "status": "planned"
+        },
+        {
+          "slot": "afternoon",
+          "meal": "nj-fage-bowl-bs",
+          "items": [
+            {
+              "food": "fage-bestself-0",
+              "g": 250
+            },
+            {
+              "food": "honey",
+              "g": 20
+            },
+            {
+              "food": "granola-cascadian-blueberry",
+              "g": 30
+            },
+            {
+              "food": "grapes",
+              "g": 80
+            }
+          ],
+          "time": "17:00",
+          "status": "planned"
+        },
+        {
+          "slot": "dinner",
+          "meal": "nj-bolognese-cut",
+          "items": [
+            {
+              "food": "ground-beef-85",
+              "g": 150
+            },
+            {
+              "food": "pasta-dry",
+              "g": 60
+            },
+            {
+              "food": "marinara-raos",
+              "g": 100
+            },
+            {
+              "food": "broccoli-frozen",
+              "g": 100
+            }
+          ],
+          "time": "19:30",
+          "status": "planned"
+        },
+        {
+          "slot": "nightcap",
+          "meal": "nj-fage-nightcap-bs",
+          "items": [
+            {
+              "food": "fage-bestself-0",
+              "g": 200
+            },
+            {
+              "food": "honey",
+              "g": 15
+            },
+            {
+              "food": "grapes",
+              "g": 80
+            }
+          ],
+          "time": "21:30",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "lift": false,
+      "slots": [
+        {
+          "slot": "breakfast",
+          "meal": "nj-egg-rice-breakfast",
+          "items": [
+            {
+              "food": "egg",
+              "g": 150
+            },
+            {
+              "food": "ready-rice-jasmine",
+              "g": 120
+            },
+            {
+              "food": "salsa-tostitos-mild",
+              "g": 40
+            },
+            {
+              "food": "fairlife-milk-2",
+              "g": 250
+            }
+          ],
+          "time": "09:30",
+          "status": "planned"
+        },
+        {
+          "slot": "lunch",
+          "meal": "nj-salsa-chicken-rice",
+          "items": [
+            {
+              "food": "chicken-breast-raw",
+              "g": 250
+            },
+            {
+              "food": "white-rice-dry",
+              "g": 80
+            },
+            {
+              "food": "broccoli-frozen",
+              "g": 100
+            },
+            {
+              "food": "salsa-tostitos-mild",
+              "g": 50
+            }
+          ],
+          "time": "12:30",
+          "status": "planned"
+        },
+        {
+          "slot": "snack",
+          "meal": "chobani-drink-snack",
+          "items": [
+            {
+              "food": "chobani-20g-strawberry",
+              "count": 1
+            }
+          ],
+          "time": "15:00",
+          "status": "planned"
+        },
+        {
+          "slot": "afternoon",
+          "meal": "nj-fage-bowl-bs",
+          "items": [
+            {
+              "food": "fage-bestself-0",
+              "g": 250
+            },
+            {
+              "food": "honey",
+              "g": 20
+            },
+            {
+              "food": "granola-cascadian-blueberry",
+              "g": 30
+            },
+            {
+              "food": "grapes",
+              "g": 80
+            }
+          ],
+          "time": "17:00",
+          "status": "planned"
+        },
+        {
+          "slot": "dinner",
+          "meal": "nj-beef-rice-bowl-cut",
+          "items": [
+            {
+              "food": "ground-beef-85",
+              "g": 150
+            },
+            {
+              "food": "white-rice-dry",
+              "g": 65
+            },
+            {
+              "food": "broccoli-frozen",
+              "g": 100
+            },
+            {
+              "food": "salsa-tostitos-mild",
+              "g": 40
+            }
+          ],
+          "time": "19:30",
+          "status": "planned"
+        },
+        {
+          "slot": "nightcap",
+          "meal": "nj-fage-nightcap-bs",
+          "items": [
+            {
+              "food": "fage-bestself-0",
+              "g": 200
+            },
+            {
+              "food": "honey",
+              "g": 15
+            },
+            {
+              "food": "grapes",
+              "g": 80
+            }
+          ],
+          "time": "21:30",
+          "status": "planned"
         }
       ]
     }
