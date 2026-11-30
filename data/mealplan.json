@@ -4661,7 +4661,7 @@
           "items": [
             {
               "food": "chicken-breast-raw",
-              "g": 250
+              "g": 228
             },
             {
               "food": "ready-rice-jasmine",
@@ -4677,7 +4677,7 @@
             }
           ],
           "time": "14:00",
-          "status": "planned",
+          "status": "eaten",
           "gcal": "85i7ivknkplcbroftrrv09qbe0"
         },
         {
@@ -4801,7 +4801,7 @@
           "items": [
             {
               "food": "chicken-breast-raw",
-              "g": 250
+              "g": 227
             },
             {
               "food": "white-rice-dry",

@@ -1989,6 +1989,32 @@
       "g": 250,
       "to": "fridge",
       "source": "chat"
+    },
+    {
+      "id": "k203",
+      "at": "2026-11-30T14:27",
+      "type": "move",
+      "food": "chicken-breast-raw",
+      "g": 205,
+      "to": "fridge",
+      "source": "chat"
+    },
+    {
+      "id": "k204",
+      "at": "2026-11-30T14:27",
+      "type": "undo",
+      "ref": "k203",
+      "source": "chat"
+    },
+    {
+      "id": "k205",
+      "at": "2026-11-30T14:32",
+      "type": "move",
+      "food": "chicken-breast-raw",
+      "g": 205,
+      "where": "freezer",
+      "to": "fridge",
+      "source": "chat"
     }
   ],
   "legacy": [

@@ -7464,5 +7464,47 @@
       }
     ],
     "notes": ""
+  },
+  {
+    "date": "2026-11-30",
+    "kcal": 721,
+    "protein": 60,
+    "carbs": 77,
+    "fat": 17,
+    "meals": [],
+    "method": "reported-as-eaten. DAY OPEN.",
+    "deviations": [
+      {
+        "desc": "15:41 Buffalo chicken, rice + broccoli per the plan: 228g Chicken breast, boneless skinless, raw + 241g Ben's Original Ready Rice Jasmine (microwave pouch, 8.5 oz) + 30g Kikkoman Teriyaki Marinade & Sauce + 5g Olive oil, extra virgin. Half of 455g raw breast (all cooked at once; other half is Tue lunch), 1 Ben's pouch, ~2 tbsp teriyaki (est.), ~1 tsp oil (est.). No broccoli/Frank's.",
+        "at": "2026-11-30T15:41",
+        "items": [
+          {
+            "food": "chicken-breast-raw",
+            "g": 228,
+            "at": "2026-11-30T15:41"
+          },
+          {
+            "food": "ready-rice-jasmine",
+            "g": 241,
+            "at": "2026-11-30T15:41"
+          },
+          {
+            "food": "teriyaki-kikkoman",
+            "g": 30,
+            "at": "2026-11-30T15:41"
+          },
+          {
+            "food": "olive-oil",
+            "g": 5,
+            "at": "2026-11-30T15:41"
+          }
+        ],
+        "kcal": 721,
+        "protein": 60,
+        "carbs": 77,
+        "fat": 17
+      }
+    ],
+    "notes": ""
   }
 ]
