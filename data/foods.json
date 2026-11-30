@@ -262,6 +262,11 @@
     "shelfLife": {
       "fridgeDays": 10,
       "freezerDays": 180
+    },
+    "shoprite": {
+      "sku": "00840370901312",
+      "g": 227,
+      "name": "Kraft Shredded Low-Moisture Part-Skim Mozzarella, 8 oz"
     }
   },
   {
@@ -1371,6 +1376,11 @@
     "notes": "Fermented whole soy + wheat - SAFE. Adam's avoid list is soy protein isolate/concentrate only. Check for no fish/anchovy in any 'seasoned' variety.",
     "shelfLife": {
       "pantryDays": 365
+    },
+    "shoprite": {
+      "sku": "00041390000096",
+      "g": 148,
+      "name": "Kikkoman Soy Sauce, 5 fl oz"
     }
   },
   {
@@ -1390,6 +1400,11 @@
     "notes": "Sesame is on profile.explicitlyOk.",
     "shelfLife": {
       "pantryDays": 180
+    },
+    "shoprite": {
+      "sku": "00041390017001",
+      "g": 148,
+      "name": "Kikkoman 100% Pure Sesame Oil, 5 fl oz"
     }
   },
   {
@@ -1966,7 +1981,7 @@
     "shelfLife": {
       "pantryDays": 120
     },
-    "notes": "macros est from the category; confirm the panel on the bag. Ingredients have no nuts but include coconut oil (OK). The 'may contain' line isn't online: read it on the bag.",
+    "notes": "macros est from the category; confirm the panel on the bag. Ingredients have no nuts but include coconut oil (OK). The 'may contain' line isn't online: read it on the bag. ShopRite listing 11/29: allergy advice flags 'Nuts / Tree Nuts' + 'Coconut', allergy text 'Contains Coconut Ingredients': the tree-nut flag is the coconut (OK).",
     "shoprite": {
       "sku": "00021908133171",
       "g": 312,
@@ -2056,7 +2071,12 @@
     "shelfLife": {
       "pantryDays": 365
     },
-    "notes": "chili/paprika/red pepper only; no bell pepper."
+    "notes": "chili/paprika/red pepper only; no bell pepper.",
+    "shoprite": {
+      "sku": "00046000288697",
+      "g": 28,
+      "name": "Old El Paso Original Taco Seasoning, 1 oz"
+    }
   },
   {
     "id": "tortilla-street-taco",
@@ -2077,6 +2097,11 @@
       "pantryDays": 14,
       "fridgeDays": 30,
       "freezerDays": 180
+    },
+    "shoprite": {
+      "sku": "00073731071519",
+      "g": 312,
+      "name": "Mission Street Tacos Flour Tortillas, 12 ct"
     }
   },
   {
@@ -2099,7 +2124,12 @@
       "fridgeDays": 30,
       "freezerDays": 180
     },
-    "notes": "label: 1 tortilla (71g) = 210 kcal / 5P / 5F / 35C"
+    "notes": "label: 1 tortilla (71g) = 210 kcal / 5P / 5F / 35C",
+    "shoprite": {
+      "sku": "00073731004197",
+      "g": 567,
+      "name": "Mission Burrito Flour Tortillas, 8 ct"
+    }
   },
   {
     "id": "cheddar-shredded",
@@ -2117,6 +2147,11 @@
     "allergyChecked": "2026-11-12",
     "shelfLife": {
       "fridgeDays": 21
+    },
+    "shoprite": {
+      "sku": "00041190469611",
+      "g": 227,
+      "name": "Bowl & Basket Shredded Sharp Cheddar, 8 oz"
     }
   },
   {
@@ -2201,6 +2236,11 @@
     "shelfLife": {
       "pantryDays": 7,
       "freezerDays": 90
+    },
+    "shoprite": {
+      "sku": "00075185000039",
+      "g": 425,
+      "name": "Martin's Sandwich Potato Rolls, 8 ct"
     }
   },
   {
@@ -2237,6 +2277,11 @@
     "allergyChecked": "2026-11-12",
     "shelfLife": {
       "fridgeDays": 30
+    },
+    "shoprite": {
+      "sku": "00858996005000",
+      "g": 473,
+      "name": "Grillo's Classic Dill Pickle Chips, 16 fl oz"
     }
   },
   {
@@ -2311,7 +2356,12 @@
     "shelfLife": {
       "fridgeDays": 21
     },
-    "notes": "label: 1 slice (21g) = 80 kcal / 5P / 6F. Ingredients: milk, culture, salt, enzymes, annatto. Replaced Kraft Singles 11/14 (Adam: real cheese)."
+    "notes": "label: 1 slice (21g) = 80 kcal / 5P / 6F. Ingredients: milk, culture, salt, enzymes, annatto. Replaced Kraft Singles 11/14 (Adam: real cheese).",
+    "shoprite": {
+      "sku": "00046100001134",
+      "g": 227,
+      "name": "Sargento Sliced Sharp Cheddar, 11 ct"
+    }
   },
   {
     "id": "chobani-protein-drink",
@@ -2353,7 +2403,7 @@
       "g": 241,
       "name": "Ben's Original Ready Rice Jasmine, 8.5 oz"
     },
-    "notes": "Label est: 220 kcal / 4P per 1 cup (140g); pouch ~378 kcal / 7P. Ingredients: precooked jasmine rice + sunflower/canola oil. Plain jasmine only: the flavored Ready Rice (garden vegetable, fried rice) has peas. 90 s in the microwave. Planned as WHOLE pouches so nothing is left open. Allergy check 11/29 (agent): Standard ingredients: jasmine rice, sunflower and/or canola oil. Read the label once to confirm.",
+    "notes": "Label est: 220 kcal / 4P per 1 cup (140g); pouch ~378 kcal / 7P. Ingredients: precooked jasmine rice + sunflower/canola oil. Plain jasmine only: the flavored Ready Rice (garden vegetable, fried rice) has peas. 90 s in the microwave. Planned as WHOLE pouches so nothing is left open. Allergy check 11/29 (agent): Standard ingredients: jasmine rice, sunflower and/or canola oil. Read the label once to confirm. ShopRite listing 11/29: 'CONTAINS: SOY' (likely soy lecithin; whole soy is fine per profile).",
     "allergyChecked": "2026-11-29"
   },
   {

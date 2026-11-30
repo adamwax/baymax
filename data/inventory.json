@@ -1921,6 +1921,65 @@
       "where": "fridge",
       "source": "chat",
       "note": "Adam: no Frank's here"
+    },
+    {
+      "id": "k196",
+      "at": "2026-11-29T23:39",
+      "type": "buy",
+      "food": "fage-bestself-0",
+      "g": 1814,
+      "where": "fridge",
+      "source": "shoprite"
+    },
+    {
+      "id": "k197",
+      "at": "2026-11-29T23:39",
+      "type": "buy",
+      "food": "fairlife-milk-2",
+      "g": 1540,
+      "where": "fridge",
+      "source": "shoprite"
+    },
+    {
+      "id": "k198",
+      "at": "2026-11-29T23:39",
+      "type": "buy",
+      "food": "ready-rice-jasmine",
+      "g": 1446,
+      "where": "pantry",
+      "source": "shoprite"
+    },
+    {
+      "id": "k199",
+      "at": "2026-11-29T23:39",
+      "type": "buy",
+      "food": "chobani-20g-strawberry",
+      "g": 1184,
+      "where": "fridge",
+      "source": "shoprite",
+      "note": "Peaches & Cream 4-pack (same macros as S&C)"
+    },
+    {
+      "id": "k200",
+      "at": "2026-11-29T23:39",
+      "type": "buy",
+      "food": "mango",
+      "g": 800,
+      "where": "fridge",
+      "est": true,
+      "source": "shoprite",
+      "note": "4 fresh mangos, ~200g flesh each"
+    },
+    {
+      "id": "k201",
+      "at": "2026-11-29T23:39",
+      "type": "buy",
+      "food": "blackberries",
+      "g": 170,
+      "where": "fridge",
+      "est": true,
+      "source": "shoprite",
+      "note": "1 clamshell, size assumed 6 oz"
     }
   ],
   "legacy": [

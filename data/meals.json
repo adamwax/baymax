@@ -1391,7 +1391,7 @@
         "g": 40
       }
     ],
-    "notes": "Chicken grams are RAW weight from the Tue batch. Reheat, slice over rice + lettuce, salsa on top."
+    "notes": "Chicken grams are RAW weight. Season and sear (or reheat if batch-cooked), slice over rice + lettuce, salsa on top."
   },
   {
     "id": "nj-fage-bowl",
@@ -1738,5 +1738,553 @@
       }
     ],
     "notes": "The other half of the tray. Sear, slice off the bone over the pasta."
+  },
+  {
+    "id": "nj-breakfast-tacos",
+    "name": "Breakfast tacos + Fairlife",
+    "items": [
+      {
+        "food": "egg",
+        "g": 150
+      },
+      {
+        "food": "tortilla-street-taco",
+        "count": 2
+      },
+      {
+        "food": "cheddar-shredded",
+        "g": 15
+      },
+      {
+        "food": "salsa-tostitos-mild",
+        "g": 40
+      },
+      {
+        "food": "fairlife-milk-2",
+        "g": 250
+      }
+    ],
+    "notes": "3 eggs scrambled into 2 warm street-taco tortillas, cheddar and salsa on top. Glass of Fairlife."
+  },
+  {
+    "id": "nj-egg-sandwich",
+    "name": "Egg + cheddar sandwich + Fairlife",
+    "items": [
+      {
+        "food": "egg",
+        "g": 150
+      },
+      {
+        "food": "potato-roll",
+        "count": 1
+      },
+      {
+        "food": "cheddar-sliced-sargento",
+        "count": 1
+      },
+      {
+        "food": "fairlife-milk-2",
+        "g": 250
+      }
+    ],
+    "notes": "3 eggs folded into an omelet, cheddar slice melted on top, on a toasted potato roll. Hot sauce if you want. Glass of Fairlife."
+  },
+  {
+    "id": "nj-honey-garlic-chicken",
+    "name": "Honey-garlic chicken stir-fry",
+    "slot": "main",
+    "meat": "chicken",
+    "items": [
+      {
+        "food": "chicken-breast-raw",
+        "g": 250
+      },
+      {
+        "food": "white-rice-dry",
+        "g": 65
+      },
+      {
+        "food": "broccoli-frozen",
+        "g": 100
+      },
+      {
+        "food": "soy-sauce",
+        "g": 20
+      },
+      {
+        "food": "honey",
+        "g": 15
+      },
+      {
+        "food": "garlic",
+        "g": 10
+      },
+      {
+        "food": "sesame-oil",
+        "g": 5
+      },
+      {
+        "food": "scallion",
+        "g": 15
+      }
+    ],
+    "notes": "Chicken RAW weight. Cube and sear 6-8 min. Add minced garlic 30 s, then soy + honey; toss until sticky. Sesame oil off the heat, scallions on top. Over rice with broccoli."
+  },
+  {
+    "id": "nj-chicken-shawarma-bowl",
+    "name": "Chicken shawarma bowl + garlic yogurt",
+    "slot": "main",
+    "meat": "chicken",
+    "items": [
+      {
+        "food": "chicken-breast-raw",
+        "g": 250
+      },
+      {
+        "food": "white-rice-dry",
+        "g": 70
+      },
+      {
+        "food": "cucumber",
+        "g": 80
+      },
+      {
+        "food": "tomato",
+        "g": 60
+      },
+      {
+        "food": "fage-bestself-0",
+        "g": 60
+      },
+      {
+        "food": "lemon",
+        "count": 1
+      },
+      {
+        "food": "garlic",
+        "g": 5
+      },
+      {
+        "food": "olive-oil",
+        "g": 5
+      }
+    ],
+    "notes": "Chicken RAW weight. Rub with cumin, paprika, garlic powder, salt, half the lemon juice and the oil; sear and slice. Sauce: Fage + grated garlic + the other half of the lemon + salt. Over rice with diced cucumber and tomato."
+  },
+  {
+    "id": "nj-chicken-parm-pasta",
+    "name": "Chicken parm pasta",
+    "slot": "main",
+    "meat": "chicken",
+    "items": [
+      {
+        "food": "chicken-breast-raw",
+        "g": 250
+      },
+      {
+        "food": "pasta-dry",
+        "g": 65
+      },
+      {
+        "food": "marinara-raos",
+        "g": 100
+      },
+      {
+        "food": "mozzarella-shredded",
+        "g": 30
+      }
+    ],
+    "notes": "Chicken RAW weight. Pound thin, season, sear 4 min a side. Spoon Rao's over it, top with mozzarella, cover 2 min to melt (or broil). Over the pasta with more Rao's."
+  },
+  {
+    "id": "nj-buffalo-chicken-wrap",
+    "name": "Buffalo chicken wrap",
+    "slot": "main",
+    "meat": "chicken",
+    "items": [
+      {
+        "food": "chicken-breast-raw",
+        "g": 250
+      },
+      {
+        "food": "tortilla-burrito",
+        "count": 1
+      },
+      {
+        "food": "franks-redhot",
+        "g": 20
+      },
+      {
+        "food": "lettuce",
+        "g": 40
+      },
+      {
+        "food": "tomato",
+        "g": 50
+      },
+      {
+        "food": "cheddar-shredded",
+        "g": 15
+      },
+      {
+        "food": "fage-bestself-0",
+        "g": 30
+      }
+    ],
+    "notes": "Chicken RAW weight. Sear, slice, toss in Frank's. Wrap with lettuce, tomato, cheddar and a swipe of Fage as the cool sauce. Toast seam-side down 1 min."
+  },
+  {
+    "id": "nj-chicken-quesadilla-cut",
+    "name": "Chicken quesadilla + salsa",
+    "slot": "main",
+    "meat": "chicken",
+    "items": [
+      {
+        "food": "chicken-breast-raw",
+        "g": 250
+      },
+      {
+        "food": "tortilla-burrito",
+        "count": 1
+      },
+      {
+        "food": "cheddar-shredded",
+        "g": 25
+      },
+      {
+        "food": "salsa-tostitos-mild",
+        "g": 50
+      },
+      {
+        "food": "fage-bestself-0",
+        "g": 40
+      }
+    ],
+    "notes": "Chicken RAW weight. Sear and dice. Half the tortilla: cheese, chicken; fold; 3 min a side in a dry pan. Salsa and Fage (sour-cream stand-in) for dipping."
+  },
+  {
+    "id": "nj-smash-burgers-cut",
+    "name": "Smash burgers (2 patties)",
+    "slot": "main",
+    "meat": "beef",
+    "items": [
+      {
+        "food": "ground-beef-85",
+        "g": 150
+      },
+      {
+        "food": "potato-roll",
+        "count": 2
+      },
+      {
+        "food": "cheddar-sliced-sargento",
+        "count": 1
+      },
+      {
+        "food": "pickle-chips",
+        "g": 30
+      },
+      {
+        "food": "lettuce",
+        "g": 20
+      },
+      {
+        "food": "tomato",
+        "g": 40
+      }
+    ],
+    "notes": "Two 75g balls, smash thin on a ripping-hot pan, salt, 2 min, flip, cheese on one. Toasted potato rolls, pickles, lettuce, tomato."
+  },
+  {
+    "id": "nj-beef-tacos-cut",
+    "name": "Beef street tacos",
+    "slot": "main",
+    "meat": "beef",
+    "items": [
+      {
+        "food": "ground-beef-85",
+        "g": 150
+      },
+      {
+        "food": "taco-seasoning",
+        "g": 8
+      },
+      {
+        "food": "tortilla-street-taco",
+        "count": 3
+      },
+      {
+        "food": "cheddar-shredded",
+        "g": 15
+      },
+      {
+        "food": "lettuce",
+        "g": 30
+      },
+      {
+        "food": "tomato",
+        "g": 50
+      },
+      {
+        "food": "salsa-tostitos-mild",
+        "g": 40
+      },
+      {
+        "food": "fage-bestself-0",
+        "g": 30
+      }
+    ],
+    "notes": "Beef RAW weight (cooked Tuesday). Reheat with the taco seasoning + a splash of water until it clings. 3 warm tortillas, cheddar, lettuce, tomato, salsa, Fage."
+  },
+  {
+    "id": "nj-lamb-garlic-potatoes",
+    "name": "Lamb chop + garlic potatoes",
+    "slot": "main",
+    "meat": "lamb",
+    "items": [
+      {
+        "food": "lamb-shoulder-chop",
+        "g": 181
+      },
+      {
+        "food": "potato",
+        "g": 250
+      },
+      {
+        "food": "broccoli-frozen",
+        "g": 100
+      },
+      {
+        "food": "olive-oil",
+        "g": 5
+      },
+      {
+        "food": "garlic",
+        "g": 5
+      }
+    ],
+    "notes": "Potatoes: 1-inch cubes, oil, salt, garlic, 425F 30 min (or microwave 4 min then crisp in the pan). Chop: salt, pepper, sear 4 min a side, rest 5."
+  },
+  {
+    "id": "nj-lamb-gyro-wrap",
+    "name": "Lamb gyro wrap + tzatziki",
+    "slot": "main",
+    "meat": "lamb",
+    "items": [
+      {
+        "food": "lamb-shoulder-chop",
+        "g": 181
+      },
+      {
+        "food": "tortilla-burrito",
+        "count": 1
+      },
+      {
+        "food": "fage-bestself-0",
+        "g": 60
+      },
+      {
+        "food": "cucumber",
+        "g": 60
+      },
+      {
+        "food": "tomato",
+        "g": 50
+      },
+      {
+        "food": "lettuce",
+        "g": 30
+      },
+      {
+        "food": "garlic",
+        "g": 3
+      }
+    ],
+    "notes": "Wednesday's 2nd chop: slice thin off the bone, crisp in a hot pan. Tzatziki: Fage + grated cucumber + garlic + salt. Wrap with lettuce and tomato."
+  },
+  {
+    "id": "nj-korean-beef-bowl",
+    "name": "Korean-style beef rice bowl",
+    "slot": "main",
+    "meat": "beef",
+    "items": [
+      {
+        "food": "ground-beef-85",
+        "g": 219
+      },
+      {
+        "food": "white-rice-dry",
+        "g": 40
+      },
+      {
+        "food": "broccoli-frozen",
+        "g": 100
+      },
+      {
+        "food": "soy-sauce",
+        "g": 20
+      },
+      {
+        "food": "honey",
+        "g": 10
+      },
+      {
+        "food": "garlic",
+        "g": 8
+      },
+      {
+        "food": "sesame-oil",
+        "g": 3
+      },
+      {
+        "food": "scallion",
+        "g": 15
+      }
+    ],
+    "notes": "Beef RAW weight (Tuesday's frozen cooked portion). Reheat with garlic, then soy + honey until glossy. Sesame oil and scallions on top, over rice and broccoli."
+  },
+  {
+    "id": "nj-fage-mango-bowl",
+    "name": "Fage mango bowl",
+    "items": [
+      {
+        "food": "fage-bestself-0",
+        "g": 250
+      },
+      {
+        "food": "mango",
+        "g": 120
+      },
+      {
+        "food": "honey",
+        "g": 15
+      },
+      {
+        "food": "granola-cascadian-blueberry",
+        "g": 25
+      }
+    ]
+  },
+  {
+    "id": "nj-fage-kiwi-pistachio",
+    "name": "Fage kiwi crunch bowl",
+    "items": [
+      {
+        "food": "fage-bestself-0",
+        "g": 250
+      },
+      {
+        "food": "kiwi-gold",
+        "count": 1
+      },
+      {
+        "food": "honey",
+        "g": 15
+      },
+      {
+        "food": "granola-cascadian-blueberry",
+        "g": 25
+      }
+    ],
+    "notes": "Green kiwi is fine (macros are the same as gold)."
+  },
+  {
+    "id": "nj-fage-kiwi-nightcap",
+    "name": "Fage + honey + gold kiwi nightcap",
+    "items": [
+      {
+        "food": "fage-bestself-0",
+        "g": 200
+      },
+      {
+        "food": "kiwi-gold",
+        "count": 1
+      },
+      {
+        "food": "honey",
+        "g": 15
+      }
+    ]
+  },
+  {
+    "id": "nj-fairlife-mango-snack",
+    "name": "Fairlife glass + mango",
+    "items": [
+      {
+        "food": "fairlife-milk-2",
+        "g": 300
+      },
+      {
+        "food": "mango",
+        "g": 100
+      }
+    ],
+    "notes": "Stand-in for the Chobani (only 5 this week)."
+  },
+  {
+    "id": "nj-eggs-mango-snack",
+    "name": "2 hard-boiled eggs + mango",
+    "items": [
+      {
+        "food": "egg",
+        "g": 100
+      },
+      {
+        "food": "mango",
+        "g": 120
+      }
+    ],
+    "notes": "Boil a few eggs Tuesday (10 min, ice bath) and keep them in the fridge."
+  },
+  {
+    "id": "nj-fage-fruit-nightcap",
+    "name": "Fage + honey + fruit nightcap",
+    "items": [
+      {
+        "food": "fage-bestself-0",
+        "g": 150
+      },
+      {
+        "food": "honey",
+        "g": 15
+      },
+      {
+        "food": "mango",
+        "g": 100
+      }
+    ]
+  },
+  {
+    "id": "nj-fage-fruit-crunch-bowl",
+    "name": "Fage fruit crunch bowl",
+    "items": [
+      {
+        "food": "fage-bestself-0",
+        "g": 200
+      },
+      {
+        "food": "honey",
+        "g": 15
+      },
+      {
+        "food": "granola-cascadian-blueberry",
+        "g": 25
+      },
+      {
+        "food": "mango",
+        "g": 100
+      }
+    ]
+  },
+  {
+    "id": "nj-prelift-fruit",
+    "name": "Pre-lift fruit (fast carbs)",
+    "items": [
+      {
+        "food": "grapes",
+        "g": 150
+      }
+    ],
+    "notes": "30-45 min before the gym: quick carbs on top of the lunch 1.5 h out."
   }
 ]
