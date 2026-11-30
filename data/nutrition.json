@@ -7363,10 +7363,10 @@
   },
   {
     "date": "2026-11-29",
-    "kcal": 2645,
-    "protein": 141,
-    "carbs": 274,
-    "fat": 108,
+    "kcal": 2504,
+    "protein": 137,
+    "carbs": 259,
+    "fat": 101,
     "meals": [],
     "method": "reported-as-eaten. Restaurant sandwich estimated from photo + published menu ingredients.",
     "deviations": [
@@ -7395,12 +7395,12 @@
         "fat": 6
       },
       {
-        "desc": "~23:55 Bob Evans Original Mashed Potatoes, 377g (weighed). Macros ESTIMATED from the typical label (~116 kcal / 2.2P / 13C / 5.8F per 100g); label not read.",
+        "desc": "~23:55 Bob Evans Original Mashed Potatoes, 277g (377g reported, then ~100g left uneaten). Macros ESTIMATED from the typical label (~116 kcal / 2.2P / 13C / 5.8F per 100g); label not read.",
         "at": "2026-11-29T23:55",
-        "kcal": 437,
-        "protein": 8,
-        "carbs": 49,
-        "fat": 22
+        "kcal": 321,
+        "protein": 6,
+        "carbs": 36,
+        "fat": 16
       },
       {
         "desc": "~23:59 Stouffer's Vegetable Lasagna, 1 box (~297g). Box front ~360 kcal / 17g protein; carbs/fat estimated.",
@@ -7418,19 +7418,19 @@
         "fat": 14
       },
       {
-        "desc": "~23:59 Fairlife 2% glass, ~300g (amount assumed, as planned).",
+        "desc": "~23:59 Fairlife 2% glass, 250g (1 cup).",
         "at": "2026-11-29T23:59",
         "items": [
           {
             "food": "fairlife-milk-2",
-            "g": 300,
+            "g": 250,
             "at": "2026-11-29T23:59"
           }
         ],
-        "kcal": 150,
-        "protein": 16,
-        "carbs": 8,
-        "fat": 6
+        "kcal": 125,
+        "protein": 14,
+        "carbs": 6,
+        "fat": 5
       },
       {
         "desc": "~23:59 Fage bowl as planned: 250g Fage BestSelf 0% + 20g honey + 80g grapes (amounts assumed).",
