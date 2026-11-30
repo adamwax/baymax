@@ -7363,10 +7363,10 @@
   },
   {
     "date": "2026-11-29",
-    "kcal": 1450,
-    "protein": 73,
-    "carbs": 136,
-    "fat": 66,
+    "kcal": 1887,
+    "protein": 81,
+    "carbs": 185,
+    "fat": 88,
     "meals": [],
     "method": "reported-as-eaten. Restaurant sandwich estimated from photo + published menu ingredients.",
     "deviations": [
@@ -7393,6 +7393,14 @@
         "protein": 7,
         "carbs": 36,
         "fat": 6
+      },
+      {
+        "desc": "~23:55 Bob Evans Original Mashed Potatoes, 377g (weighed). Macros ESTIMATED from the typical label (~116 kcal / 2.2P / 13C / 5.8F per 100g); label not read.",
+        "at": "2026-11-29T23:55",
+        "kcal": 437,
+        "protein": 8,
+        "carbs": 49,
+        "fat": 22
       }
     ],
     "notes": ""
