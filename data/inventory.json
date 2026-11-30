@@ -1980,6 +1980,15 @@
       "est": true,
       "source": "shoprite",
       "note": "1 clamshell, size assumed 6 oz"
+    },
+    {
+      "id": "k202",
+      "at": "2026-11-29T23:47",
+      "type": "move",
+      "food": "chicken-breast-raw",
+      "g": 250,
+      "to": "fridge",
+      "source": "chat"
     }
   ],
   "legacy": [

@@ -7363,10 +7363,10 @@
   },
   {
     "date": "2026-11-29",
-    "kcal": 1220,
-    "protein": 66,
-    "carbs": 100,
-    "fat": 60,
+    "kcal": 1450,
+    "protein": 73,
+    "carbs": 136,
+    "fat": 66,
     "meals": [],
     "method": "reported-as-eaten. Restaurant sandwich estimated from photo + published menu ingredients.",
     "deviations": [
@@ -7385,6 +7385,14 @@
         "protein": 33,
         "carbs": 50,
         "fat": 30
+      },
+      {
+        "desc": "~20:00 Tokyo Mandarin: \"a bite or two of orange chicken and rice\". ESTIMATE: ~40g orange chicken (~100 kcal) + ~100g white rice (~130 kcal).",
+        "at": "2026-11-29T20:00",
+        "kcal": 230,
+        "protein": 7,
+        "carbs": 36,
+        "fat": 6
       }
     ],
     "notes": ""
