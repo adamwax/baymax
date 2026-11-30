@@ -139,7 +139,8 @@
         "food": "spinach",
         "g": 60
       }
-    ]
+    ],
+    "notes": ""
   },
   {
     "id": "rest-yogurt-bowl",
@@ -211,7 +212,8 @@
         "food": "butter",
         "g": 5
       }
-    ]
+    ],
+    "notes": ""
   },
   {
     "id": "cocoa-berry-yogurt-bowl",
@@ -962,7 +964,8 @@
         "g": 60
       }
     ],
-    "method": "Kirkland crispy wings straight from frozen: air fry 400F ~12-14 min (flip halfway), toss in 1-2 of the included Classic Buffalo sauce packets. Rice on the side, spinach wilted into the hot rice. ~340g is about 16 wings, bone-in weight."
+    "method": "Kirkland crispy wings straight from frozen: air fry 400F ~12-14 min (flip halfway), toss in 1-2 of the included Classic Buffalo sauce packets. Rice on the side, spinach wilted into the hot rice. ~340g is about 16 wings, bone-in weight.",
+    "notes": ""
   },
   {
     "id": "oats-honey-grapes",
@@ -1024,7 +1027,8 @@
         "food": "grapes",
         "g": 80
       }
-    ]
+    ],
+    "notes": ""
   },
   {
     "id": "fage-granola-bowl",
@@ -1046,7 +1050,8 @@
         "food": "honey",
         "g": 15
       }
-    ]
+    ],
+    "notes": ""
   },
   {
     "id": "fage-honey-nightcap",
@@ -1064,7 +1069,8 @@
         "food": "grapes",
         "g": 80
       }
-    ]
+    ],
+    "notes": ""
   },
   {
     "id": "teriyaki-chicken-rice",
@@ -1119,10 +1125,6 @@
       },
       {
         "food": "tomato",
-        "g": 60
-      },
-      {
-        "food": "salsa-tostitos-mild",
         "g": 60
       },
       {
@@ -1233,10 +1235,6 @@
         "g": 50
       },
       {
-        "food": "salsa-tostitos-mild",
-        "g": 60
-      },
-      {
         "food": "fage-0",
         "g": 30
       },
@@ -1245,11 +1243,11 @@
         "g": 150
       }
     ],
-    "notes": "Season + cook the chicken (leftover taco seasoning works), chop, build in a dry pan. Salsa + Fage to dip. Broccoli: microwave 150g from frozen, on the side (or chopped into the filling)."
+    "notes": "Season + cook the chicken (leftover taco seasoning works), chop, build in a dry pan. Fage to dip. Broccoli: microwave 150g from frozen, on the side (or chopped into the filling)."
   },
   {
     "id": "nj-egg-scramble-rice",
-    "name": "Egg scramble + rice + salsa",
+    "name": "Egg scramble + rice",
     "items": [
       {
         "food": "egg",
@@ -1262,13 +1260,9 @@
       {
         "food": "lettuce",
         "g": 50
-      },
-      {
-        "food": "salsa-tostitos-mild",
-        "g": 40
       }
     ],
-    "notes": "5 eggs scrambled, 1 microwave rice pouch (90 s), salsa on top, lettuce on the side."
+    "notes": "5 eggs scrambled, 1 microwave rice pouch (90 s), lettuce on the side."
   },
   {
     "id": "nj-oats-soy-grapes",
@@ -1320,7 +1314,7 @@
   },
   {
     "id": "nj-beef-rice-bowl",
-    "name": "Beef rice bowl + salsa",
+    "name": "Beef rice bowl",
     "slot": "main",
     "meat": "beef",
     "items": [
@@ -1335,13 +1329,9 @@
       {
         "food": "broccoli-frozen",
         "g": 100
-      },
-      {
-        "food": "salsa-tostitos-mild",
-        "g": 40
       }
     ],
-    "notes": "Brown the beef with salt/garlic/chili, over rice, salsa on top."
+    "notes": "Brown the beef with salt/garlic/chili, over rice."
   },
   {
     "id": "nj-buffalo-chicken-rice",
@@ -1413,7 +1403,8 @@
         "food": "grapes",
         "g": 80
       }
-    ]
+    ],
+    "notes": ""
   },
   {
     "id": "nj-post-lift-fage-oats",
@@ -1507,15 +1498,11 @@
         "g": 120
       },
       {
-        "food": "salsa-tostitos-mild",
-        "g": 40
-      },
-      {
         "food": "fairlife-milk-2",
         "g": 250
       }
     ],
-    "notes": "3 eggs scrambled, half a Ready Rice pouch, salsa on top. Glass of Fairlife."
+    "notes": "3 eggs scrambled, half a Ready Rice pouch. Glass of Fairlife."
   },
   {
     "id": "chobani-drink-snack",
@@ -1548,7 +1535,8 @@
         "food": "grapes",
         "g": 80
       }
-    ]
+    ],
+    "notes": ""
   },
   {
     "id": "nj-fage-nightcap-bs",
@@ -1566,7 +1554,8 @@
         "food": "grapes",
         "g": 80
       }
-    ]
+    ],
+    "notes": ""
   },
   {
     "id": "nj-teriyaki-chicken-rice",
@@ -1610,10 +1599,6 @@
       {
         "food": "broccoli-frozen",
         "g": 100
-      },
-      {
-        "food": "salsa-tostitos-mild",
-        "g": 50
       }
     ],
     "notes": "Chicken RAW weight. Season, sear or bake, slice over rice; salsa on top."
@@ -1670,7 +1655,7 @@
   },
   {
     "id": "nj-beef-rice-bowl-cut",
-    "name": "Beef rice bowl + salsa",
+    "name": "Beef rice bowl",
     "slot": "main",
     "meat": "beef",
     "items": [
@@ -1685,10 +1670,6 @@
       {
         "food": "broccoli-frozen",
         "g": 100
-      },
-      {
-        "food": "salsa-tostitos-mild",
-        "g": 40
       }
     ],
     "notes": "Beef RAW weight. Brown and drain. Rice weighed dry."
@@ -1756,15 +1737,11 @@
         "g": 15
       },
       {
-        "food": "salsa-tostitos-mild",
-        "g": 40
-      },
-      {
         "food": "fairlife-milk-2",
         "g": 250
       }
     ],
-    "notes": "3 eggs scrambled into 2 warm street-taco tortillas, cheddar and salsa on top. Glass of Fairlife."
+    "notes": "3 eggs scrambled into 2 warm street-taco tortillas, cheddar on top (hot sauce if you want). Glass of Fairlife."
   },
   {
     "id": "nj-egg-sandwich",
@@ -1935,7 +1912,7 @@
   },
   {
     "id": "nj-chicken-quesadilla-cut",
-    "name": "Chicken quesadilla + salsa",
+    "name": "Chicken quesadilla",
     "slot": "main",
     "meat": "chicken",
     "items": [
@@ -1952,15 +1929,11 @@
         "g": 25
       },
       {
-        "food": "salsa-tostitos-mild",
-        "g": 50
-      },
-      {
         "food": "fage-bestself-0",
         "g": 40
       }
     ],
-    "notes": "Chicken RAW weight. Sear and dice. Half the tortilla: cheese, chicken; fold; 3 min a side in a dry pan. Salsa and Fage (sour-cream stand-in) for dipping."
+    "notes": "Chicken RAW weight. Sear and dice. Half the tortilla: cheese, chicken; fold; 3 min a side in a dry pan. Fage (sour-cream stand-in) for dipping."
   },
   {
     "id": "nj-smash-burgers-cut",
@@ -2026,15 +1999,11 @@
         "g": 50
       },
       {
-        "food": "salsa-tostitos-mild",
-        "g": 40
-      },
-      {
         "food": "fage-bestself-0",
         "g": 30
       }
     ],
-    "notes": "Beef RAW weight (cooked Tuesday). Reheat with the taco seasoning + a splash of water until it clings. 3 warm tortillas, cheddar, lettuce, tomato, salsa, Fage."
+    "notes": "Beef RAW weight (cooked Tuesday). Reheat with the taco seasoning + a splash of water until it clings. 3 warm tortillas, cheddar, lettuce, tomato, Fage."
   },
   {
     "id": "nj-lamb-garlic-potatoes",
@@ -2163,7 +2132,8 @@
         "food": "granola-cascadian-blueberry",
         "g": 25
       }
-    ]
+    ],
+    "notes": ""
   },
   {
     "id": "nj-fage-kiwi-pistachio",
@@ -2204,7 +2174,8 @@
         "food": "honey",
         "g": 15
       }
-    ]
+    ],
+    "notes": ""
   },
   {
     "id": "nj-fairlife-mango-snack",
@@ -2252,7 +2223,8 @@
         "food": "mango",
         "g": 100
       }
-    ]
+    ],
+    "notes": ""
   },
   {
     "id": "nj-fage-fruit-crunch-bowl",
@@ -2274,7 +2246,8 @@
         "food": "mango",
         "g": 100
       }
-    ]
+    ],
+    "notes": ""
   },
   {
     "id": "nj-prelift-fruit",

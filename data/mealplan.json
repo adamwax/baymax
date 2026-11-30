@@ -4634,10 +4634,6 @@
               "g": 120
             },
             {
-              "food": "salsa-tostitos-mild",
-              "g": 40
-            },
-            {
               "food": "fairlife-milk-2",
               "g": 250
             }
@@ -4661,26 +4657,26 @@
         },
         {
           "slot": "lunch",
-          "meal": "nj-salsa-chicken-bowl",
+          "meal": "nj-buffalo-chicken-rice-cut",
           "items": [
             {
               "food": "chicken-breast-raw",
-              "g": 270
+              "g": 250
             },
             {
               "food": "ready-rice-jasmine",
               "g": 241
             },
             {
-              "food": "lettuce",
-              "g": 60
+              "food": "broccoli-frozen",
+              "g": 100
             },
             {
-              "food": "salsa-tostitos-mild",
-              "g": 40
+              "food": "franks-redhot",
+              "g": 20
             }
           ],
-          "time": "15:00",
+          "time": "14:00",
           "status": "planned",
           "gcal": "85i7ivknkplcbroftrrv09qbe0"
         },
@@ -4789,10 +4785,6 @@
             {
               "food": "cheddar-shredded",
               "g": 15
-            },
-            {
-              "food": "salsa-tostitos-mild",
-              "g": 40
             },
             {
               "food": "fairlife-milk-2",
@@ -5128,10 +5120,6 @@
               "g": 120
             },
             {
-              "food": "salsa-tostitos-mild",
-              "g": 40
-            },
-            {
               "food": "fairlife-milk-2",
               "g": 250
             }
@@ -5245,10 +5233,6 @@
               "g": 50
             },
             {
-              "food": "salsa-tostitos-mild",
-              "g": 40
-            },
-            {
               "food": "fage-bestself-0",
               "g": 30
             }
@@ -5299,10 +5283,6 @@
             {
               "food": "cheddar-shredded",
               "g": 15
-            },
-            {
-              "food": "salsa-tostitos-mild",
-              "g": 40
             },
             {
               "food": "fairlife-milk-2",
@@ -5638,10 +5618,6 @@
               "g": 120
             },
             {
-              "food": "salsa-tostitos-mild",
-              "g": 40
-            },
-            {
               "food": "fairlife-milk-2",
               "g": 250
             }
@@ -5665,10 +5641,6 @@
             {
               "food": "cheddar-shredded",
               "g": 25
-            },
-            {
-              "food": "salsa-tostitos-mild",
-              "g": 50
             },
             {
               "food": "fage-bestself-0",

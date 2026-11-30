@@ -7363,10 +7363,10 @@
   },
   {
     "date": "2026-11-29",
-    "kcal": 2504,
-    "protein": 137,
-    "carbs": 259,
-    "fat": 101,
+    "kcal": 2601,
+    "protein": 140,
+    "carbs": 270,
+    "fat": 106,
     "meals": [],
     "method": "reported-as-eaten. Restaurant sandwich estimated from photo + published menu ingredients.",
     "deviations": [
@@ -7433,7 +7433,7 @@
         "fat": 5
       },
       {
-        "desc": "~23:59 Fage bowl as planned: 250g Fage BestSelf 0% + 20g honey + 80g grapes (amounts assumed).",
+        "desc": "~23:59 Fage bowl: 250g Fage BestSelf 0% + 20g honey + 60g blackberries + 30g Cascadian granola (Adam confirmed 11/30; 'usual amounts' for Fage/honey).",
         "at": "2026-11-29T23:59",
         "items": [
           {
@@ -7447,15 +7447,20 @@
             "at": "2026-11-29T23:59"
           },
           {
-            "food": "grapes",
-            "g": 80,
+            "food": "blackberries",
+            "g": 60,
+            "at": "2026-11-29T23:59"
+          },
+          {
+            "food": "granola-cascadian-blueberry",
+            "g": 30,
             "at": "2026-11-29T23:59"
           }
         ],
-        "kcal": 248,
-        "protein": 27,
-        "carbs": 40,
-        "fat": 0
+        "kcal": 345,
+        "protein": 30,
+        "carbs": 51,
+        "fat": 5
       }
     ],
     "notes": ""
