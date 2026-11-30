@@ -7363,10 +7363,10 @@
   },
   {
     "date": "2026-11-29",
-    "kcal": 2601,
-    "protein": 140,
-    "carbs": 270,
-    "fat": 106,
+    "kcal": 2256,
+    "protein": 110,
+    "carbs": 219,
+    "fat": 101,
     "meals": [],
     "method": "reported-as-eaten. Restaurant sandwich estimated from photo + published menu ingredients.",
     "deviations": [
@@ -7431,46 +7431,16 @@
         "protein": 14,
         "carbs": 6,
         "fat": 5
-      },
-      {
-        "desc": "~23:59 Fage bowl: 250g Fage BestSelf 0% + 20g honey + 60g blackberries + 30g Cascadian granola (Adam confirmed 11/30; 'usual amounts' for Fage/honey).",
-        "at": "2026-11-29T23:59",
-        "items": [
-          {
-            "food": "fage-bestself-0",
-            "g": 250,
-            "at": "2026-11-29T23:59"
-          },
-          {
-            "food": "honey",
-            "g": 20,
-            "at": "2026-11-29T23:59"
-          },
-          {
-            "food": "blackberries",
-            "g": 60,
-            "at": "2026-11-29T23:59"
-          },
-          {
-            "food": "granola-cascadian-blueberry",
-            "g": 30,
-            "at": "2026-11-29T23:59"
-          }
-        ],
-        "kcal": 345,
-        "protein": 30,
-        "carbs": 51,
-        "fat": 5
       }
     ],
     "notes": ""
   },
   {
     "date": "2026-11-30",
-    "kcal": 721,
-    "protein": 60,
-    "carbs": 77,
-    "fat": 17,
+    "kcal": 1066,
+    "protein": 90,
+    "carbs": 128,
+    "fat": 22,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -7503,6 +7473,36 @@
         "protein": 60,
         "carbs": 77,
         "fat": 17
+      },
+      {
+        "desc": "16:24 Fage fruit crunch bowl per the plan: 250g Fage BestSelf 0% lactose-free plain Greek yogurt + 20g Honey + 60g Blackberries + 30g Cascadian Farm No Added Sugar Blueberry Vanilla Granola. Fage bowl this morning: 250g Fage + 20g honey + 60g blackberries + 30g granola (Fage/honey 'usual amounts'). Earlier mislogged on 11/29.",
+        "at": "2026-11-30T16:24",
+        "items": [
+          {
+            "food": "fage-bestself-0",
+            "g": 250,
+            "at": "2026-11-30T16:24"
+          },
+          {
+            "food": "honey",
+            "g": 20,
+            "at": "2026-11-30T16:24"
+          },
+          {
+            "food": "blackberries",
+            "g": 60,
+            "at": "2026-11-30T16:24"
+          },
+          {
+            "food": "granola-cascadian-blueberry",
+            "g": 30,
+            "at": "2026-11-30T16:24"
+          }
+        ],
+        "kcal": 345,
+        "protein": 30,
+        "carbs": 51,
+        "fat": 5
       }
     ],
     "notes": ""

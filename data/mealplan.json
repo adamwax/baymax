@@ -4623,23 +4623,27 @@
       "slots": [
         {
           "slot": "breakfast",
-          "meal": "nj-egg-rice-breakfast",
+          "meal": "nj-fage-fruit-crunch-bowl",
           "items": [
             {
-              "food": "egg",
-              "g": 150
-            },
-            {
-              "food": "ready-rice-jasmine",
-              "g": 120
-            },
-            {
-              "food": "fairlife-milk-2",
+              "food": "fage-bestself-0",
               "g": 250
+            },
+            {
+              "food": "honey",
+              "g": 20
+            },
+            {
+              "food": "blackberries",
+              "g": 60
+            },
+            {
+              "food": "granola-cascadian-blueberry",
+              "g": 30
             }
           ],
-          "time": "08:30",
-          "status": "skipped",
+          "time": "10:00",
+          "status": "eaten",
           "gcal": "4mk8nahogtj9vffb8f12bdlalg"
         },
         {
