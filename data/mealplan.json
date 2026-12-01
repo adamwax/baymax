@@ -4737,10 +4737,6 @@
             {
               "food": "broccoli-frozen",
               "g": 100
-            },
-            {
-              "food": "olive-oil",
-              "g": 5
             }
           ],
           "time": "21:45",
@@ -4785,10 +4781,6 @@
             {
               "food": "tortilla-street-taco",
               "count": 2
-            },
-            {
-              "food": "cheddar-shredded",
-              "g": 15
             },
             {
               "food": "fairlife-milk-2",
@@ -4902,10 +4894,6 @@
             {
               "food": "potato-roll",
               "count": 2
-            },
-            {
-              "food": "cheddar-sliced-sargento",
-              "count": 1
             },
             {
               "food": "pickle-chips",
@@ -5225,10 +5213,6 @@
               "count": 3
             },
             {
-              "food": "cheddar-shredded",
-              "g": 15
-            },
-            {
               "food": "lettuce",
               "g": 30
             },
@@ -5255,7 +5239,7 @@
             },
             {
               "food": "honey",
-              "g": 15
+              "g": 5
             },
             {
               "food": "grapes",
@@ -5547,7 +5531,7 @@
           "items": [
             {
               "food": "ground-beef-85",
-              "g": 219
+              "g": 180
             },
             {
               "food": "white-rice-dry",
