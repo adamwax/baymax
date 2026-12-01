@@ -7437,10 +7437,10 @@
   },
   {
     "date": "2026-11-30",
-    "kcal": 2032,
-    "protein": 177,
-    "carbs": 221,
-    "fat": 48,
+    "kcal": 2376,
+    "protein": 189,
+    "carbs": 265,
+    "fat": 62,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -7550,12 +7550,12 @@
         "fat": 6
       },
       {
-        "desc": "~22:00 Leftover baked feta pasta (penne, feta, olive oil, cherry tomatoes), ~210g = 382g plate minus ~170g cooked chicken. ESTIMATE ~200 kcal/100g (7P/25C/8F).",
+        "desc": "~22:00 Leftover baked feta pasta (penne, feta, olive oil, cherry tomatoes, a few ham-looking bits), 382g weighed, pasta only (chicken eaten separately). ESTIMATE ~200 kcal/100g (7P/25C/8F).",
         "at": "2026-11-30T22:00",
-        "kcal": 420,
-        "protein": 15,
-        "carbs": 52,
-        "fat": 17
+        "kcal": 764,
+        "protein": 27,
+        "carbs": 96,
+        "fat": 31
       }
     ],
     "notes": ""
