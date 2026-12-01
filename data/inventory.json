@@ -2024,6 +2024,26 @@
       "g": 363,
       "source": "chat",
       "note": "Not in the fridge (Adam 11/30): the 11/26-thawed tray k192 was never there or already gone."
+    },
+    {
+      "id": "k207",
+      "at": "2026-11-30T21:45",
+      "type": "move",
+      "food": "chicken-breast-raw",
+      "g": 230,
+      "where": "freezer",
+      "to": "fridge",
+      "source": "chat"
+    },
+    {
+      "id": "k208",
+      "at": "2026-11-30T21:45",
+      "type": "move",
+      "food": "ground-beef-85",
+      "g": 519,
+      "where": "freezer",
+      "to": "fridge",
+      "source": "chat"
     }
   ],
   "legacy": [
