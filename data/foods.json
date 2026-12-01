@@ -1100,6 +1100,23 @@
     "notes": "Jared haul 7/20. per100g ESTIMATE pending FDC fetch (rate-limited); cayenne-based, safe per profile (bell pepper only)"
   },
   {
+    "id": "bbq-sauce-bowl-basket",
+    "name": "Bowl & Basket Original BBQ sauce (ShopRite)",
+    "store": "shoprite",
+    "fdcType": "label",
+    "weighed": "raw",
+    "per100g": {
+      "kcal": 189,
+      "protein": 0,
+      "fat": 0,
+      "carbs": 48.6,
+      "fiber": 0,
+      "sodium": 784
+    },
+    "allergyChecked": "2026-12-01",
+    "notes": "label: 2 Tbsp (37g) = 70 kcal / 0P / 18C / 0F, 290mg Na. Contains tamarind (botanical legume, not on the allergy list); Adam confirmed he's fine with it 12/1. Sweet Baby Ray's clone."
+  },
+  {
     "id": "granola-very-berry",
     "name": "Very Berry Granola (Trader Joe's)",
     "store": "traderjoes",
