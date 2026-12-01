@@ -7437,9 +7437,9 @@
   },
   {
     "date": "2026-11-30",
-    "kcal": 1236,
-    "protein": 110,
-    "carbs": 142,
+    "kcal": 1340,
+    "protein": 111,
+    "carbs": 169,
     "fat": 25,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
@@ -7518,6 +7518,21 @@
         "protein": 20,
         "carbs": 14,
         "fat": 3
+      },
+      {
+        "desc": "21:36 Pre-lift fruit (fast carbs) per the plan: 150g Grapes, red or black seedless, raw.",
+        "at": "2026-11-30T21:36",
+        "items": [
+          {
+            "food": "grapes",
+            "g": 150,
+            "at": "2026-11-30T21:36"
+          }
+        ],
+        "kcal": 104,
+        "protein": 1,
+        "carbs": 27,
+        "fat": 0
       }
     ],
     "notes": ""
