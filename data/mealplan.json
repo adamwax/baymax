@@ -4813,8 +4813,7 @@
             }
           ],
           "time": "11:15",
-          "status": "skipped",
-          "gcal": "an9acreo1v7qun894f810rqov8"
+          "status": "skipped"
         },
         {
           "slot": "lunch",
@@ -4853,10 +4852,9 @@
               "g": 15
             }
           ],
-          "time": "13:35",
+          "time": "11:15",
           "status": "skipped",
-          "gcal": "9l80b4kqrqh0q23fdnf6ih5pso",
-          "note": "Lunch out with Grandma; log as a deviation once reported."
+          "note": "Lunch at Lion's Gate w/ Grandma & Mom (Adam's own event); log as a deviation once reported."
         },
         {
           "slot": "snack",
