@@ -4772,6 +4772,31 @@
       "slots": [
         {
           "slot": "breakfast",
+          "meal": "nj-fage-mango-bowl",
+          "items": [
+            {
+              "food": "fage-bestself-0",
+              "g": 200
+            },
+            {
+              "food": "mango",
+              "g": 120
+            },
+            {
+              "food": "honey",
+              "g": 15
+            },
+            {
+              "food": "granola-cascadian-blueberry",
+              "g": 25
+            }
+          ],
+          "time": "08:30",
+          "status": "planned",
+          "gcal": "7j65pcgujo05fk1fr40mrh4tpk"
+        },
+        {
+          "slot": "brunch",
           "meal": "nj-breakfast-tacos",
           "items": [
             {
@@ -4787,9 +4812,9 @@
               "g": 250
             }
           ],
-          "time": "08:30",
+          "time": "11:15",
           "status": "planned",
-          "gcal": "7j65pcgujo05fk1fr40mrh4tpk"
+          "gcal": "an9acreo1v7qun894f810rqov8"
         },
         {
           "slot": "lunch",
@@ -4828,34 +4853,22 @@
               "g": 15
             }
           ],
-          "time": "11:15",
+          "time": "14:00",
           "status": "planned",
           "gcal": "9l80b4kqrqh0q23fdnf6ih5pso"
         },
         {
-          "slot": "pre-lift",
-          "meal": "nj-fage-mango-bowl",
+          "slot": "snack",
+          "meal": "chobani-drink-snack",
           "items": [
             {
-              "food": "fage-bestself-0",
-              "g": 200
-            },
-            {
-              "food": "mango",
-              "g": 120
-            },
-            {
-              "food": "honey",
-              "g": 15
-            },
-            {
-              "food": "granola-cascadian-blueberry",
-              "g": 25
+              "food": "chobani-20g-strawberry",
+              "count": 1
             }
           ],
-          "time": "13:00",
+          "time": "16:15",
           "status": "planned",
-          "gcal": "an9acreo1v7qun894f810rqov8"
+          "gcal": "i7g5lchvdt1logre22cs9081hc"
         },
         {
           "slot": "pre-lift-fruit",
@@ -4866,22 +4879,9 @@
               "g": 150
             }
           ],
-          "time": "13:45",
+          "time": "18:00",
           "status": "planned",
           "gcal": "jl37onnboputvaipjkif0mdtds"
-        },
-        {
-          "slot": "post-lift",
-          "meal": "chobani-drink-snack",
-          "items": [
-            {
-              "food": "chobani-20g-strawberry",
-              "count": 1
-            }
-          ],
-          "time": "16:00",
-          "status": "planned",
-          "gcal": "i7g5lchvdt1logre22cs9081hc"
         },
         {
           "slot": "dinner",
@@ -4908,7 +4908,7 @@
               "g": 40
             }
           ],
-          "time": "19:00",
+          "time": "20:00",
           "status": "planned",
           "gcal": "q1p48l7knt9nd7f9dnt5qiqnbc"
         },
@@ -4929,7 +4929,7 @@
               "g": 80
             }
           ],
-          "time": "21:30",
+          "time": "21:45",
           "status": "planned",
           "gcal": "g6k3phna4f23sqills6igeo7mk"
         }
@@ -4941,23 +4941,23 @@
       "slots": [
         {
           "slot": "breakfast",
-          "meal": "nj-egg-sandwich",
+          "meal": "nj-fage-bowl-bs",
           "items": [
             {
-              "food": "egg",
-              "g": 150
+              "food": "fage-bestself-0",
+              "g": 200
             },
             {
-              "food": "potato-roll",
-              "count": 1
+              "food": "honey",
+              "g": 20
             },
             {
-              "food": "cheddar-sliced-sargento",
-              "count": 1
+              "food": "granola-cascadian-blueberry",
+              "g": 30
             },
             {
-              "food": "fairlife-milk-2",
-              "g": 250
+              "food": "blackberries",
+              "g": 90
             }
           ],
           "time": "08:15",
@@ -4973,9 +4973,9 @@
               "count": 1
             }
           ],
-          "time": "11:30",
+          "time": "11:00",
           "status": "planned",
-          "gcal": "9h4k1cs1rmga6rsbfnk9dlb300"
+          "gcal": "viu5oknd9tu215krenln5ndhn0"
         },
         {
           "slot": "lunch",
@@ -5014,34 +5014,34 @@
               "g": 5
             }
           ],
-          "time": "14:45",
+          "time": "14:30",
           "status": "planned",
           "gcal": "4nchdhm16i6dqsp5rmfasicjd8"
         },
         {
           "slot": "afternoon",
-          "meal": "nj-fage-bowl-bs",
+          "meal": "nj-egg-sandwich",
           "items": [
             {
-              "food": "fage-bestself-0",
-              "g": 200
+              "food": "egg",
+              "g": 150
             },
             {
-              "food": "honey",
-              "g": 20
+              "food": "potato-roll",
+              "count": 1
             },
             {
-              "food": "granola-cascadian-blueberry",
-              "g": 30
+              "food": "cheddar-sliced-sargento",
+              "count": 1
             },
             {
-              "food": "blackberries",
-              "g": 90
+              "food": "fairlife-milk-2",
+              "g": 250
             }
           ],
           "time": "17:00",
           "status": "planned",
-          "gcal": "viu5oknd9tu215krenln5ndhn0"
+          "gcal": "9h4k1cs1rmga6rsbfnk9dlb300"
         },
         {
           "slot": "dinner",
@@ -5101,22 +5101,26 @@
       "slots": [
         {
           "slot": "breakfast",
-          "meal": "nj-egg-rice-breakfast",
+          "meal": "nj-fage-fruit-crunch-bowl",
           "items": [
             {
-              "food": "egg",
-              "g": 150
+              "food": "fage-bestself-0",
+              "g": 200
             },
             {
-              "food": "ready-rice-jasmine",
-              "g": 120
+              "food": "honey",
+              "g": 15
             },
             {
-              "food": "fairlife-milk-2",
-              "g": 250
+              "food": "granola-cascadian-blueberry",
+              "g": 25
+            },
+            {
+              "food": "grapes",
+              "g": 80
             }
           ],
-          "time": "07:30",
+          "time": "07:45",
           "status": "planned",
           "gcal": "aiq8jashtgkg5p1qijs5eihijg"
         },
@@ -5129,9 +5133,9 @@
               "count": 1
             }
           ],
-          "time": "11:30",
+          "time": "10:30",
           "status": "planned",
-          "gcal": "3bjd0n856svbh85f6spkl55cpc"
+          "gcal": "2tt72m6c2cdeahm3m7hiv2mqms"
         },
         {
           "slot": "lunch",
@@ -5159,7 +5163,7 @@
           "gcal": "eqnrdphk5fn4v06e9c25upge0g"
         },
         {
-          "slot": "pre-lift",
+          "slot": "pre-lift-fruit",
           "meal": "nj-prelift-fruit",
           "items": [
             {
@@ -5167,34 +5171,30 @@
               "g": 150
             }
           ],
-          "time": "15:20",
+          "time": "16:15",
           "status": "planned",
           "gcal": "2q0aj4aflqr6ill6ms22gv0gso"
         },
         {
           "slot": "post-lift",
-          "meal": "nj-fage-fruit-crunch-bowl",
+          "meal": "nj-egg-rice-breakfast",
           "items": [
             {
-              "food": "fage-bestself-0",
-              "g": 200
+              "food": "egg",
+              "g": 150
             },
             {
-              "food": "honey",
-              "g": 15
+              "food": "ready-rice-jasmine",
+              "g": 120
             },
             {
-              "food": "granola-cascadian-blueberry",
-              "g": 25
-            },
-            {
-              "food": "grapes",
-              "g": 80
+              "food": "fairlife-milk-2",
+              "g": 250
             }
           ],
-          "time": "17:15",
+          "time": "18:30",
           "status": "planned",
-          "gcal": "2tt72m6c2cdeahm3m7hiv2mqms"
+          "gcal": "3bjd0n856svbh85f6spkl55cpc"
         },
         {
           "slot": "dinner",
@@ -5225,7 +5225,7 @@
               "g": 30
             }
           ],
-          "time": "19:30",
+          "time": "20:15",
           "status": "planned",
           "gcal": "8r7fvhsd8jui0vdq2klnf2doh0"
         },
@@ -5246,7 +5246,7 @@
               "g": 80
             }
           ],
-          "time": "21:30",
+          "time": "21:45",
           "status": "planned",
           "gcal": "jln2tc662a9t629hrtgtn4r92s"
         }
@@ -5258,26 +5258,26 @@
       "slots": [
         {
           "slot": "breakfast",
-          "meal": "nj-breakfast-tacos",
+          "meal": "nj-fage-mango-bowl",
           "items": [
             {
-              "food": "egg",
-              "g": 150
+              "food": "fage-bestself-0",
+              "g": 200
             },
             {
-              "food": "tortilla-street-taco",
-              "count": 2
+              "food": "mango",
+              "g": 120
             },
             {
-              "food": "cheddar-shredded",
+              "food": "honey",
               "g": 15
             },
             {
-              "food": "fairlife-milk-2",
-              "g": 250
+              "food": "granola-cascadian-blueberry",
+              "g": 25
             }
           ],
-          "time": "07:30",
+          "time": "07:45",
           "status": "planned",
           "gcal": "l1ab08596eh29uja0rdg890gpo"
         },
@@ -5290,9 +5290,9 @@
               "count": 1
             }
           ],
-          "time": "11:30",
+          "time": "10:30",
           "status": "planned",
-          "gcal": "a7183cfqf2l3jgl6c86oe663jg"
+          "gcal": "jlf6svqlt05s8b3n8t66rbiuoc"
         },
         {
           "slot": "lunch",
@@ -5320,7 +5320,7 @@
           "gcal": "v3pk2e9dh2qe95gbf7omnooemk"
         },
         {
-          "slot": "pre-lift",
+          "slot": "pre-lift-fruit",
           "meal": "nj-prelift-fruit",
           "items": [
             {
@@ -5328,34 +5328,34 @@
               "g": 130
             }
           ],
-          "time": "15:20",
+          "time": "16:15",
           "status": "planned",
           "gcal": "m1inf4srtbdk8pi07tkd731svg"
         },
         {
           "slot": "post-lift",
-          "meal": "nj-fage-mango-bowl",
+          "meal": "nj-breakfast-tacos",
           "items": [
             {
-              "food": "fage-bestself-0",
-              "g": 200
+              "food": "egg",
+              "g": 150
             },
             {
-              "food": "mango",
-              "g": 120
+              "food": "tortilla-street-taco",
+              "count": 2
             },
             {
-              "food": "honey",
+              "food": "cheddar-shredded",
               "g": 15
             },
             {
-              "food": "granola-cascadian-blueberry",
-              "g": 25
+              "food": "fairlife-milk-2",
+              "g": 250
             }
           ],
-          "time": "17:15",
+          "time": "18:30",
           "status": "planned",
-          "gcal": "jlf6svqlt05s8b3n8t66rbiuoc"
+          "gcal": "a7183cfqf2l3jgl6c86oe663jg"
         },
         {
           "slot": "dinner",
@@ -5390,7 +5390,7 @@
               "g": 3
             }
           ],
-          "time": "19:30",
+          "time": "20:15",
           "status": "planned",
           "gcal": "o8ke05uj3f0gtjq44l8r50deic"
         },
@@ -5411,7 +5411,7 @@
               "g": 100
             }
           ],
-          "time": "21:30",
+          "time": "21:45",
           "status": "planned",
           "gcal": "c98kdc95i800ivuqe3b4j04f88"
         }
@@ -5423,6 +5423,31 @@
       "slots": [
         {
           "slot": "breakfast",
+          "meal": "nj-fage-bowl-bs",
+          "items": [
+            {
+              "food": "fage-bestself-0",
+              "g": 200
+            },
+            {
+              "food": "honey",
+              "g": 20
+            },
+            {
+              "food": "granola-cascadian-blueberry",
+              "g": 30
+            },
+            {
+              "food": "grapes",
+              "g": 80
+            }
+          ],
+          "time": "09:30",
+          "status": "planned",
+          "gcal": "emhp9bhaloqm6jo78v08mmqg4k"
+        },
+        {
+          "slot": "brunch",
           "meal": "nj-egg-sandwich",
           "items": [
             {
@@ -5442,9 +5467,9 @@
               "g": 250
             }
           ],
-          "time": "09:30",
+          "time": "12:00",
           "status": "planned",
-          "gcal": "emhp9bhaloqm6jo78v08mmqg4k"
+          "gcal": "se2s7eni76grbvquq50n918bu4"
         },
         {
           "slot": "lunch",
@@ -5479,7 +5504,7 @@
               "g": 30
             }
           ],
-          "time": "12:30",
+          "time": "14:30",
           "status": "planned",
           "gcal": "hldph796du0s9r85ft4109n1vo"
         },
@@ -5496,34 +5521,9 @@
               "g": 100
             }
           ],
-          "time": "15:00",
-          "status": "planned",
-          "gcal": "frc22p4lgfu3p4rfkk4lk86aj0"
-        },
-        {
-          "slot": "afternoon",
-          "meal": "nj-fage-bowl-bs",
-          "items": [
-            {
-              "food": "fage-bestself-0",
-              "g": 200
-            },
-            {
-              "food": "honey",
-              "g": 20
-            },
-            {
-              "food": "granola-cascadian-blueberry",
-              "g": 30
-            },
-            {
-              "food": "grapes",
-              "g": 80
-            }
-          ],
           "time": "17:00",
           "status": "planned",
-          "gcal": "se2s7eni76grbvquq50n918bu4"
+          "gcal": "frc22p4lgfu3p4rfkk4lk86aj0"
         },
         {
           "slot": "dinner",
@@ -5595,6 +5595,31 @@
       "slots": [
         {
           "slot": "breakfast",
+          "meal": "nj-fage-fruit-crunch-bowl",
+          "items": [
+            {
+              "food": "fage-bestself-0",
+              "g": 200
+            },
+            {
+              "food": "honey",
+              "g": 15
+            },
+            {
+              "food": "granola-cascadian-blueberry",
+              "g": 25
+            },
+            {
+              "food": "mango",
+              "g": 100
+            }
+          ],
+          "time": "09:30",
+          "status": "planned",
+          "gcal": "2n5jpt8ev9l9u3uamtiktiqgfc"
+        },
+        {
+          "slot": "brunch",
           "meal": "nj-egg-rice-breakfast",
           "items": [
             {
@@ -5610,9 +5635,9 @@
               "g": 250
             }
           ],
-          "time": "09:30",
+          "time": "12:00",
           "status": "planned",
-          "gcal": "2n5jpt8ev9l9u3uamtiktiqgfc"
+          "gcal": "2p2ot6v27fkqm4e3dli2q92v4o"
         },
         {
           "slot": "lunch",
@@ -5635,7 +5660,7 @@
               "g": 40
             }
           ],
-          "time": "12:30",
+          "time": "14:30",
           "status": "planned",
           "gcal": "jdhrpn11ec6trpar4ci1l1iseo"
         },
@@ -5652,34 +5677,9 @@
               "g": 120
             }
           ],
-          "time": "15:00",
-          "status": "planned",
-          "gcal": "h3qbutpqj62g0ukfieejkbq1bk"
-        },
-        {
-          "slot": "afternoon",
-          "meal": "nj-fage-fruit-crunch-bowl",
-          "items": [
-            {
-              "food": "fage-bestself-0",
-              "g": 200
-            },
-            {
-              "food": "honey",
-              "g": 15
-            },
-            {
-              "food": "granola-cascadian-blueberry",
-              "g": 25
-            },
-            {
-              "food": "mango",
-              "g": 100
-            }
-          ],
           "time": "17:00",
           "status": "planned",
-          "gcal": "2p2ot6v27fkqm4e3dli2q92v4o"
+          "gcal": "h3qbutpqj62g0ukfieejkbq1bk"
         },
         {
           "slot": "dinner",
