@@ -7437,10 +7437,10 @@
   },
   {
     "date": "2026-11-30",
-    "kcal": 1340,
-    "protein": 111,
-    "carbs": 169,
-    "fat": 25,
+    "kcal": 2032,
+    "protein": 177,
+    "carbs": 221,
+    "fat": 48,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -7533,6 +7533,29 @@
         "protein": 1,
         "carbs": 27,
         "fat": 0
+      },
+      {
+        "desc": "21:40 Buffalo chicken, rice + broccoli per the plan: 227g Chicken breast, boneless skinless, raw. Chicken (cooked lunch half) mixed into leftover feta pasta; 382g plate total incl. ~170g cooked chicken. No rice/broccoli (none reported).",
+        "at": "2026-11-30T21:40",
+        "items": [
+          {
+            "food": "chicken-breast-raw",
+            "g": 227,
+            "at": "2026-11-30T21:40"
+          }
+        ],
+        "kcal": 272,
+        "protein": 51,
+        "carbs": 0,
+        "fat": 6
+      },
+      {
+        "desc": "~22:00 Leftover baked feta pasta (penne, feta, olive oil, cherry tomatoes), ~210g = 382g plate minus ~170g cooked chicken. ESTIMATE ~200 kcal/100g (7P/25C/8F).",
+        "at": "2026-11-30T22:00",
+        "kcal": 420,
+        "protein": 15,
+        "carbs": 52,
+        "fat": 17
       }
     ],
     "notes": ""
