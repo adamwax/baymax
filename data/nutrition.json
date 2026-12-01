@@ -7562,10 +7562,10 @@
   },
   {
     "date": "2026-12-01",
-    "kcal": 1525,
-    "protein": 115,
-    "carbs": 155,
-    "fat": 49,
+    "kcal": 1591,
+    "protein": 101,
+    "carbs": 189,
+    "fat": 47,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -7609,20 +7609,20 @@
         "fiber": 3
       },
       {
-        "desc": "~17:35 home plate (pre-lift): rotisserie chicken breast meat, skinless ~170g + roasted Brussels sprouts ~150g (w/ ~1 tbsp oil) + half pouch Ben's Ready Rice Jasmine (120g). Chicken/sprouts were the family's (not tracked stock); estimated from photo.",
+        "desc": "~17:35 home plate (pre-lift): rotisserie chicken breast meat, skinless 115g + roasted Brussels sprouts 135g cooked (roasted in oil, ~9g est.) + full pouch Ben's Ready Rice Jasmine (241g). Chicken/sprouts were the family's (not tracked stock); weights reported by Adam.",
         "at": "2026-12-01T17:35",
         "items": [
           {
             "food": "ready-rice-jasmine",
-            "g": 120,
+            "g": 241,
             "at": "2026-12-01T17:35"
           }
         ],
-        "kcal": 623,
-        "protein": 57,
-        "carbs": 49,
-        "fat": 21,
-        "fiber": 5
+        "kcal": 689,
+        "protein": 43,
+        "carbs": 83,
+        "fat": 19,
+        "fiber": 6
       }
     ],
     "notes": ""

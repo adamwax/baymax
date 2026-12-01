@@ -4888,7 +4888,7 @@
           "items": [
             {
               "food": "ground-beef-85",
-              "g": 150
+              "g": 225
             },
             {
               "food": "potato-roll",
@@ -4905,6 +4905,10 @@
             {
               "food": "tomato",
               "g": 40
+            },
+            {
+              "food": "fairlife-milk-2",
+              "g": 250
             }
           ],
           "time": "20:00",
@@ -4929,7 +4933,7 @@
             }
           ],
           "time": "21:45",
-          "status": "planned",
+          "status": "skipped",
           "gcal": "g6k3phna4f23sqills6igeo7mk"
         }
       ]
