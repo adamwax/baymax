@@ -7562,10 +7562,10 @@
   },
   {
     "date": "2026-12-01",
-    "kcal": 282,
-    "protein": 24,
-    "carbs": 42,
-    "fat": 4,
+    "kcal": 902,
+    "protein": 58,
+    "carbs": 106,
+    "fat": 28,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -7598,6 +7598,15 @@
         "protein": 24,
         "carbs": 42,
         "fat": 4
+      },
+      {
+        "desc": "~12:00 Lion's Gate bistro (lunch w/ Grandma & Mom, replaced honey-garlic chicken): everything bagel (~120g deli bagel) + chicken salad (~140g, mayo-based) + lettuce + tomato. Estimated from photo; macaroni salad on the table was not his.",
+        "at": "2026-12-01T12:00",
+        "kcal": 620,
+        "protein": 34,
+        "carbs": 64,
+        "fat": 24,
+        "fiber": 3
       }
     ],
     "notes": ""
