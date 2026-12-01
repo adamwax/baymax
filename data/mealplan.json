@@ -4857,19 +4857,6 @@
           "note": "Lunch at Lion's Gate w/ Grandma & Mom (Adam's own event); log as a deviation once reported."
         },
         {
-          "slot": "snack",
-          "meal": "chobani-drink-snack",
-          "items": [
-            {
-              "food": "chobani-20g-strawberry",
-              "count": 1
-            }
-          ],
-          "time": "17:30",
-          "status": "planned",
-          "gcal": "i7g5lchvdt1logre22cs9081hc"
-        },
-        {
           "slot": "pre-lift-fruit",
           "meal": "nj-prelift-fruit",
           "items": [
@@ -4879,8 +4866,21 @@
             }
           ],
           "time": "18:00",
-          "status": "planned",
+          "status": "skipped",
           "gcal": "jl37onnboputvaipjkif0mdtds"
+        },
+        {
+          "slot": "snack",
+          "meal": "chobani-drink-snack",
+          "items": [
+            {
+              "food": "chobani-20g-strawberry",
+              "count": 1
+            }
+          ],
+          "time": "19:45",
+          "status": "planned",
+          "gcal": "i7g5lchvdt1logre22cs9081hc"
         },
         {
           "slot": "dinner",
@@ -4917,7 +4917,7 @@
           "items": [
             {
               "food": "fage-bestself-0",
-              "g": 150
+              "g": 200
             },
             {
               "food": "honey",
