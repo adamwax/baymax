@@ -4813,7 +4813,7 @@
             }
           ],
           "time": "11:15",
-          "status": "planned",
+          "status": "skipped",
           "gcal": "an9acreo1v7qun894f810rqov8"
         },
         {
@@ -4854,8 +4854,9 @@
             }
           ],
           "time": "14:00",
-          "status": "planned",
-          "gcal": "9l80b4kqrqh0q23fdnf6ih5pso"
+          "status": "skipped",
+          "gcal": "9l80b4kqrqh0q23fdnf6ih5pso",
+          "note": "Lunch out with Grandma; log as a deviation once reported."
         },
         {
           "slot": "snack",
