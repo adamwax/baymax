@@ -2015,6 +2015,15 @@
       "where": "freezer",
       "to": "fridge",
       "source": "chat"
+    },
+    {
+      "id": "k206",
+      "at": "2026-11-30T21:37",
+      "type": "toss",
+      "food": "lamb-shoulder-chop",
+      "g": 363,
+      "source": "chat",
+      "note": "Not in the fridge (Adam 11/30): the 11/26-thawed tray k192 was never there or already gone."
     }
   ],
   "legacy": [

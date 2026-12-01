@@ -4724,11 +4724,11 @@
         },
         {
           "slot": "dinner",
-          "meal": "nj-lamb-chops-rice",
+          "meal": "nj-buffalo-chicken-rice-cut",
           "items": [
             {
-              "food": "lamb-shoulder-chop",
-              "g": 363
+              "food": "chicken-breast-raw",
+              "g": 227
             },
             {
               "food": "ready-rice-jasmine",
@@ -4739,11 +4739,11 @@
               "g": 100
             },
             {
-              "food": "lettuce",
-              "g": 60
+              "food": "olive-oil",
+              "g": 5
             }
           ],
-          "time": "21:15",
+          "time": "21:45",
           "status": "planned",
           "gcal": "3gdntc4grcdi2977i1o45dp5kg"
         },
