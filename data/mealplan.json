@@ -4792,7 +4792,7 @@
             }
           ],
           "time": "08:30",
-          "status": "planned",
+          "status": "eaten",
           "gcal": "7j65pcgujo05fk1fr40mrh4tpk"
         },
         {
@@ -4925,7 +4925,7 @@
               "g": 15
             },
             {
-              "food": "blackberries",
+              "food": "grapes",
               "g": 80
             }
           ],
@@ -4957,7 +4957,11 @@
             },
             {
               "food": "blackberries",
-              "g": 90
+              "g": 50
+            },
+            {
+              "food": "grapes",
+              "g": 40
             }
           ],
           "time": "08:15",

@@ -2044,6 +2044,13 @@
       "where": "freezer",
       "to": "fridge",
       "source": "chat"
+    },
+    {
+      "id": "k209",
+      "at": "2026-12-01T10:33",
+      "type": "undo",
+      "ref": "k200",
+      "source": "chat"
     }
   ],
   "legacy": [
