@@ -7562,12 +7562,12 @@
   },
   {
     "date": "2026-12-01",
-    "kcal": 2581,
-    "protein": 184,
-    "carbs": 250,
+    "kcal": 2448,
+    "protein": 157,
+    "carbs": 241,
     "fat": 92,
     "meals": [],
-    "method": "reported-as-eaten. DAY OPEN.",
+    "method": "reported-as-eaten.",
     "deviations": [
       {
         "desc": "10:33 Fage mango bowl per the plan: 200g Fage BestSelf 0% lactose-free plain Greek yogurt + 15g Honey + 25g Cascadian Farm No Added Sugar Blueberry Vanilla Granola + 60g Blackberries. No mango in the house (the 'mangos' were Chobani Mango & Cream); 60g blackberries instead.",
@@ -7676,21 +7676,6 @@
         "protein": 20,
         "carbs": 14,
         "fat": 3
-      },
-      {
-        "desc": "00:05 Fage + honey + fruit nightcap per the plan: 250g Fage BestSelf 0% lactose-free plain Greek yogurt. eaten ~00:05 12/2, counted to 12/1",
-        "at": "2026-12-02T00:05",
-        "items": [
-          {
-            "food": "fage-bestself-0",
-            "g": 250,
-            "at": "2026-12-02T00:05"
-          }
-        ],
-        "kcal": 133,
-        "protein": 27,
-        "carbs": 9,
-        "fat": 0
       }
     ],
     "notes": ""
