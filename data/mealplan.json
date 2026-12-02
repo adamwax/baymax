@@ -4935,19 +4935,6 @@
       "lift": false,
       "slots": [
         {
-          "slot": "snack",
-          "meal": "chobani-drink-snack",
-          "items": [
-            {
-              "food": "chobani-20g-strawberry",
-              "count": 1
-            }
-          ],
-          "time": "12:23",
-          "status": "eaten",
-          "gcal": "viu5oknd9tu215krenln5ndhn0"
-        },
-        {
           "slot": "breakfast",
           "meal": "nj-fage-bowl-bs",
           "items": [
@@ -4972,9 +4959,22 @@
               "g": 40
             }
           ],
-          "time": "12:35",
-          "status": "planned",
+          "time": "10:30",
+          "status": "eaten",
           "gcal": "5llhqrt97anf93snsrjoq4fgt8"
+        },
+        {
+          "slot": "snack",
+          "meal": "chobani-drink-snack",
+          "items": [
+            {
+              "food": "chobani-20g-strawberry",
+              "count": 1
+            }
+          ],
+          "time": "12:23",
+          "status": "eaten",
+          "gcal": "viu5oknd9tu215krenln5ndhn0"
         },
         {
           "slot": "lunch",
