@@ -7682,10 +7682,10 @@
   },
   {
     "date": "2026-12-02",
-    "kcal": 147,
-    "protein": 2,
-    "carbs": 10,
-    "fat": 12,
+    "kcal": 317,
+    "protein": 22,
+    "carbs": 24,
+    "fat": 15,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -7696,6 +7696,21 @@
         "protein": 2,
         "carbs": 10,
         "fat": 12
+      },
+      {
+        "desc": "12:23 Chobani 20g protein drink per the plan: 296g Chobani 20g Protein drink, Strawberries & Cream (10 fl oz). drank at ~12:23 AM instead of 11:00",
+        "at": "2026-12-02T12:23",
+        "items": [
+          {
+            "food": "chobani-20g-strawberry",
+            "g": 296,
+            "at": "2026-12-02T12:23"
+          }
+        ],
+        "kcal": 170,
+        "protein": 20,
+        "carbs": 14,
+        "fat": 3
       }
     ],
     "notes": ""
