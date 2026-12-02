@@ -1445,6 +1445,24 @@
     }
   },
   {
+    "id": "lemon-juice",
+    "name": "Lemon juice",
+    "fdcType": "SR Legacy",
+    "store": "traderjoes",
+    "per100g": {
+      "kcal": 22,
+      "protein": 0.35,
+      "fat": 0.24,
+      "carbs": 6.9,
+      "fiber": 0.3
+    },
+    "allergyChecked": "2026-08-30",
+    "shelfLife": {
+      "fridgeDays": 21
+    },
+    "notes": "Bottled/squeezed lemon juice; USDA raw lemon juice values (FDC SR 09152). ~30g = juice of 1 lemon."
+  },
+  {
     "id": "garlic",
     "name": "Garlic, raw",
     "fdcId": 169230,

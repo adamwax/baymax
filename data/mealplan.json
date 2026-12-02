@@ -4985,24 +4985,16 @@
               "g": 259
             },
             {
-              "food": "white-rice-dry",
-              "g": 70
+              "food": "ready-rice-jasmine",
+              "g": 165
             },
             {
               "food": "cucumber",
               "g": 80
             },
             {
-              "food": "tomato",
-              "g": 60
-            },
-            {
               "food": "fage-bestself-0",
               "g": 60
-            },
-            {
-              "food": "lemon",
-              "count": 1
             },
             {
               "food": "garlic",
@@ -5011,6 +5003,10 @@
             {
               "food": "olive-oil",
               "g": 5
+            },
+            {
+              "food": "lemon-juice",
+              "g": 30
             }
           ],
           "time": "14:30",
@@ -5294,8 +5290,8 @@
               "g": 250
             },
             {
-              "food": "white-rice-dry",
-              "g": 80
+              "food": "ready-rice-jasmine",
+              "g": 190
             },
             {
               "food": "broccoli-frozen",
@@ -5525,8 +5521,8 @@
               "g": 130
             },
             {
-              "food": "white-rice-dry",
-              "g": 40
+              "food": "ready-rice-jasmine",
+              "g": 95
             },
             {
               "food": "broccoli-frozen",
