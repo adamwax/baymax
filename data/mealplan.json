@@ -4887,8 +4887,8 @@
           "meal": "nj-smash-burgers-cut",
           "items": [
             {
-              "food": "ground-beef-85",
-              "g": 210
+              "food": "ground-beef-80",
+              "g": 180
             },
             {
               "food": "potato-roll",
@@ -5204,7 +5204,7 @@
           "meal": "nj-beef-tacos-cut",
           "items": [
             {
-              "food": "ground-beef-85",
+              "food": "ground-beef-80",
               "g": 150
             },
             {
@@ -5533,8 +5533,8 @@
           "meal": "nj-korean-beef-bowl",
           "items": [
             {
-              "food": "ground-beef-85",
-              "g": 180
+              "food": "ground-beef-80",
+              "g": 130
             },
             {
               "food": "white-rice-dry",
