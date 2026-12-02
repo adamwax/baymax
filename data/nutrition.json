@@ -7562,10 +7562,10 @@
   },
   {
     "date": "2026-12-01",
-    "kcal": 1565,
-    "protein": 100,
-    "carbs": 187,
-    "fat": 45,
+    "kcal": 2205,
+    "protein": 136,
+    "carbs": 222,
+    "fat": 83,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -7623,6 +7623,36 @@
         "carbs": 81,
         "fat": 17,
         "fiber": 5
+      },
+      {
+        "desc": "22:18 Smash burgers (2 patties) per the plan: 180g Ground beef 80/20, raw + 53g Martin's Sandwich Potato Roll + 16g Bowl & Basket Original BBQ sauce (ShopRite) + 30g Grillo's Classic Dill Pickle Chips. 3 x 60g 80/20 patties on 1 roll w/ 16g BBQ + pickles; no lettuce/tomato",
+        "at": "2026-12-01T22:18",
+        "items": [
+          {
+            "food": "ground-beef-80",
+            "g": 180,
+            "at": "2026-12-01T22:18"
+          },
+          {
+            "food": "potato-roll",
+            "g": 53,
+            "at": "2026-12-01T22:18"
+          },
+          {
+            "food": "bbq-sauce-bowl-basket",
+            "g": 16,
+            "at": "2026-12-01T22:18"
+          },
+          {
+            "food": "pickle-chips",
+            "g": 30,
+            "at": "2026-12-01T22:18"
+          }
+        ],
+        "kcal": 640,
+        "protein": 36,
+        "carbs": 35,
+        "fat": 38
       }
     ],
     "notes": ""
