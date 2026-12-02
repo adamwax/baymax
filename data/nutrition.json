@@ -7562,10 +7562,10 @@
   },
   {
     "date": "2026-12-01",
-    "kcal": 2205,
-    "protein": 136,
-    "carbs": 222,
-    "fat": 83,
+    "kcal": 2448,
+    "protein": 157,
+    "carbs": 241,
+    "fat": 92,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -7653,6 +7653,29 @@
         "protein": 36,
         "carbs": 35,
         "fat": 38
+      },
+      {
+        "desc": "1 Lindt Lindor milk chocolate truffle (~12g, label: 3 truffles/36g = 220 kcal)",
+        "at": "2026-12-01T22:20",
+        "kcal": 73,
+        "protein": 1,
+        "carbs": 5,
+        "fat": 6
+      },
+      {
+        "desc": "22:34 Chobani 20g protein drink per the plan: 296g Chobani 20g Protein drink, Strawberries & Cream (10 fl oz). post-lift Chobani drunk late, ~22:25",
+        "at": "2026-12-01T22:34",
+        "items": [
+          {
+            "food": "chobani-20g-strawberry",
+            "g": 296,
+            "at": "2026-12-01T22:34"
+          }
+        ],
+        "kcal": 170,
+        "protein": 20,
+        "carbs": 14,
+        "fat": 3
       }
     ],
     "notes": ""
