@@ -7562,9 +7562,9 @@
   },
   {
     "date": "2026-12-01",
-    "kcal": 2448,
-    "protein": 157,
-    "carbs": 241,
+    "kcal": 2581,
+    "protein": 184,
+    "carbs": 250,
     "fat": 92,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
@@ -7676,6 +7676,21 @@
         "protein": 20,
         "carbs": 14,
         "fat": 3
+      },
+      {
+        "desc": "00:05 Fage + honey + fruit nightcap per the plan: 250g Fage BestSelf 0% lactose-free plain Greek yogurt. eaten ~00:05 12/2, counted to 12/1",
+        "at": "2026-12-02T00:05",
+        "items": [
+          {
+            "food": "fage-bestself-0",
+            "g": 250,
+            "at": "2026-12-02T00:05"
+          }
+        ],
+        "kcal": 133,
+        "protein": 27,
+        "carbs": 9,
+        "fat": 0
       }
     ],
     "notes": ""
