@@ -14077,6 +14077,77 @@
           "notes": "Second set not recorded."
         }
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "type": "legs",
+      "gym": "la fitness glassboro",
+      "notes": "Lower B (volume), ~6:45 PM, day 1 of the cut. Pre-lift: rotisserie chicken + full Ready Rice pouch ~5:35. Leg press loads are plates only (4/side = 360, 5/side = 450), sled not counted.",
+      "exercises": [
+        {
+          "name": "Leg Press",
+          "sets": [
+            {
+              "lb": 360,
+              "reps": [
+                12
+              ]
+            },
+            {
+              "lb": 450,
+              "reps": [
+                7,
+                5
+              ]
+            }
+          ],
+          "notes": "12 at 4 plates/side was easy, so added a plate for sets 2-3 per plan."
+        },
+        {
+          "name": "Leg Press Calf Raises",
+          "sets": [
+            {
+              "lb": 450,
+              "reps": [
+                10,
+                9,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Hamstring Curl",
+          "sets": [
+            {
+              "lb": 130,
+              "reps": [
+                10
+              ]
+            },
+            {
+              "lb": 145,
+              "reps": [
+                10,
+                7
+              ]
+            }
+          ],
+          "notes": "145 x 10 is a PR (prev 125 x 8)."
+        },
+        {
+          "name": "Unilateral Leg Extension",
+          "sets": [
+            {
+              "lb": 110,
+              "reps": [
+                10
+              ]
+            }
+          ],
+          "notes": "Second set not recorded."
+        }
+      ]
     }
   ]
 }
