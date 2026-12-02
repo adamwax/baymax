@@ -4944,7 +4944,7 @@
             },
             {
               "food": "honey",
-              "g": 10
+              "g": 20
             },
             {
               "food": "granola-cascadian-blueberry",
@@ -5032,10 +5032,6 @@
             {
               "food": "cheddar-sliced-sargento",
               "count": 1
-            },
-            {
-              "food": "fairlife-milk-2",
-              "g": 250
             }
           ],
           "time": "17:00",
@@ -5078,6 +5074,10 @@
             {
               "food": "fage-bestself-0",
               "g": 150
+            },
+            {
+              "food": "honey",
+              "g": 15
             }
           ],
           "time": "21:30",
