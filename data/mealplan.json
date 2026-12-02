@@ -4944,7 +4944,7 @@
             },
             {
               "food": "honey",
-              "g": 20
+              "g": 10
             },
             {
               "food": "granola-cascadian-blueberry",
@@ -5078,14 +5078,6 @@
             {
               "food": "fage-bestself-0",
               "g": 150
-            },
-            {
-              "food": "honey",
-              "g": 15
-            },
-            {
-              "food": "grapes",
-              "g": 80
             }
           ],
           "time": "21:30",
