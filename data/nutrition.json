@@ -7682,10 +7682,10 @@
   },
   {
     "date": "2026-12-02",
-    "kcal": 659,
-    "protein": 47,
-    "carbs": 79,
-    "fat": 20,
+    "kcal": 1319,
+    "protein": 117,
+    "carbs": 134,
+    "fat": 36,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -7746,6 +7746,46 @@
         "protein": 25,
         "carbs": 55,
         "fat": 5
+      },
+      {
+        "desc": "15:31 Chicken shawarma bowl + garlic yogurt per the plan: 259g Chicken breast, boneless skinless, raw + 165g Ben's Original Ready Rice Jasmine (microwave pouch, 8.5 oz) + 60g Fage BestSelf 0% lactose-free plain Greek yogurt + 5g Garlic, raw + 5g Olive oil, extra virgin + 30g Lemon juice. no cucumber in the house",
+        "at": "2026-12-02T15:31",
+        "items": [
+          {
+            "food": "chicken-breast-raw",
+            "g": 259,
+            "at": "2026-12-02T15:31"
+          },
+          {
+            "food": "ready-rice-jasmine",
+            "g": 165,
+            "at": "2026-12-02T15:31"
+          },
+          {
+            "food": "fage-bestself-0",
+            "g": 60,
+            "at": "2026-12-02T15:31"
+          },
+          {
+            "food": "garlic",
+            "g": 5,
+            "at": "2026-12-02T15:31"
+          },
+          {
+            "food": "olive-oil",
+            "g": 5,
+            "at": "2026-12-02T15:31"
+          },
+          {
+            "food": "lemon-juice",
+            "g": 30,
+            "at": "2026-12-02T15:31"
+          }
+        ],
+        "kcal": 660,
+        "protein": 70,
+        "carbs": 55,
+        "fat": 16
       }
     ],
     "notes": ""
