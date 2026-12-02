@@ -4932,7 +4932,7 @@
     },
     {
       "date": "2026-12-02",
-      "lift": false,
+      "lift": true,
       "slots": [
         {
           "slot": "breakfast",
@@ -5034,7 +5034,7 @@
               "count": 1
             }
           ],
-          "time": "17:00",
+          "time": "18:00",
           "status": "planned",
           "gcal": "9h4k1cs1rmga6rsbfnk9dlb300"
         },
@@ -5088,7 +5088,7 @@
     },
     {
       "date": "2026-12-03",
-      "lift": true,
+      "lift": false,
       "slots": [
         {
           "slot": "breakfast",
