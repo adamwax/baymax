@@ -14148,6 +14148,80 @@
           "notes": "Second set not recorded."
         }
       ]
+    },
+    {
+      "date": "2026-12-02",
+      "type": "upper",
+      "gym": "la fitness glassboro",
+      "notes": "Upper B (volume), ~4:30 PM, cut short. Moved up from Thu (Thu now rest). Pre-lift: chicken shawarma bowl ~3:00. 3 sets on incline + row (planned 4; Adam doesn't like 4-set work). Incline flies not done again.",
+      "exercises": [
+        {
+          "name": "Incline DB Press",
+          "sets": [
+            {
+              "lb": 55,
+              "perSide": true,
+              "reps": [
+                10,
+                10,
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Chest-Supported Row",
+          "sets": [
+            {
+              "lb": 160,
+              "reps": [
+                10,
+                10,
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "name": "DB Lateral Raise",
+          "sets": [
+            {
+              "lb": 25,
+              "perSide": true,
+              "reps": [
+                15,
+                12,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Unilateral DB Curl",
+          "sets": [
+            {
+              "lb": 32.5,
+              "perSide": true,
+              "reps": [
+                10,
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "name": "EZ Bar Skull Crusher",
+          "sets": [
+            {
+              "lb": 50,
+              "reps": [
+                12,
+                12
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
