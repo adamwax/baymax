@@ -1087,10 +1087,6 @@
         "g": 235
       },
       {
-        "food": "broccoli-frozen",
-        "g": 200
-      },
-      {
         "food": "teriyaki-kikkoman",
         "g": 40
       }
@@ -1130,10 +1126,6 @@
       {
         "food": "fage-0",
         "g": 40
-      },
-      {
-        "food": "broccoli-frozen",
-        "g": 150
       }
     ],
     "notes": "Brown the beef, half a seasoning packet + a splash of water. Fage instead of sour cream. Warm tortillas in a dry pan. Broccoli: microwave 150g from frozen, on the side (or chopped into the filling)."
@@ -1171,10 +1163,6 @@
       {
         "food": "tomato",
         "g": 50
-      },
-      {
-        "food": "broccoli-frozen",
-        "g": 150
       }
     ],
     "notes": "Cook + chop the chicken, toss in Frank's. Ranch drizzled, not poured (20g is ~1.5 Tbsp). Broccoli: microwave 150g from frozen, on the side (or chopped into the filling)."
@@ -1237,10 +1225,6 @@
       {
         "food": "fage-0",
         "g": 30
-      },
-      {
-        "food": "broccoli-frozen",
-        "g": 150
       }
     ],
     "notes": "Season + cook the chicken (leftover taco seasoning works), chop, build in a dry pan. Fage to dip. Broccoli: microwave 150g from frozen, on the side (or chopped into the filling)."
@@ -1304,10 +1288,6 @@
       {
         "food": "marinara-raos",
         "g": 150
-      },
-      {
-        "food": "broccoli-frozen",
-        "g": 100
       }
     ],
     "notes": "Brown the beef, drain most of the fat, simmer in the Rao's. Pasta weighed DRY. Broccoli microwaved from frozen."
@@ -1325,10 +1305,6 @@
       {
         "food": "ready-rice-jasmine",
         "g": 241
-      },
-      {
-        "food": "broccoli-frozen",
-        "g": 100
       }
     ],
     "notes": "Brown the beef with salt/garlic/chili, over rice."
@@ -1346,10 +1322,6 @@
       {
         "food": "ready-rice-jasmine",
         "g": 241
-      },
-      {
-        "food": "broccoli-frozen",
-        "g": 100
       },
       {
         "food": "franks-redhot",
@@ -1450,10 +1422,6 @@
         "g": 241
       },
       {
-        "food": "broccoli-frozen",
-        "g": 100
-      },
-      {
         "food": "lettuce",
         "g": 60
       }
@@ -1477,10 +1445,6 @@
       {
         "food": "marinara-raos",
         "g": 120
-      },
-      {
-        "food": "broccoli-frozen",
-        "g": 100
       }
     ],
     "notes": "One WHOLE tray (~0.8 lb, bone-in). Sear 4-5 min a side, slice off the bone over pasta (DRY weight) in Rao's."
@@ -1572,10 +1536,6 @@
         "g": 190
       },
       {
-        "food": "broccoli-frozen",
-        "g": 100
-      },
-      {
         "food": "teriyaki-kikkoman",
         "g": 40
       }
@@ -1595,10 +1555,6 @@
       {
         "food": "ready-rice-jasmine",
         "g": 190
-      },
-      {
-        "food": "broccoli-frozen",
-        "g": 100
       }
     ],
     "notes": "Chicken RAW weight. Season, sear or bake, slice over rice; salsa on top."
@@ -1616,10 +1572,6 @@
       {
         "food": "ready-rice-jasmine",
         "g": 190
-      },
-      {
-        "food": "broccoli-frozen",
-        "g": 100
       },
       {
         "food": "franks-redhot",
@@ -1645,10 +1597,6 @@
       {
         "food": "marinara-raos",
         "g": 100
-      },
-      {
-        "food": "broccoli-frozen",
-        "g": 100
       }
     ],
     "notes": "Beef RAW weight. Brown, drain the fat, simmer in Rao's. Pasta weighed dry."
@@ -1666,10 +1614,6 @@
       {
         "food": "ready-rice-jasmine",
         "g": 155
-      },
-      {
-        "food": "broccoli-frozen",
-        "g": 100
       }
     ],
     "notes": "Beef RAW weight. Brown and drain. Rice weighed dry."
@@ -1687,10 +1631,6 @@
       {
         "food": "ready-rice-jasmine",
         "g": 165
-      },
-      {
-        "food": "broccoli-frozen",
-        "g": 100
       }
     ],
     "notes": "Half a tray (one chop or so). Salt, pepper, sear 4 min a side to 140F, rest 5 min."
@@ -1711,10 +1651,6 @@
       },
       {
         "food": "marinara-raos",
-        "g": 100
-      },
-      {
-        "food": "broccoli-frozen",
         "g": 100
       }
     ],
@@ -1779,10 +1715,6 @@
       {
         "food": "ready-rice-jasmine",
         "g": 155
-      },
-      {
-        "food": "broccoli-frozen",
-        "g": 100
       },
       {
         "food": "soy-sauce",
@@ -2020,10 +1952,6 @@
         "g": 250
       },
       {
-        "food": "broccoli-frozen",
-        "g": 100
-      },
-      {
         "food": "olive-oil",
         "g": 5
       },
@@ -2084,10 +2012,6 @@
       {
         "food": "ready-rice-jasmine",
         "g": 95
-      },
-      {
-        "food": "broccoli-frozen",
-        "g": 100
       },
       {
         "food": "soy-sauce",

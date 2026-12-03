@@ -5026,10 +5026,6 @@
               "g": 125
             },
             {
-              "food": "broccoli-frozen",
-              "g": 100
-            },
-            {
               "food": "olive-oil",
               "g": 5
             },
@@ -5294,10 +5290,6 @@
               "g": 190
             },
             {
-              "food": "broccoli-frozen",
-              "g": 100
-            },
-            {
               "food": "teriyaki-kikkoman",
               "g": 40
             }
@@ -5525,10 +5517,6 @@
               "g": 95
             },
             {
-              "food": "broccoli-frozen",
-              "g": 100
-            },
-            {
               "food": "soy-sauce",
               "g": 20
             },
@@ -5682,10 +5670,6 @@
             },
             {
               "food": "marinara-raos",
-              "g": 100
-            },
-            {
-              "food": "broccoli-frozen",
               "g": 100
             }
           ],
