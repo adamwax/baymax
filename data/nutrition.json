@@ -7873,10 +7873,10 @@
   },
   {
     "date": "2026-12-03",
-    "kcal": 140,
+    "kcal": 175,
     "protein": 19,
-    "carbs": 5,
-    "fat": 6,
+    "carbs": 7,
+    "fat": 9,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -7887,6 +7887,14 @@
         "protein": 19,
         "carbs": 5,
         "fat": 6
+      },
+      {
+        "desc": "13:51 Starbucks espresso con panna (small), est. ~35 kcal / 0P / 2C / 3F",
+        "at": "2026-12-03T13:51",
+        "kcal": 35,
+        "protein": 0,
+        "carbs": 2,
+        "fat": 3
       }
     ],
     "notes": ""
