@@ -5043,21 +5043,14 @@
           "meal": "nj-egg-sandwich",
           "items": [
             {
-              "food": "egg",
-              "g": 150
-            },
-            {
-              "food": "potato-roll",
-              "count": 1
-            },
-            {
-              "food": "cheddar-sliced-sargento",
-              "count": 1
+              "food": "fairlife-milk-2",
+              "g": 480
             }
           ],
           "time": "21:45",
           "status": "planned",
-          "gcal": "9h4k1cs1rmga6rsbfnk9dlb300"
+          "gcal": "9h4k1cs1rmga6rsbfnk9dlb300",
+          "note": "Swapped for 2 glasses of Fairlife (Adam didn't want the egg sandwich)"
         },
         {
           "slot": "nightcap",
@@ -5065,11 +5058,15 @@
           "items": [
             {
               "food": "fage-bestself-0",
-              "g": 150
+              "g": 200
             },
             {
               "food": "honey",
-              "g": 15
+              "g": 20
+            },
+            {
+              "food": "grapes",
+              "g": 80
             }
           ],
           "time": "22:45",
