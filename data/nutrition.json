@@ -7682,10 +7682,10 @@
   },
   {
     "date": "2026-12-02",
-    "kcal": 2350,
-    "protein": 190,
-    "carbs": 207,
-    "fat": 86,
+    "kcal": 2510,
+    "protein": 194,
+    "carbs": 241,
+    "fat": 87,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -7859,6 +7859,14 @@
         "protein": 16,
         "carbs": 18,
         "fat": 0
+      },
+      {
+        "desc": "3 Herr's pretzel rods (~42g est., ~380 kcal/100g; label not checked), ~23:31",
+        "at": "2026-12-02T23:31",
+        "kcal": 160,
+        "protein": 4,
+        "carbs": 34,
+        "fat": 1
       }
     ],
     "notes": ""
