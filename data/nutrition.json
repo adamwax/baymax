@@ -7682,10 +7682,10 @@
   },
   {
     "date": "2026-12-02",
-    "kcal": 1985,
-    "protein": 148,
-    "carbs": 177,
-    "fat": 77,
+    "kcal": 2225,
+    "protein": 174,
+    "carbs": 189,
+    "fat": 86,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -7824,6 +7824,21 @@
         "protein": 1,
         "carbs": 5,
         "fat": 6
+      },
+      {
+        "desc": "21:27 Egg + cheddar sandwich + Fairlife per the plan: 480g Fairlife ultra-filtered milk 2%. 2 glasses Fairlife instead of the egg sandwich",
+        "at": "2026-12-02T21:27",
+        "items": [
+          {
+            "food": "fairlife-milk-2",
+            "g": 480,
+            "at": "2026-12-02T21:27"
+          }
+        ],
+        "kcal": 240,
+        "protein": 26,
+        "carbs": 12,
+        "fat": 9
       }
     ],
     "notes": ""
