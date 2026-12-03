@@ -2082,6 +2082,16 @@
       "where": "pantry",
       "source": "chat",
       "note": "Adam: no dry rice in the house, only Ready Rice pouches"
+    },
+    {
+      "id": "k213",
+      "at": "2026-12-02T20:04",
+      "type": "move",
+      "food": "lamb-shoulder-chop",
+      "g": 376,
+      "where": "freezer",
+      "to": "fridge",
+      "source": "chat"
     }
   ],
   "legacy": [
