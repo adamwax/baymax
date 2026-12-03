@@ -2510,6 +2510,26 @@
     "allergyChecked": "2026-11-29"
   },
   {
+    "id": "bowl-basket-greek-nonfat",
+    "name": "Bowl & Basket Nonfat Plain Greek Yogurt",
+    "brand": "Bowl & Basket",
+    "store": "shoprite",
+    "fdcType": "label",
+    "weighed": "raw",
+    "per100g": {
+      "kcal": 59,
+      "protein": 10.6,
+      "fat": 0,
+      "carbs": 4.1
+    },
+    "packageG": 907,
+    "shelfLife": {
+      "fridgeDays": 21
+    },
+    "notes": "Added 12/3, replaces Fage at NJ. Macros est. from the typical store-brand nonfat Greek panel (170g = 100 kcal / 18P / 0F / 7C); read the tub to confirm. Ingredients are normally just cultured nonfat milk: no allergens on the profile list. Assumed Greek, 32 oz. Allergy check 12/3 (agent): store-brand plain nonfat Greek is cultured nonfat milk + live cultures; nothing on the profile list. Read the tub once to confirm.",
+    "allergyChecked": "2026-12-03"
+  },
+  {
     "id": "fairlife-milk-2",
     "name": "Fairlife ultra-filtered milk 2%",
     "brand": "Fairlife",

@@ -5084,12 +5084,12 @@
           "meal": "nj-fage-fruit-crunch-bowl",
           "items": [
             {
-              "food": "fage-bestself-0",
+              "food": "bowl-basket-greek-nonfat",
               "g": 200
             },
             {
               "food": "honey",
-              "g": 15
+              "g": 20
             },
             {
               "food": "granola-cascadian-blueberry",
@@ -5097,10 +5097,10 @@
             },
             {
               "food": "grapes",
-              "g": 80
+              "g": 60
             }
           ],
-          "time": "07:45",
+          "time": "12:15",
           "status": "planned",
           "gcal": "aiq8jashtgkg5p1qijs5eihijg"
         },
@@ -5114,7 +5114,7 @@
             }
           ],
           "time": "10:30",
-          "status": "planned",
+          "status": "skipped",
           "gcal": "2tt72m6c2cdeahm3m7hiv2mqms"
         },
         {
@@ -5132,10 +5132,6 @@
             {
               "food": "marinara-raos",
               "g": 100
-            },
-            {
-              "food": "mozzarella-shredded",
-              "g": 30
             }
           ],
           "time": "14:30",
@@ -5197,16 +5193,12 @@
               "g": 30
             },
             {
-              "food": "tomato",
-              "g": 50
-            },
-            {
-              "food": "fage-bestself-0",
+              "food": "bowl-basket-greek-nonfat",
               "g": 30
             }
           ],
           "time": "20:15",
-          "status": "planned",
+          "status": "skipped",
           "gcal": "8r7fvhsd8jui0vdq2klnf2doh0"
         },
         {
@@ -5214,12 +5206,12 @@
           "meal": "nj-fage-nightcap-bs",
           "items": [
             {
-              "food": "fage-bestself-0",
+              "food": "bowl-basket-greek-nonfat",
               "g": 150
             },
             {
               "food": "honey",
-              "g": 5
+              "g": 15
             },
             {
               "food": "grapes",

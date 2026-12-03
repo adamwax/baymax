@@ -2092,6 +2092,24 @@
       "where": "freezer",
       "to": "fridge",
       "source": "chat"
+    },
+    {
+      "id": "k214",
+      "at": "2026-12-03T11:53",
+      "type": "buy",
+      "food": "bowl-basket-greek-nonfat",
+      "g": 907,
+      "where": "fridge",
+      "source": "chat"
+    },
+    {
+      "id": "k215",
+      "at": "2026-12-03T11:53",
+      "type": "buy",
+      "food": "granola-cascadian-blueberry",
+      "g": 312,
+      "where": "pantry",
+      "source": "chat"
     }
   ],
   "legacy": [

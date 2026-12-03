@@ -7870,5 +7870,25 @@
       }
     ],
     "notes": ""
+  },
+  {
+    "date": "2026-12-03",
+    "kcal": 140,
+    "protein": 19,
+    "carbs": 5,
+    "fat": 6,
+    "meals": [],
+    "method": "reported-as-eaten. DAY OPEN.",
+    "deviations": [
+      {
+        "desc": "11:52 Quest Tortilla Style Protein Chips, Nacho Cheese, 1 bag (32g), label est.: 140 kcal / 19P / 5C / 6F. Milk-protein based; no nut/legume ingredients.",
+        "at": "2026-12-03T11:52",
+        "kcal": 140,
+        "protein": 19,
+        "carbs": 5,
+        "fat": 6
+      }
+    ],
+    "notes": ""
   }
 ]
