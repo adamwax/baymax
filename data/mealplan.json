@@ -5022,8 +5022,8 @@
               "g": 181
             },
             {
-              "food": "potato",
-              "g": 250
+              "food": "ready-rice-jasmine",
+              "g": 125
             },
             {
               "food": "broccoli-frozen",
@@ -5038,7 +5038,7 @@
               "g": 5
             }
           ],
-          "time": "19:45",
+          "time": "20:30",
           "status": "planned",
           "gcal": "cjomacoqr9fiaaqc92ap586b30"
         },
@@ -5059,7 +5059,7 @@
               "count": 1
             }
           ],
-          "time": "21:15",
+          "time": "21:45",
           "status": "planned",
           "gcal": "9h4k1cs1rmga6rsbfnk9dlb300"
         },
@@ -5076,7 +5076,7 @@
               "g": 15
             }
           ],
-          "time": "22:30",
+          "time": "22:45",
           "status": "planned",
           "gcal": "31ahcf4gt8q318vust88cftogs"
         }
