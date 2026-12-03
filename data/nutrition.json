@@ -7682,10 +7682,10 @@
   },
   {
     "date": "2026-12-02",
-    "kcal": 1912,
-    "protein": 147,
-    "carbs": 172,
-    "fat": 71,
+    "kcal": 1985,
+    "protein": 148,
+    "carbs": 177,
+    "fat": 77,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -7816,6 +7816,14 @@
         "protein": 30,
         "carbs": 38,
         "fat": 35
+      },
+      {
+        "desc": "1 Lindt Lindor milk chocolate truffle (~12g, label: 3 truffles/36g = 220 kcal), ~20:32",
+        "at": "2026-12-02T20:32",
+        "kcal": 73,
+        "protein": 1,
+        "carbs": 5,
+        "fat": 6
       }
     ],
     "notes": ""
