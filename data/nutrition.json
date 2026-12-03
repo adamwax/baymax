@@ -7682,10 +7682,10 @@
   },
   {
     "date": "2026-12-02",
-    "kcal": 1319,
-    "protein": 117,
-    "carbs": 134,
-    "fat": 36,
+    "kcal": 1912,
+    "protein": 147,
+    "carbs": 172,
+    "fat": 71,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -7786,6 +7786,36 @@
         "protein": 70,
         "carbs": 55,
         "fat": 16
+      },
+      {
+        "desc": "20:24 Lamb chop + garlic potatoes per the plan: 188g Lamb shoulder blade chops, bone-in, raw (ShopRite glatt kosher tray) + 120g Ben's Original Ready Rice Jasmine (microwave pouch, 8.5 oz) + 5g Olive oil, extra virgin + 5g Garlic, raw. half of one 376g chop (other half to fridge for Fri gyro); rice assumed plain jasmine (looked yellow in photo, flavor unconfirmed); no broccoli",
+        "at": "2026-12-02T20:24",
+        "items": [
+          {
+            "food": "lamb-shoulder-chop",
+            "g": 188,
+            "at": "2026-12-02T20:24"
+          },
+          {
+            "food": "ready-rice-jasmine",
+            "g": 120,
+            "at": "2026-12-02T20:24"
+          },
+          {
+            "food": "olive-oil",
+            "g": 5,
+            "at": "2026-12-02T20:24"
+          },
+          {
+            "food": "garlic",
+            "g": 5,
+            "at": "2026-12-02T20:24"
+          }
+        ],
+        "kcal": 593,
+        "protein": 30,
+        "carbs": 38,
+        "fat": 35
       }
     ],
     "notes": ""
