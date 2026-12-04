@@ -5305,20 +5305,8 @@
           "meal": "nj-breakfast-tacos",
           "items": [
             {
-              "food": "egg",
-              "g": 150
-            },
-            {
-              "food": "tortilla-street-taco",
-              "count": 2
-            },
-            {
               "food": "fairlife-milk-2",
               "g": 250
-            },
-            {
-              "food": "ready-rice-jasmine",
-              "g": 80
             }
           ],
           "time": "18:30",

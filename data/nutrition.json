@@ -8007,10 +8007,10 @@
   },
   {
     "date": "2026-12-04",
-    "kcal": 951,
-    "protein": 84,
-    "carbs": 102,
-    "fat": 21,
+    "kcal": 1427,
+    "protein": 104,
+    "carbs": 165,
+    "fat": 39,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -8085,6 +8085,39 @@
         "kcal": 472,
         "protein": 44,
         "carbs": 51,
+        "fat": 8
+      },
+      {
+        "desc": "18:00 Ad-hoc: 47g Challah (egg bread) + 13g Honey + 70g Shredded rotisserie chicken (refrigerated).",
+        "at": "2026-12-04T18:00",
+        "items": [
+          {
+            "food": "challah",
+            "g": 47,
+            "at": "2026-12-04T18:00"
+          },
+          {
+            "food": "honey",
+            "g": 13,
+            "at": "2026-12-04T18:00"
+          },
+          {
+            "food": "rotisserie-chicken",
+            "g": 70,
+            "at": "2026-12-04T18:00"
+          }
+        ],
+        "kcal": 291,
+        "protein": 18,
+        "carbs": 35,
+        "fat": 10
+      },
+      {
+        "desc": "18:00 Shabbat dinner extras (estimated): kiddush shot of grape juice (~45g), 77g frozen potato latkes (heated), 11g ketchup",
+        "at": "2026-12-04T18:00",
+        "kcal": 185,
+        "protein": 2,
+        "carbs": 28,
         "fat": 8
       }
     ],
