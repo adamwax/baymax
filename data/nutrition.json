@@ -7873,10 +7873,10 @@
   },
   {
     "date": "2026-12-03",
-    "kcal": 1973,
-    "protein": 143,
-    "carbs": 187,
-    "fat": 78,
+    "kcal": 2353,
+    "protein": 164,
+    "carbs": 229,
+    "fat": 91,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -7993,6 +7993,14 @@
         "protein": 20,
         "carbs": 14,
         "fat": 3
+      },
+      {
+        "desc": "23:31 Stouffer's Lasagna with Meat & Sauce, individual tray (10.5 oz), est. from label ~380 kcal / 21P / 42C / 13F. Replaced the granola+Fairlife nightcap. Size assumed individual; family-size portion would differ.",
+        "at": "2026-12-03T23:31",
+        "kcal": 380,
+        "protein": 21,
+        "carbs": 42,
+        "fat": 13
       }
     ],
     "notes": ""
