@@ -5237,24 +5237,20 @@
           "meal": "nj-fage-mango-bowl",
           "items": [
             {
-              "food": "fage-bestself-0",
+              "food": "bowl-basket-greek-nonfat",
               "g": 200
             },
             {
-              "food": "mango",
-              "g": 120
-            },
-            {
               "food": "honey",
-              "g": 15
+              "g": 20
             },
             {
               "food": "granola-cascadian-blueberry",
               "g": 25
             }
           ],
-          "time": "07:45",
-          "status": "planned",
+          "time": "10:30",
+          "status": "eaten",
           "gcal": "l1ab08596eh29uja0rdg890gpo"
         },
         {
@@ -5266,7 +5262,7 @@
               "count": 1
             }
           ],
-          "time": "10:30",
+          "time": "12:30",
           "status": "planned",
           "gcal": "jlf6svqlt05s8b3n8t66rbiuoc"
         },
@@ -5280,7 +5276,7 @@
             },
             {
               "food": "ready-rice-jasmine",
-              "g": 190
+              "g": 150
             },
             {
               "food": "teriyaki-kikkoman",
@@ -5296,8 +5292,8 @@
           "meal": "nj-prelift-fruit",
           "items": [
             {
-              "food": "mango",
-              "g": 130
+              "food": "grapes",
+              "g": 150
             }
           ],
           "time": "16:15",
@@ -5315,10 +5311,6 @@
             {
               "food": "tortilla-street-taco",
               "count": 2
-            },
-            {
-              "food": "cheddar-shredded",
-              "g": 15
             },
             {
               "food": "fairlife-milk-2",
@@ -5359,16 +5351,12 @@
           "meal": "nj-fage-fruit-nightcap",
           "items": [
             {
-              "food": "fage-bestself-0",
-              "g": 150
+              "food": "granola-cascadian-blueberry",
+              "g": 30
             },
             {
-              "food": "honey",
-              "g": 15
-            },
-            {
-              "food": "mango",
-              "g": 100
+              "food": "fairlife-milk-2",
+              "g": 250
             }
           ],
           "time": "21:45",

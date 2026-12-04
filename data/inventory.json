@@ -2110,6 +2110,15 @@
       "g": 312,
       "where": "pantry",
       "source": "chat"
+    },
+    {
+      "id": "k216",
+      "at": "2026-12-04T11:09",
+      "type": "move",
+      "food": "chicken-breast-raw",
+      "g": 250,
+      "to": "fridge",
+      "source": "chat"
     }
   ],
   "legacy": [
