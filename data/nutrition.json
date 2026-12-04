@@ -8007,10 +8007,10 @@
   },
   {
     "date": "2026-12-04",
-    "kcal": 319,
-    "protein": 23,
-    "carbs": 43,
-    "fat": 7,
+    "kcal": 479,
+    "protein": 40,
+    "carbs": 51,
+    "fat": 13,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -8046,6 +8046,21 @@
         "protein": 0,
         "carbs": 2,
         "fat": 3
+      },
+      {
+        "desc": "12:23 Fairlife glass per the plan: 320g Fairlife ultra-filtered milk 2%.",
+        "at": "2026-12-04T12:23",
+        "items": [
+          {
+            "food": "fairlife-milk-2",
+            "g": 320,
+            "at": "2026-12-04T12:23"
+          }
+        ],
+        "kcal": 160,
+        "protein": 17,
+        "carbs": 8,
+        "fat": 6
       }
     ],
     "notes": ""
