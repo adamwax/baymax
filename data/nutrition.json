@@ -7873,10 +7873,10 @@
   },
   {
     "date": "2026-12-03",
-    "kcal": 1085,
-    "protein": 79,
-    "carbs": 129,
-    "fat": 35,
+    "kcal": 1678,
+    "protein": 109,
+    "carbs": 167,
+    "fat": 70,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -7933,6 +7933,36 @@
         "protein": 36,
         "carbs": 70,
         "fat": 22
+      },
+      {
+        "desc": "20:51 Chicken parm pasta per the plan: 188g Lamb shoulder blade chops, bone-in, raw (ShopRite glatt kosher tray) + 120g Ben's Original Ready Rice Jasmine (microwave pouch, 8.5 oz) + 5g Olive oil, extra virgin + 5g Garlic, raw.",
+        "at": "2026-12-03T20:51",
+        "items": [
+          {
+            "food": "lamb-shoulder-chop",
+            "g": 188,
+            "at": "2026-12-03T20:51"
+          },
+          {
+            "food": "ready-rice-jasmine",
+            "g": 120,
+            "at": "2026-12-03T20:51"
+          },
+          {
+            "food": "olive-oil",
+            "g": 5,
+            "at": "2026-12-03T20:51"
+          },
+          {
+            "food": "garlic",
+            "g": 5,
+            "at": "2026-12-03T20:51"
+          }
+        ],
+        "kcal": 593,
+        "protein": 30,
+        "carbs": 38,
+        "fat": 35
       }
     ],
     "notes": ""
