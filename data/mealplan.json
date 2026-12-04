@@ -5210,20 +5210,16 @@
           "meal": "nj-fage-nightcap-bs",
           "items": [
             {
-              "food": "bowl-basket-greek-nonfat",
-              "g": 250
-            },
-            {
-              "food": "honey",
-              "g": 25
-            },
-            {
               "food": "granola-cascadian-blueberry",
-              "g": 40
+              "g": 60
+            },
+            {
+              "food": "fairlife-milk-2",
+              "g": 300
             },
             {
               "food": "grapes",
-              "g": 250
+              "g": 200
             }
           ],
           "time": "22:15",
