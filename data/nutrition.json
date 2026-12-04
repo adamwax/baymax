@@ -7873,10 +7873,10 @@
   },
   {
     "date": "2026-12-03",
-    "kcal": 175,
-    "protein": 19,
-    "carbs": 7,
-    "fat": 9,
+    "kcal": 1085,
+    "protein": 79,
+    "carbs": 129,
+    "fat": 35,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -7895,6 +7895,44 @@
         "protein": 0,
         "carbs": 2,
         "fat": 3
+      },
+      {
+        "desc": "12:15 Fage fruit crunch bowl per the plan: 200g Bowl & Basket Nonfat Plain Greek Yogurt + 20g Honey + 25g Cascadian Farm No Added Sugar Blueberry Vanilla Granola + 60g Grapes, red or black seedless, raw.",
+        "at": "2026-12-03T12:15",
+        "items": [
+          {
+            "food": "bowl-basket-greek-nonfat",
+            "g": 200,
+            "at": "2026-12-03T12:15"
+          },
+          {
+            "food": "honey",
+            "g": 20,
+            "at": "2026-12-03T12:15"
+          },
+          {
+            "food": "granola-cascadian-blueberry",
+            "g": 25,
+            "at": "2026-12-03T12:15"
+          },
+          {
+            "food": "grapes",
+            "g": 60,
+            "at": "2026-12-03T12:15"
+          }
+        ],
+        "kcal": 325,
+        "protein": 24,
+        "carbs": 52,
+        "fat": 4
+      },
+      {
+        "desc": "17:00 Chipotle bowl (mom's treat, replaced the beef tacos): single barbacoa + white rice + queso blanco + roasted chili-corn salsa + lettuce. No beans/fajita veggies/guac/cheese/sour cream. Est. from Chipotle nutrition: barbacoa 170/24P, rice 210/4P, queso ~120/5P, corn salsa 80/3P, lettuce 5.",
+        "at": "2026-12-03T17:00",
+        "kcal": 585,
+        "protein": 36,
+        "carbs": 70,
+        "fat": 22
       }
     ],
     "notes": ""

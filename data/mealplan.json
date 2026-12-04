@@ -5080,6 +5080,19 @@
       "lift": false,
       "slots": [
         {
+          "slot": "snack",
+          "meal": "chobani-drink-snack",
+          "items": [
+            {
+              "food": "chobani-20g-strawberry",
+              "count": 1
+            }
+          ],
+          "time": "10:30",
+          "status": "skipped",
+          "gcal": "2tt72m6c2cdeahm3m7hiv2mqms"
+        },
+        {
           "slot": "breakfast",
           "meal": "nj-fage-fruit-crunch-bowl",
           "items": [
@@ -5101,76 +5114,8 @@
             }
           ],
           "time": "12:15",
-          "status": "planned",
+          "status": "eaten",
           "gcal": "aiq8jashtgkg5p1qijs5eihijg"
-        },
-        {
-          "slot": "snack",
-          "meal": "chobani-drink-snack",
-          "items": [
-            {
-              "food": "chobani-20g-strawberry",
-              "count": 1
-            }
-          ],
-          "time": "10:30",
-          "status": "skipped",
-          "gcal": "2tt72m6c2cdeahm3m7hiv2mqms"
-        },
-        {
-          "slot": "lunch",
-          "meal": "nj-chicken-parm-pasta",
-          "items": [
-            {
-              "food": "chicken-breast-raw",
-              "g": 250
-            },
-            {
-              "food": "pasta-dry",
-              "g": 65
-            },
-            {
-              "food": "marinara-raos",
-              "g": 100
-            }
-          ],
-          "time": "14:30",
-          "status": "planned",
-          "gcal": "eqnrdphk5fn4v06e9c25upge0g"
-        },
-        {
-          "slot": "pre-lift-fruit",
-          "meal": "nj-prelift-fruit",
-          "items": [
-            {
-              "food": "grapes",
-              "g": 150
-            }
-          ],
-          "time": "16:15",
-          "status": "planned",
-          "gcal": "2q0aj4aflqr6ill6ms22gv0gso"
-        },
-        {
-          "slot": "post-lift",
-          "meal": "nj-egg-rice-breakfast",
-          "items": [
-            {
-              "food": "egg",
-              "g": 150
-            },
-            {
-              "food": "ready-rice-jasmine",
-              "g": 120
-            },
-            {
-              "food": "fairlife-milk-2",
-              "g": 250
-            }
-          ],
-          "time": "18:30",
-          "status": "planned",
-          "gcal": "3bjd0n856svbh85f6spkl55cpc"
         },
         {
           "slot": "dinner",
@@ -5202,6 +5147,61 @@
           "gcal": "8r7fvhsd8jui0vdq2klnf2doh0"
         },
         {
+          "slot": "lunch",
+          "meal": "nj-chicken-parm-pasta",
+          "items": [
+            {
+              "food": "chicken-breast-raw",
+              "g": 250
+            },
+            {
+              "food": "pasta-dry",
+              "g": 65
+            },
+            {
+              "food": "marinara-raos",
+              "g": 100
+            }
+          ],
+          "time": "21:00",
+          "status": "planned",
+          "gcal": "eqnrdphk5fn4v06e9c25upge0g"
+        },
+        {
+          "slot": "post-lift",
+          "meal": "nj-egg-rice-breakfast",
+          "items": [
+            {
+              "food": "egg",
+              "g": 150
+            },
+            {
+              "food": "ready-rice-jasmine",
+              "g": 120
+            },
+            {
+              "food": "fairlife-milk-2",
+              "g": 250
+            }
+          ],
+          "time": "22:30",
+          "status": "planned",
+          "gcal": "3bjd0n856svbh85f6spkl55cpc"
+        },
+        {
+          "slot": "pre-lift-fruit",
+          "meal": "nj-prelift-fruit",
+          "items": [
+            {
+              "food": "grapes",
+              "g": 150
+            }
+          ],
+          "time": "22:30",
+          "status": "planned",
+          "gcal": "2q0aj4aflqr6ill6ms22gv0gso"
+        },
+        {
           "slot": "nightcap",
           "meal": "nj-fage-nightcap-bs",
           "items": [
@@ -5218,7 +5218,7 @@
               "g": 80
             }
           ],
-          "time": "21:45",
+          "time": "23:45",
           "status": "planned",
           "gcal": "jln2tc662a9t629hrtgtn4r92s"
         }
