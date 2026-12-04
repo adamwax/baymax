@@ -5258,8 +5258,8 @@
           "meal": "chobani-drink-snack",
           "items": [
             {
-              "food": "chobani-20g-strawberry",
-              "count": 1
+              "food": "fairlife-milk-2",
+              "g": 300
             }
           ],
           "time": "12:30",
