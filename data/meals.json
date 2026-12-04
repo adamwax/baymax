@@ -121,7 +121,7 @@
   },
   {
     "id": "rest-scramble",
-    "name": "Rest-day egg scramble wrap",
+    "name": "Rest-day fried egg wrap",
     "items": [
       {
         "food": "egg",
@@ -1231,7 +1231,7 @@
   },
   {
     "id": "nj-egg-scramble-rice",
-    "name": "Egg scramble + rice",
+    "name": "Fried eggs + rice",
     "items": [
       {
         "food": "egg",
@@ -1246,7 +1246,7 @@
         "g": 50
       }
     ],
-    "notes": "5 eggs scrambled, 1 microwave rice pouch (90 s), lettuce on the side."
+    "notes": "5 eggs fried over-medium, 1 microwave rice pouch (90 s), lettuce on the side."
   },
   {
     "id": "nj-oats-soy-grapes",
@@ -1451,7 +1451,7 @@
   },
   {
     "id": "nj-egg-rice-breakfast",
-    "name": "Egg scramble + rice + Fairlife",
+    "name": "Fried eggs + rice + Fairlife",
     "items": [
       {
         "food": "egg",
@@ -1466,7 +1466,7 @@
         "g": 250
       }
     ],
-    "notes": "3 eggs scrambled, half a Ready Rice pouch. Glass of Fairlife."
+    "notes": "3 eggs fried over-medium, half a Ready Rice pouch. Glass of Fairlife."
   },
   {
     "id": "chobani-drink-snack",
@@ -1677,7 +1677,7 @@
         "g": 250
       }
     ],
-    "notes": "3 eggs scrambled into 2 warm street-taco tortillas, hot sauce if you want. Glass of Fairlife."
+    "notes": "3 eggs fried (over-medium), chopped into 2 warm street-taco tortillas, hot sauce if you want. Glass of Fairlife."
   },
   {
     "id": "nj-egg-sandwich",

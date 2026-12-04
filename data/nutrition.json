@@ -7873,10 +7873,10 @@
   },
   {
     "date": "2026-12-03",
-    "kcal": 1678,
-    "protein": 109,
-    "carbs": 167,
-    "fat": 70,
+    "kcal": 1803,
+    "protein": 123,
+    "carbs": 173,
+    "fat": 75,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -7963,6 +7963,21 @@
         "protein": 30,
         "carbs": 38,
         "fat": 35
+      },
+      {
+        "desc": "21:53 Ad-hoc: 250g Fairlife ultra-filtered milk 2%.",
+        "at": "2026-12-03T21:53",
+        "items": [
+          {
+            "food": "fairlife-milk-2",
+            "g": 250,
+            "at": "2026-12-03T21:53"
+          }
+        ],
+        "kcal": 125,
+        "protein": 14,
+        "carbs": 6,
+        "fat": 5
       }
     ],
     "notes": ""
