@@ -8007,10 +8007,10 @@
   },
   {
     "date": "2026-12-04",
-    "kcal": 1427,
-    "protein": 104,
-    "carbs": 165,
-    "fat": 39,
+    "kcal": 1547,
+    "protein": 106,
+    "carbs": 189,
+    "fat": 42,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -8086,6 +8086,14 @@
         "protein": 44,
         "carbs": 51,
         "fat": 8
+      },
+      {
+        "desc": "15:00 Nutri-Grain Soft Baked bar, fruit flavor, 37g (label est.) — replaced pre-lift grapes",
+        "at": "2026-12-04T15:00",
+        "kcal": 120,
+        "protein": 2,
+        "carbs": 24,
+        "fat": 3
       },
       {
         "desc": "18:00 Ad-hoc: 47g Challah (egg bread) + 13g Honey + 70g Shredded rotisserie chicken (refrigerated).",
