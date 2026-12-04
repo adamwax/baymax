@@ -5189,7 +5189,7 @@
             }
           ],
           "time": "22:30",
-          "status": "planned",
+          "status": "skipped",
           "gcal": "3bjd0n856svbh85f6spkl55cpc"
         },
         {
@@ -5202,7 +5202,7 @@
             }
           ],
           "time": "22:30",
-          "status": "planned",
+          "status": "skipped",
           "gcal": "2q0aj4aflqr6ill6ms22gv0gso"
         },
         {
@@ -5211,18 +5211,26 @@
           "items": [
             {
               "food": "bowl-basket-greek-nonfat",
-              "g": 150
+              "g": 250
             },
             {
               "food": "honey",
-              "g": 15
+              "g": 25
+            },
+            {
+              "food": "granola-cascadian-blueberry",
+              "g": 40
             },
             {
               "food": "grapes",
-              "g": 80
+              "g": 250
+            },
+            {
+              "food": "chobani-20g-strawberry",
+              "count": 1
             }
           ],
-          "time": "23:45",
+          "time": "22:15",
           "status": "planned",
           "gcal": "jln2tc662a9t629hrtgtn4r92s"
         }
