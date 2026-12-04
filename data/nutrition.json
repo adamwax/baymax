@@ -8007,10 +8007,10 @@
   },
   {
     "date": "2026-12-04",
-    "kcal": 479,
-    "protein": 40,
-    "carbs": 51,
-    "fat": 13,
+    "kcal": 951,
+    "protein": 84,
+    "carbs": 102,
+    "fat": 21,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -8061,6 +8061,31 @@
         "protein": 17,
         "carbs": 8,
         "fat": 6
+      },
+      {
+        "desc": "14:35 Teriyaki chicken, rice + broccoli per the plan: 170g Chicken breast, boneless skinless, raw + 160g Ben's Original Ready Rice Jasmine (microwave pouch, 8.5 oz) + 20g Kikkoman Teriyaki Marinade & Sauce.",
+        "at": "2026-12-04T14:35",
+        "items": [
+          {
+            "food": "chicken-breast-raw",
+            "g": 170,
+            "at": "2026-12-04T14:35"
+          },
+          {
+            "food": "ready-rice-jasmine",
+            "g": 160,
+            "at": "2026-12-04T14:35"
+          },
+          {
+            "food": "teriyaki-kikkoman",
+            "g": 20,
+            "at": "2026-12-04T14:35"
+          }
+        ],
+        "kcal": 472,
+        "protein": 44,
+        "carbs": 51,
+        "fat": 8
       }
     ],
     "notes": ""

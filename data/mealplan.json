@@ -5284,7 +5284,7 @@
             }
           ],
           "time": "14:30",
-          "status": "planned",
+          "status": "eaten",
           "gcal": "v3pk2e9dh2qe95gbf7omnooemk"
         },
         {
@@ -5315,6 +5315,10 @@
             {
               "food": "fairlife-milk-2",
               "g": 250
+            },
+            {
+              "food": "ready-rice-jasmine",
+              "g": 80
             }
           ],
           "time": "18:30",
@@ -5425,7 +5429,7 @@
           "items": [
             {
               "food": "chicken-breast-raw",
-              "g": 250
+              "g": 170
             },
             {
               "food": "tortilla-burrito",
