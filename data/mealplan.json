@@ -5331,35 +5331,23 @@
         },
         {
           "slot": "dinner",
-          "meal": "nj-lamb-gyro-wrap",
+          "meal": "nj-beef-tacos-cut",
           "items": [
             {
-              "food": "lamb-shoulder-chop",
-              "g": 181
+              "food": "ground-beef-80",
+              "g": 150
             },
             {
-              "food": "tortilla-burrito",
-              "count": 1
+              "food": "taco-seasoning",
+              "g": 8
             },
             {
-              "food": "fage-bestself-0",
-              "g": 60
+              "food": "tortilla-street-taco",
+              "count": 3
             },
             {
-              "food": "cucumber",
-              "g": 60
-            },
-            {
-              "food": "tomato",
-              "g": 50
-            },
-            {
-              "food": "lettuce",
+              "food": "bowl-basket-greek-nonfat",
               "g": 30
-            },
-            {
-              "food": "garlic",
-              "g": 3
             }
           ],
           "time": "20:15",
