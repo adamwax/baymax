@@ -2137,6 +2137,16 @@
       "g": 340,
       "where": "fridge",
       "source": "chat"
+    },
+    {
+      "id": "k219",
+      "at": "2026-12-05T18:41",
+      "type": "count",
+      "food": "chicken-breast-raw",
+      "g": 0,
+      "where": "fridge",
+      "source": "chat",
+      "note": "Adam 12/5: no fridge chicken left (Sat wrap never made; likely used by family)"
     }
   ],
   "legacy": [
