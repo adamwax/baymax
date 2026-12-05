@@ -8007,10 +8007,10 @@
   },
   {
     "date": "2026-12-04",
-    "kcal": 2441,
-    "protein": 157,
-    "carbs": 244,
-    "fat": 93,
+    "kcal": 2546,
+    "protein": 162,
+    "carbs": 260,
+    "fat": 96,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -8040,12 +8040,12 @@
         "fat": 4
       },
       {
-        "desc": "11:05 Starbucks espresso con panna (small), est. ~35 kcal / 0P / 2C / 3F",
+        "desc": "11:05 Starbucks Doubleshot Espresso & Cream can (6.5 fl oz), label est. ~140 kcal / 5P / 18C / 6F (corrected 12/4: was logged as a café espresso con panna)",
         "at": "2026-12-04T11:05",
-        "kcal": 35,
-        "protein": 0,
-        "carbs": 2,
-        "fat": 3
+        "kcal": 140,
+        "protein": 5,
+        "carbs": 18,
+        "fat": 6
       },
       {
         "desc": "12:23 Fairlife glass per the plan: 320g Fairlife ultra-filtered milk 2%.",
