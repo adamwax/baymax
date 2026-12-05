@@ -8007,10 +8007,10 @@
   },
   {
     "date": "2026-12-04",
-    "kcal": 1672,
-    "protein": 120,
-    "carbs": 195,
-    "fat": 47,
+    "kcal": 1747,
+    "protein": 121,
+    "carbs": 200,
+    "fat": 52,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -8141,6 +8141,14 @@
         "kcal": 125,
         "protein": 14,
         "carbs": 6,
+        "fat": 5
+      },
+      {
+        "desc": "21:45 Lindor milk chocolate truffle, 1 ball (~12g, label est. 3 balls/36g = 220 kcal)",
+        "at": "2026-12-04T21:45",
+        "kcal": 75,
+        "protein": 1,
+        "carbs": 5,
         "fat": 5
       }
     ],
