@@ -8201,10 +8201,10 @@
   },
   {
     "date": "2026-12-05",
-    "kcal": 1138,
-    "protein": 64,
-    "carbs": 113,
-    "fat": 45,
+    "kcal": 1657,
+    "protein": 90,
+    "carbs": 149,
+    "fat": 74,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -8256,6 +8256,26 @@
         "protein": 1,
         "carbs": 5,
         "fat": 5
+      },
+      {
+        "desc": "18:40 Korean-style beef rice bowl per the plan: 130g Ground beef 80/20, raw + 120g Ben's Original Ready Rice Jasmine (microwave pouch, 8.5 oz).",
+        "at": "2026-12-05T18:40",
+        "items": [
+          {
+            "food": "ground-beef-80",
+            "g": 130,
+            "at": "2026-12-05T18:40"
+          },
+          {
+            "food": "ready-rice-jasmine",
+            "g": 120,
+            "at": "2026-12-05T18:40"
+          }
+        ],
+        "kcal": 519,
+        "protein": 26,
+        "carbs": 36,
+        "fat": 29
       }
     ],
     "notes": ""
