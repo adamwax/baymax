@@ -5355,7 +5355,7 @@
     },
     {
       "date": "2026-12-05",
-      "lift": false,
+      "lift": true,
       "slots": [
         {
           "slot": "breakfast",
@@ -5378,8 +5378,8 @@
               "g": 80
             }
           ],
-          "time": "09:30",
-          "status": "planned",
+          "time": "11:30",
+          "status": "eaten",
           "gcal": "emhp9bhaloqm6jo78v08mmqg4k"
         },
         {
@@ -5400,12 +5400,24 @@
             },
             {
               "food": "fairlife-milk-2",
-              "g": 250
+              "g": 150
             }
           ],
-          "time": "12:00",
+          "time": "12:45",
           "status": "planned",
           "gcal": "se2s7eni76grbvquq50n918bu4"
+        },
+        {
+          "slot": "pre-lift",
+          "meal": "nj-prelift-fruit",
+          "items": [
+            {
+              "food": "grapes",
+              "g": 150
+            }
+          ],
+          "time": "14:15",
+          "status": "planned"
         },
         {
           "slot": "lunch",
@@ -5440,7 +5452,7 @@
               "g": 30
             }
           ],
-          "time": "14:30",
+          "time": "16:30",
           "status": "planned",
           "gcal": "hldph796du0s9r85ft4109n1vo"
         },
@@ -5450,14 +5462,10 @@
           "items": [
             {
               "food": "fairlife-milk-2",
-              "g": 300
-            },
-            {
-              "food": "mango",
-              "g": 100
+              "g": 200
             }
           ],
-          "time": "17:00",
+          "time": "16:30",
           "status": "planned",
           "gcal": "frc22p4lgfu3p4rfkk4lk86aj0"
         },

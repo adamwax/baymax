@@ -8198,5 +8198,42 @@
       }
     ],
     "notes": ""
+  },
+  {
+    "date": "2026-12-05",
+    "kcal": 293,
+    "protein": 24,
+    "carbs": 43,
+    "fat": 5,
+    "meals": [],
+    "method": "reported-as-eaten. DAY OPEN.",
+    "deviations": [
+      {
+        "desc": "12:04 Fage bowl (honey, granola, grapes) per the plan: 200g Fage BestSelf 0% lactose-free plain Greek yogurt + 20g Honey + 30g Cascadian Farm No Added Sugar Blueberry Vanilla Granola.",
+        "at": "2026-12-05T12:04",
+        "items": [
+          {
+            "food": "fage-bestself-0",
+            "g": 200,
+            "at": "2026-12-05T12:04"
+          },
+          {
+            "food": "honey",
+            "g": 20,
+            "at": "2026-12-05T12:04"
+          },
+          {
+            "food": "granola-cascadian-blueberry",
+            "g": 30,
+            "at": "2026-12-05T12:04"
+          }
+        ],
+        "kcal": 293,
+        "protein": 24,
+        "carbs": 43,
+        "fat": 5
+      }
+    ],
+    "notes": ""
   }
 ]
