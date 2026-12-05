@@ -8007,10 +8007,10 @@
   },
   {
     "date": "2026-12-04",
-    "kcal": 1747,
-    "protein": 121,
-    "carbs": 200,
-    "fat": 52,
+    "kcal": 2382,
+    "protein": 153,
+    "carbs": 243,
+    "fat": 88,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -8150,6 +8150,31 @@
         "protein": 1,
         "carbs": 5,
         "fat": 5
+      },
+      {
+        "desc": "23:58 Beef street tacos per the plan: 150g Ground beef 80/20, raw + 8g Old El Paso Original Taco Seasoning (packet) + 78g Mission Street Tacos flour tortilla.",
+        "at": "2026-12-04T23:58",
+        "items": [
+          {
+            "food": "ground-beef-80",
+            "g": 150,
+            "at": "2026-12-04T23:58"
+          },
+          {
+            "food": "taco-seasoning",
+            "g": 8,
+            "at": "2026-12-04T23:58"
+          },
+          {
+            "food": "tortilla-street-taco",
+            "g": 78,
+            "at": "2026-12-04T23:58"
+          }
+        ],
+        "kcal": 635,
+        "protein": 32,
+        "carbs": 43,
+        "fat": 36
       }
     ],
     "notes": ""
