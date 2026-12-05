@@ -8007,12 +8007,12 @@
   },
   {
     "date": "2026-12-04",
-    "kcal": 2546,
-    "protein": 162,
-    "carbs": 260,
-    "fat": 96,
+    "kcal": 2656,
+    "protein": 174,
+    "carbs": 266,
+    "fat": 100,
     "meals": [],
-    "method": "reported-as-eaten. DAY OPEN.",
+    "method": "reported-as-eaten. DAY CLOSED.",
     "deviations": [
       {
         "desc": "10:30 Fage mango bowl per the plan: 200g Bowl & Basket Nonfat Plain Greek Yogurt + 20g Honey + 25g Cascadian Farm No Added Sugar Blueberry Vanilla Granola.",
@@ -8180,6 +8180,21 @@
         "protein": 36,
         "carbs": 44,
         "fat": 41
+      },
+      {
+        "desc": "00:01 (12/5) Nightcap: 220g Fairlife ultra-filtered milk 2% (no granola).",
+        "at": "2026-12-05T00:01",
+        "items": [
+          {
+            "food": "fairlife-milk-2",
+            "g": 220,
+            "at": "2026-12-05T00:01"
+          }
+        ],
+        "kcal": 110,
+        "protein": 12,
+        "carbs": 6,
+        "fat": 4
       }
     ],
     "notes": ""
