@@ -8201,10 +8201,10 @@
   },
   {
     "date": "2026-12-05",
-    "kcal": 1063,
-    "protein": 63,
-    "carbs": 108,
-    "fat": 40,
+    "kcal": 1138,
+    "protein": 64,
+    "carbs": 113,
+    "fat": 45,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -8248,6 +8248,14 @@
         "protein": 2,
         "carbs": 10,
         "fat": 11
+      },
+      {
+        "desc": "~18:45 Lindor milk chocolate truffle x1 (~12g)",
+        "at": "2026-12-05T18:45",
+        "kcal": 75,
+        "protein": 1,
+        "carbs": 5,
+        "fat": 5
       }
     ],
     "notes": ""
