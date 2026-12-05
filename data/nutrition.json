@@ -8201,10 +8201,10 @@
   },
   {
     "date": "2026-12-05",
-    "kcal": 293,
-    "protein": 24,
-    "carbs": 43,
-    "fat": 5,
+    "kcal": 1063,
+    "protein": 63,
+    "carbs": 108,
+    "fat": 40,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -8232,6 +8232,22 @@
         "protein": 24,
         "carbs": 43,
         "fat": 5
+      },
+      {
+        "desc": "~15:00 ShopRite store-prepared roast beef & cheese on a pretzel roll (prepackaged, sold cold; not in the online catalog). Estimate: ~100g pretzel roll + ~85g roast beef + ~1.5 slices cheese + light spread.",
+        "at": "2026-12-05T15:00",
+        "kcal": 620,
+        "protein": 37,
+        "carbs": 55,
+        "fat": 24
+      },
+      {
+        "desc": "~17:30 Lindor milk chocolate truffles x2 (~24g)",
+        "at": "2026-12-05T17:30",
+        "kcal": 150,
+        "protein": 2,
+        "carbs": 10,
+        "fat": 11
       }
     ],
     "notes": ""
