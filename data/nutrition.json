@@ -8007,10 +8007,10 @@
   },
   {
     "date": "2026-12-04",
-    "kcal": 1547,
-    "protein": 106,
-    "carbs": 189,
-    "fat": 42,
+    "kcal": 1672,
+    "protein": 120,
+    "carbs": 195,
+    "fat": 47,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -8127,6 +8127,21 @@
         "protein": 2,
         "carbs": 28,
         "fat": 8
+      },
+      {
+        "desc": "21:39 Breakfast tacos + Fairlife per the plan: 250g Fairlife ultra-filtered milk 2%.",
+        "at": "2026-12-04T21:39",
+        "items": [
+          {
+            "food": "fairlife-milk-2",
+            "g": 250,
+            "at": "2026-12-04T21:39"
+          }
+        ],
+        "kcal": 125,
+        "protein": 14,
+        "carbs": 6,
+        "fat": 5
       }
     ],
     "notes": ""
