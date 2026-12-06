@@ -8314,10 +8314,10 @@
   },
   {
     "date": "2026-12-06",
-    "kcal": 1226,
-    "protein": 72,
-    "carbs": 131,
-    "fat": 50,
+    "kcal": 1996,
+    "protein": 114,
+    "carbs": 206,
+    "fat": 84,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -8366,6 +8366,14 @@
         "protein": 6,
         "carbs": 7,
         "fat": 11
+      },
+      {
+        "desc": "~18:45 La Scala's spicy chicken cutlet, the OTHER half of the bowl (same est. as 18:15; whole bowl now eaten ≈ 1,540 kcal)",
+        "at": "2026-12-06T18:45",
+        "kcal": 770,
+        "protein": 42,
+        "carbs": 75,
+        "fat": 34
       }
     ],
     "notes": ""
