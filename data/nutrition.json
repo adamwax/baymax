@@ -8201,13 +8201,21 @@
   },
   {
     "date": "2026-12-05",
-    "kcal": 1657,
-    "protein": 90,
-    "carbs": 149,
-    "fat": 74,
+    "kcal": 2692,
+    "protein": 154,
+    "carbs": 204,
+    "fat": 135,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
+      {
+        "desc": "Nutri-Grain Soft Baked bar, fruit flavor, 37g (label est.; time not reported)",
+        "at": "2026-12-05T12:00",
+        "kcal": 120,
+        "protein": 2,
+        "carbs": 24,
+        "fat": 3
+      },
       {
         "desc": "12:04 Fage bowl (honey, granola, grapes) per the plan: 200g Fage BestSelf 0% lactose-free plain Greek yogurt + 20g Honey + 30g Cascadian Farm No Added Sugar Blueberry Vanilla Granola.",
         "at": "2026-12-05T12:04",
@@ -8234,6 +8242,14 @@
         "fat": 5
       },
       {
+        "desc": "Panino pepperoni & mozzarella snack (1 pack ~2.5oz/71g, est.; brand/size not confirmed; time not reported)",
+        "at": "2026-12-05T13:00",
+        "kcal": 250,
+        "protein": 17,
+        "carbs": 1,
+        "fat": 20
+      },
+      {
         "desc": "~15:00 ShopRite store-prepared roast beef & cheese on a pretzel roll (prepackaged, sold cold; not in the online catalog). Estimate: ~100g pretzel roll + ~85g roast beef + ~1.5 slices cheese + light spread.",
         "at": "2026-12-05T15:00",
         "kcal": 620,
@@ -8248,14 +8264,6 @@
         "protein": 2,
         "carbs": 10,
         "fat": 11
-      },
-      {
-        "desc": "~18:45 Lindor milk chocolate truffle x1 (~12g)",
-        "at": "2026-12-05T18:45",
-        "kcal": 75,
-        "protein": 1,
-        "carbs": 5,
-        "fat": 5
       },
       {
         "desc": "18:40 Korean-style beef rice bowl per the plan: 130g Ground beef 80/20, raw + 120g Ben's Original Ready Rice Jasmine (microwave pouch, 8.5 oz).",
@@ -8276,6 +8284,30 @@
         "protein": 26,
         "carbs": 36,
         "fat": 29
+      },
+      {
+        "desc": "~18:45 Lindor milk chocolate truffle x1 (~12g)",
+        "at": "2026-12-05T18:45",
+        "kcal": 75,
+        "protein": 1,
+        "carbs": 5,
+        "fat": 5
+      },
+      {
+        "desc": "130g cooked chicken (assumed plain cooked breast, est.; source not confirmed; time not reported)",
+        "at": "2026-12-05T20:00",
+        "kcal": 215,
+        "protein": 40,
+        "carbs": 0,
+        "fat": 5
+      },
+      {
+        "desc": "Lindor milk chocolate truffles x6 (~72g; evening, time not reported)",
+        "at": "2026-12-05T21:00",
+        "kcal": 450,
+        "protein": 5,
+        "carbs": 30,
+        "fat": 33
       }
     ],
     "notes": ""

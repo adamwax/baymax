@@ -5404,7 +5404,7 @@
             }
           ],
           "time": "12:45",
-          "status": "planned",
+          "status": "skipped",
           "gcal": "se2s7eni76grbvquq50n918bu4"
         },
         {
@@ -5417,7 +5417,7 @@
             }
           ],
           "time": "14:15",
-          "status": "planned"
+          "status": "skipped"
         },
         {
           "slot": "lunch",
@@ -5453,7 +5453,7 @@
             }
           ],
           "time": "16:30",
-          "status": "planned",
+          "status": "skipped",
           "gcal": "hldph796du0s9r85ft4109n1vo"
         },
         {
@@ -5466,7 +5466,7 @@
             }
           ],
           "time": "16:30",
-          "status": "planned",
+          "status": "skipped",
           "gcal": "frc22p4lgfu3p4rfkk4lk86aj0"
         },
         {
@@ -5524,7 +5524,7 @@
             }
           ],
           "time": "21:30",
-          "status": "planned",
+          "status": "skipped",
           "gcal": "ull9u3ld9aoevseic93ls9e53s"
         }
       ]
