@@ -5559,27 +5559,6 @@
           "gcal": "2n5jpt8ev9l9u3uamtiktiqgfc"
         },
         {
-          "slot": "brunch",
-          "meal": "nj-egg-rice-breakfast",
-          "items": [
-            {
-              "food": "egg",
-              "g": 200
-            },
-            {
-              "food": "ready-rice-jasmine",
-              "g": 120
-            },
-            {
-              "food": "fairlife-milk-2",
-              "g": 250
-            }
-          ],
-          "time": "15:30",
-          "status": "planned",
-          "gcal": "2p2ot6v27fkqm4e3dli2q92v4o"
-        },
-        {
           "slot": "lunch",
           "meal": "nj-chicken-quesadilla-cut",
           "items": [
@@ -5624,6 +5603,23 @@
           "time": "20:00",
           "status": "skipped",
           "gcal": "klk4gbommmbr8l5tpcv2j83nqg"
+        },
+        {
+          "slot": "brunch",
+          "meal": "nj-egg-rice-breakfast",
+          "items": [
+            {
+              "food": "egg",
+              "g": 200
+            },
+            {
+              "food": "fairlife-milk-2",
+              "g": 100
+            }
+          ],
+          "time": "20:30",
+          "status": "planned",
+          "gcal": "2p2ot6v27fkqm4e3dli2q92v4o"
         },
         {
           "slot": "nightcap",
