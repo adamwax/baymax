@@ -8314,10 +8314,10 @@
   },
   {
     "date": "2026-12-06",
-    "kcal": 1996,
-    "protein": 114,
-    "carbs": 206,
-    "fat": 84,
+    "kcal": 2086,
+    "protein": 126,
+    "carbs": 192,
+    "fat": 94,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -8352,12 +8352,12 @@
         "fat": 5
       },
       {
-        "desc": "~18:15 La Scala's spicy chicken cutlet (breaded cutlet over spicy rigatoni, burrata, hot honey drizzle), HALF the bowl. Est. from photo: full bowl ~300g cooked rigatoni + spicy vodka-style sauce + ~200g breaded cutlet + ~120g burrata + hot honey ≈ 1,540 kcal; half ≈ 770.",
+        "desc": "~18:15 La Scala's spicy chicken cutlet, first half of the bowl. Re-estimated from the photo (no published nutrition; menu: chicken cutlet, burrata, hot honey, vodka cream sauce over rigatoni): ~250g cooked breaded cutlet (~11 strips, ~600 kcal/58P) + ~250g cooked rigatoni + ~150g vodka cream sauce + ~120g burrata + ~20g hot honey ≈ 1,630 kcal / 96P / 136C / 78F whole bowl.",
         "at": "2026-12-06T18:15",
-        "kcal": 770,
-        "protein": 42,
-        "carbs": 75,
-        "fat": 34
+        "kcal": 815,
+        "protein": 48,
+        "carbs": 68,
+        "fat": 39
       },
       {
         "desc": "~18:15 La Scala's sautéed spinach with garlic + olive oil (side, est. whole bowl: ~200g spinach + ~1 tbsp oil)",
@@ -8368,12 +8368,12 @@
         "fat": 11
       },
       {
-        "desc": "~18:45 La Scala's spicy chicken cutlet, the OTHER half of the bowl (same est. as 18:15; whole bowl now eaten ≈ 1,540 kcal)",
+        "desc": "~18:45 La Scala's spicy chicken cutlet, the other half (whole bowl eaten; same estimate as 18:15).",
         "at": "2026-12-06T18:45",
-        "kcal": 770,
-        "protein": 42,
-        "carbs": 75,
-        "fat": 34
+        "kcal": 815,
+        "protein": 48,
+        "carbs": 68,
+        "fat": 39
       }
     ],
     "notes": ""
