@@ -5531,7 +5531,7 @@
     },
     {
       "date": "2026-12-06",
-      "lift": false,
+      "lift": true,
       "slots": [
         {
           "slot": "breakfast",
@@ -5554,8 +5554,8 @@
               "g": 100
             }
           ],
-          "time": "09:30",
-          "status": "planned",
+          "time": "11:00",
+          "status": "eaten",
           "gcal": "2n5jpt8ev9l9u3uamtiktiqgfc"
         },
         {
@@ -5575,7 +5575,7 @@
               "g": 250
             }
           ],
-          "time": "12:00",
+          "time": "14:00",
           "status": "planned",
           "gcal": "2p2ot6v27fkqm4e3dli2q92v4o"
         },
@@ -5600,26 +5600,9 @@
               "g": 40
             }
           ],
-          "time": "14:30",
+          "time": "16:30",
           "status": "planned",
           "gcal": "jdhrpn11ec6trpar4ci1l1iseo"
-        },
-        {
-          "slot": "snack",
-          "meal": "nj-eggs-mango-snack",
-          "items": [
-            {
-              "food": "egg",
-              "g": 100
-            },
-            {
-              "food": "mango",
-              "g": 120
-            }
-          ],
-          "time": "17:00",
-          "status": "planned",
-          "gcal": "h3qbutpqj62g0ukfieejkbq1bk"
         },
         {
           "slot": "dinner",
@@ -5643,6 +5626,23 @@
           "gcal": "klk4gbommmbr8l5tpcv2j83nqg"
         },
         {
+          "slot": "snack",
+          "meal": "nj-eggs-mango-snack",
+          "items": [
+            {
+              "food": "egg",
+              "g": 100
+            },
+            {
+              "food": "grapes",
+              "g": 120
+            }
+          ],
+          "time": "21:30",
+          "status": "planned",
+          "gcal": "h3qbutpqj62g0ukfieejkbq1bk"
+        },
+        {
           "slot": "nightcap",
           "meal": "nj-fage-nightcap-bs",
           "items": [
@@ -5660,7 +5660,7 @@
             }
           ],
           "time": "21:30",
-          "status": "planned",
+          "status": "skipped",
           "gcal": "euhbeeanh5tkjpd6qg36atjt0k"
         }
       ]
