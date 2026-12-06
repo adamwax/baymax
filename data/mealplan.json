@@ -5575,7 +5575,7 @@
               "g": 250
             }
           ],
-          "time": "14:00",
+          "time": "15:30",
           "status": "planned",
           "gcal": "2p2ot6v27fkqm4e3dli2q92v4o"
         },
@@ -5600,8 +5600,8 @@
               "g": 40
             }
           ],
-          "time": "16:30",
-          "status": "planned",
+          "time": "17:45",
+          "status": "skipped",
           "gcal": "jdhrpn11ec6trpar4ci1l1iseo"
         },
         {
@@ -5621,26 +5621,9 @@
               "g": 100
             }
           ],
-          "time": "19:30",
+          "time": "20:00",
           "status": "planned",
           "gcal": "klk4gbommmbr8l5tpcv2j83nqg"
-        },
-        {
-          "slot": "snack",
-          "meal": "nj-eggs-mango-snack",
-          "items": [
-            {
-              "food": "egg",
-              "g": 100
-            },
-            {
-              "food": "grapes",
-              "g": 120
-            }
-          ],
-          "time": "21:30",
-          "status": "planned",
-          "gcal": "h3qbutpqj62g0ukfieejkbq1bk"
         },
         {
           "slot": "nightcap",
@@ -5662,6 +5645,23 @@
           "time": "21:30",
           "status": "skipped",
           "gcal": "euhbeeanh5tkjpd6qg36atjt0k"
+        },
+        {
+          "slot": "snack",
+          "meal": "nj-eggs-mango-snack",
+          "items": [
+            {
+              "food": "egg",
+              "g": 100
+            },
+            {
+              "food": "grapes",
+              "g": 120
+            }
+          ],
+          "time": "21:45",
+          "status": "planned",
+          "gcal": "h3qbutpqj62g0ukfieejkbq1bk"
         }
       ]
     }
