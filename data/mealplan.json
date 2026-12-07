@@ -5618,8 +5618,21 @@
             }
           ],
           "time": "20:30",
-          "status": "planned",
+          "status": "skipped",
           "gcal": "2p2ot6v27fkqm4e3dli2q92v4o"
+        },
+        {
+          "slot": "snack",
+          "meal": "nj-eggs-mango-snack",
+          "items": [
+            {
+              "food": "egg",
+              "g": 300
+            }
+          ],
+          "time": "21:00",
+          "status": "planned",
+          "gcal": "h3qbutpqj62g0ukfieejkbq1bk"
         },
         {
           "slot": "nightcap",
@@ -5641,19 +5654,6 @@
           "time": "21:30",
           "status": "skipped",
           "gcal": "euhbeeanh5tkjpd6qg36atjt0k"
-        },
-        {
-          "slot": "snack",
-          "meal": "nj-eggs-mango-snack",
-          "items": [
-            {
-              "food": "egg",
-              "g": 100
-            }
-          ],
-          "time": "21:45",
-          "status": "planned",
-          "gcal": "h3qbutpqj62g0ukfieejkbq1bk"
         }
       ]
     }

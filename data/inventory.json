@@ -2147,6 +2147,16 @@
       "where": "fridge",
       "source": "chat",
       "note": "Adam 12/5: no fridge chicken left (Sat wrap never made; likely used by family)"
+    },
+    {
+      "id": "k220",
+      "at": "2026-12-06T19:04",
+      "type": "count",
+      "food": "fairlife-milk-2",
+      "g": 0,
+      "where": "fridge",
+      "source": "chat",
+      "note": "Adam 12/6: out of Fairlife"
     }
   ],
   "legacy": [
