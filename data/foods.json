@@ -2555,6 +2555,25 @@
     "allergyChecked": "2026-11-29"
   },
   {
+    "id": "fairlife-milk-fat-free",
+    "name": "Fairlife ultra-filtered milk, fat free (lactose free)",
+    "brand": "Fairlife",
+    "fdcType": "label",
+    "weighed": "raw",
+    "per100g": {
+      "kcal": 32.4,
+      "protein": 5.26,
+      "fat": 0,
+      "carbs": 2.43
+    },
+    "packageG": 1540,
+    "shelfLife": {
+      "fridgeDays": 14
+    },
+    "notes": "Added 12/6 from Adam's photo (blue-cap 52 oz fat-free bottle). Standard label 240 ml (~247 g) = 80 kcal / 13P / 0F / 6C. Same ingredients as the 2% (ultra-filtered skim milk, lactase, vitamins A and D3); no allergens on the profile list. Read the label once to confirm.",
+    "allergyChecked": "2026-12-06"
+  },
+  {
     "id": "chobani-20g-strawberry",
     "name": "Chobani 20g Protein drink, Strawberries & Cream (10 fl oz)",
     "brand": "Chobani",

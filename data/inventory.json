@@ -2157,6 +2157,16 @@
       "where": "fridge",
       "source": "chat",
       "note": "Adam 12/6: out of Fairlife"
+    },
+    {
+      "id": "k221",
+      "at": "2026-12-06T20:43",
+      "type": "buy",
+      "food": "fairlife-milk-fat-free",
+      "g": 3080,
+      "where": "fridge",
+      "source": "chat",
+      "note": "Adam 12/6: bought two 52 oz fat-free bottles"
     }
   ],
   "legacy": [

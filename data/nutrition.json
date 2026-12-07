@@ -8314,9 +8314,9 @@
   },
   {
     "date": "2026-12-06",
-    "kcal": 2086,
-    "protein": 126,
-    "carbs": 192,
+    "kcal": 2202,
+    "protein": 145,
+    "carbs": 201,
     "fat": 94,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
@@ -8374,6 +8374,21 @@
         "protein": 48,
         "carbs": 68,
         "fat": 39
+      },
+      {
+        "desc": "~20:45 359g Fairlife fat-free ultra-filtered milk (new bottle), in place of half the planned 9 PM eggs.",
+        "at": "2026-12-06T20:45",
+        "items": [
+          {
+            "food": "fairlife-milk-fat-free",
+            "g": 359,
+            "at": "2026-12-06T20:45"
+          }
+        ],
+        "kcal": 116,
+        "protein": 19,
+        "carbs": 9,
+        "fat": 0
       }
     ],
     "notes": ""
