@@ -8407,5 +8407,33 @@
       }
     ],
     "notes": ""
+  },
+  {
+    "date": "2026-12-07",
+    "kcal": 535,
+    "protein": 29,
+    "carbs": 60,
+    "fat": 18,
+    "meals": [],
+    "method": "reported-as-eaten. DAY OPEN.",
+    "deviations": [
+      {
+        "desc": "~11:25 High Grounds Cafe (Rowan) everything bagel sandwich: turkey sausage patty + folded egg + American cheese. Est. from photo (no published nutrition): ~110g everything bagel (~290 kcal/11P/56C/2F) + ~1 egg folded patty (~80/6P/1C/5F) + 1 slice American (~60/3P/1C/5F) + ~45g turkey sausage patty (~80/9P/1C/4F) + light butter/oil on the griddle (~20 kcal).",
+        "at": "2026-12-07T11:25",
+        "kcal": 530,
+        "protein": 29,
+        "carbs": 59,
+        "fat": 18
+      },
+      {
+        "desc": "~11:25 double espresso shot (black).",
+        "at": "2026-12-07T11:25",
+        "kcal": 5,
+        "protein": 0,
+        "carbs": 1,
+        "fat": 0
+      }
+    ],
+    "notes": ""
   }
 ]
