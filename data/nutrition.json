@@ -8410,10 +8410,10 @@
   },
   {
     "date": "2026-12-07",
-    "kcal": 535,
-    "protein": 29,
-    "carbs": 60,
-    "fat": 18,
+    "kcal": 1335,
+    "protein": 105,
+    "carbs": 125,
+    "fat": 47,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -8432,6 +8432,14 @@
         "protein": 0,
         "carbs": 1,
         "fat": 0
+      },
+      {
+        "desc": "~15:15 Chipotle (789 N Delsea Dr, Glassboro) bowl, published Chipotle nutrition: double chicken (8oz, 360/64P/0C/14F) + regular white rice (4oz, 210/4P/40C/4F) + queso blanco (2oz, 120/5P/4C/9F) + roasted chili-corn salsa (80/3P/16C/1.5F) + fresh tomato salsa/pico (25/0P/4C/0F) + romaine (5/0P/1C/0F). No beans, fajita veggies, guac, cheese, or sour cream (allergies/prefs).",
+        "at": "2026-12-07T15:15",
+        "kcal": 800,
+        "protein": 76,
+        "carbs": 65,
+        "fat": 29
       }
     ],
     "notes": ""
