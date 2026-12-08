@@ -2167,6 +2167,15 @@
       "where": "fridge",
       "source": "chat",
       "note": "Adam 12/6: bought two 52 oz fat-free bottles"
+    },
+    {
+      "id": "k222",
+      "at": "2026-12-08T00:17",
+      "type": "move",
+      "food": "chicken-breast-raw",
+      "g": 408,
+      "to": "fridge",
+      "source": "chat"
     }
   ],
   "legacy": [
