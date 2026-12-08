@@ -2176,6 +2176,23 @@
       "g": 408,
       "to": "fridge",
       "source": "chat"
+    },
+    {
+      "id": "k223",
+      "at": "2026-12-08T00:17",
+      "type": "undo",
+      "ref": "k222",
+      "source": "chat"
+    },
+    {
+      "id": "k224",
+      "at": "2026-12-07T23:30",
+      "type": "move",
+      "food": "chicken-breast-raw",
+      "g": 408,
+      "to": "fridge",
+      "source": "chat",
+      "note": "Empire thin-sliced pack (packed 11/19, frozen); exact pull time unknown, cooked 12/7 ~23:40"
     }
   ],
   "legacy": [
