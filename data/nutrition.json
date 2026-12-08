@@ -8410,10 +8410,10 @@
   },
   {
     "date": "2026-12-07",
-    "kcal": 1345,
-    "protein": 105,
-    "carbs": 127,
-    "fat": 47,
+    "kcal": 1445,
+    "protein": 112,
+    "carbs": 139,
+    "fat": 53,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -8448,6 +8448,14 @@
         "protein": 0,
         "carbs": 2,
         "fat": 0
+      },
+      {
+        "desc": "~20:30 Clio Zero Sugar Greek yogurt bar, 1 full-size bar (42g). Label: 100 kcal / 7P / 12C (10g sugar alcohol) / 6F. Allergens: milk, soy (fine).",
+        "at": "2026-12-07T20:30",
+        "kcal": 100,
+        "protein": 7,
+        "carbs": 12,
+        "fat": 6
       }
     ],
     "notes": ""

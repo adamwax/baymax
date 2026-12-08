@@ -14222,6 +14222,160 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-06",
+      "type": "legs",
+      "gym": "la fitness glassboro",
+      "notes": "Lower A (heavy), cut wk 1, ~2 PM. Calf raises not recorded (blank in notes).",
+      "exercises": [
+        {
+          "name": "Squat",
+          "sets": [
+            {
+              "lb": 255,
+              "reps": [
+                3
+              ]
+            },
+            {
+              "lb": 225,
+              "reps": [
+                5,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Barbell RDL",
+          "sets": [
+            {
+              "lb": 175,
+              "reps": [
+                8,
+                8,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Unilateral Leg Extension",
+          "sets": [
+            {
+              "lb": 120,
+              "reps": [
+                8,
+                8,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Hamstring Curl",
+          "sets": [
+            {
+              "lb": 140,
+              "reps": [
+                8,
+                6,
+                6
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "type": "upper",
+      "gym": "la fitness glassboro",
+      "notes": "Upper A (heavy), cut wk 1, ~7:10 PM. Pre-lift: Chipotle double-chicken bowl ~3:15, Bloom Sparkling Energy (180 mg caffeine) ~6:20. Pulldown only 2 sets.",
+      "exercises": [
+        {
+          "name": "Bench Press",
+          "sets": [
+            {
+              "lb": 185,
+              "reps": [
+                5
+              ]
+            },
+            {
+              "lb": 175,
+              "reps": [
+                6,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Chest-Supported Row",
+          "sets": [
+            {
+              "lb": 160,
+              "reps": [
+                10,
+                9,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Lat Pulldown",
+          "sets": [
+            {
+              "lb": 150,
+              "reps": [
+                8,
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "name": "DB Lateral Raise",
+          "sets": [
+            {
+              "lb": 25,
+              "perSide": true,
+              "reps": [
+                12,
+                12,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Tricep Pushdown",
+          "sets": [
+            {
+              "lb": 62.5,
+              "reps": [
+                10,
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Cable Curl",
+          "sets": [
+            {
+              "lb": 52.5,
+              "reps": [
+                10,
+                9
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
