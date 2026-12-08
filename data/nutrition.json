@@ -8499,5 +8499,41 @@
       }
     ],
     "notes": ""
+  },
+  {
+    "date": "2026-12-08",
+    "kcal": 500,
+    "protein": 29,
+    "carbs": 46,
+    "fat": 25,
+    "meals": [],
+    "method": "reported-as-eaten. DAY OPEN.",
+    "deviations": [
+      {
+        "desc": "~10:30 (time est.) Bloom Sparkling Energy, Shirley Temple, 12 fl oz can (label: 10 kcal, 0g sugar, 180 mg caffeine).",
+        "at": "2026-12-08T10:30",
+        "kcal": 10,
+        "protein": 0,
+        "carbs": 2,
+        "fat": 0
+      },
+      {
+        "desc": "~12:00 Chick-fil-A chicken sandwich (classic). CFA published 420 kcal/29P/41C/18F. Fried in refined peanut oil (eaten before, 11/27).",
+        "at": "2026-12-08T12:00",
+        "kcal": 420,
+        "protein": 29,
+        "carbs": 41,
+        "fat": 18
+      },
+      {
+        "desc": "~12:00 half a Chick-fil-A Sauce packet (~14g of 28g; full packet 140 kcal/0P/6C/13F).",
+        "at": "2026-12-08T12:00",
+        "kcal": 70,
+        "protein": 0,
+        "carbs": 3,
+        "fat": 7
+      }
+    ],
+    "notes": ""
   }
 ]
