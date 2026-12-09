@@ -2205,6 +2205,28 @@
       "est": true,
       "source": "chat",
       "note": "Empire pack, ~1 lb+ = 2 breasts; thawed for 12/8 kebabs (exact pull time unknown)"
+    },
+    {
+      "id": "k226",
+      "at": "2026-12-08T19:59",
+      "type": "buy",
+      "food": "jam-homemade",
+      "g": 300,
+      "where": "pantry",
+      "est": true,
+      "source": "chat",
+      "note": "grape, homemade 8 oz Ball jar, sealed"
+    },
+    {
+      "id": "k227",
+      "at": "2026-12-08T19:59",
+      "type": "buy",
+      "food": "jam-homemade",
+      "g": 300,
+      "where": "pantry",
+      "est": true,
+      "source": "chat",
+      "note": "blackberry, homemade 8 oz Ball jar, sealed"
     }
   ],
   "legacy": [
