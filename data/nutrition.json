@@ -8502,9 +8502,9 @@
   },
   {
     "date": "2026-12-08",
-    "kcal": 2048,
-    "protein": 171,
-    "carbs": 203,
+    "kcal": 1975,
+    "protein": 159,
+    "carbs": 197,
     "fat": 59,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
@@ -8579,18 +8579,18 @@
         "fat": 6
       },
       {
-        "desc": "~21:28 450g Fairlife fat-free ultra-filtered milk (amount ASSUMED from the suggested nightcap; drunk on its own).",
+        "desc": "~21:28 225g Fairlife fat-free ultra-filtered milk (Adam: 225g).",
         "at": "2026-12-08T21:28",
         "items": [
           {
             "food": "fairlife-milk-fat-free",
-            "g": 450,
+            "g": 225,
             "at": "2026-12-08T21:28"
           }
         ],
-        "kcal": 146,
-        "protein": 24,
-        "carbs": 11,
+        "kcal": 73,
+        "protein": 12,
+        "carbs": 5,
         "fat": 0
       }
     ],
