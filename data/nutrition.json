@@ -8502,10 +8502,10 @@
   },
   {
     "date": "2026-12-08",
-    "kcal": 500,
-    "protein": 29,
-    "carbs": 46,
-    "fat": 25,
+    "kcal": 1503,
+    "protein": 117,
+    "carbs": 135,
+    "fat": 53,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -8532,6 +8532,26 @@
         "protein": 0,
         "carbs": 3,
         "fat": 7
+      },
+      {
+        "desc": "~19:20 dinner at home, from photo: 2 chicken kebabs = 1.5 Empire chicken breasts (pack of 2 was a little over 1 lb → ~350g raw) with zucchini, yellow squash, red onion (~200g veg, not itemized: ~45 kcal/2P/9C), grilled with a glazy marinade (~12g oil + a little sugar est., ~160 kcal/0P/8C/13F, not itemized) + 1 full Ready Rice jasmine pouch (241g). No bell peppers on the skewers.",
+        "at": "2026-12-08T19:20",
+        "items": [
+          {
+            "food": "chicken-breast-raw",
+            "g": 350,
+            "at": "2026-12-08T19:20"
+          },
+          {
+            "food": "ready-rice-jasmine",
+            "g": 241,
+            "at": "2026-12-08T19:20"
+          }
+        ],
+        "kcal": 1003,
+        "protein": 88,
+        "carbs": 89,
+        "fat": 28
       }
     ],
     "notes": ""

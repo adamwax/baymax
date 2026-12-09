@@ -2193,6 +2193,18 @@
       "to": "fridge",
       "source": "chat",
       "note": "Empire thin-sliced pack (packed 11/19, frozen); exact pull time unknown, cooked 12/7 ~23:40"
+    },
+    {
+      "id": "k225",
+      "at": "2026-12-08T12:00",
+      "type": "move",
+      "food": "chicken-breast-raw",
+      "g": 470,
+      "where": "freezer",
+      "to": "fridge",
+      "est": true,
+      "source": "chat",
+      "note": "Empire pack, ~1 lb+ = 2 breasts; thawed for 12/8 kebabs (exact pull time unknown)"
     }
   ],
   "legacy": [
