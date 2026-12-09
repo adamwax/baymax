@@ -8502,9 +8502,9 @@
   },
   {
     "date": "2026-12-08",
-    "kcal": 1902,
-    "protein": 147,
-    "carbs": 192,
+    "kcal": 2048,
+    "protein": 171,
+    "carbs": 203,
     "fat": 59,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
@@ -8577,6 +8577,21 @@
         "protein": 30,
         "carbs": 57,
         "fat": 6
+      },
+      {
+        "desc": "~21:28 450g Fairlife fat-free ultra-filtered milk (amount ASSUMED from the suggested nightcap; drunk on its own).",
+        "at": "2026-12-08T21:28",
+        "items": [
+          {
+            "food": "fairlife-milk-fat-free",
+            "g": 450,
+            "at": "2026-12-08T21:28"
+          }
+        ],
+        "kcal": 146,
+        "protein": 24,
+        "carbs": 11,
+        "fat": 0
       }
     ],
     "notes": "Creatine 5g + D3 2,000 IU taken ~20:15 with the yogurt bowl."
