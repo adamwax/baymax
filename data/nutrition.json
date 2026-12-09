@@ -8502,9 +8502,9 @@
   },
   {
     "date": "2026-12-08",
-    "kcal": 1975,
-    "protein": 159,
-    "carbs": 197,
+    "kcal": 2056,
+    "protein": 172,
+    "carbs": 203,
     "fat": 59,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
@@ -8591,6 +8591,21 @@
         "kcal": 73,
         "protein": 12,
         "carbs": 5,
+        "fat": 0
+      },
+      {
+        "desc": "~21:49 249g more Fairlife fat-free ultra-filtered milk.",
+        "at": "2026-12-08T21:49",
+        "items": [
+          {
+            "food": "fairlife-milk-fat-free",
+            "g": 249,
+            "at": "2026-12-08T21:49"
+          }
+        ],
+        "kcal": 81,
+        "protein": 13,
+        "carbs": 6,
         "fat": 0
       }
     ],
