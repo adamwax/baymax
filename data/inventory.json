@@ -2227,6 +2227,17 @@
       "est": true,
       "source": "chat",
       "note": "blackberry, homemade 8 oz Ball jar, sealed"
+    },
+    {
+      "id": "k228",
+      "at": "2026-12-08T20:12",
+      "type": "move",
+      "food": "jam-homemade",
+      "g": 270,
+      "where": "pantry",
+      "to": "fridge",
+      "source": "chat",
+      "note": "opened jar 12/8 (assumed grape, k226); homemade no preservatives → fridge ~3 wk"
     }
   ],
   "legacy": [

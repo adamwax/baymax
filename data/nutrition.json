@@ -8502,10 +8502,10 @@
   },
   {
     "date": "2026-12-08",
-    "kcal": 1503,
-    "protein": 117,
-    "carbs": 135,
-    "fat": 53,
+    "kcal": 1902,
+    "protein": 147,
+    "carbs": 192,
+    "fat": 59,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -8552,8 +8552,33 @@
         "protein": 88,
         "carbs": 89,
         "fat": 28
+      },
+      {
+        "desc": "~20:15 yogurt bowl (the day's one yogurt): 250g Bowl & Basket nonfat Greek yogurt + 30g homemade jam (~1.5 Tbsp, in place of honey; USDA generic jam macros) + 40g Cascadian blueberry vanilla granola. Creatine 5g + D3 2,000 IU taken with it (after the kebab dinner).",
+        "at": "2026-12-08T20:15",
+        "items": [
+          {
+            "food": "bowl-basket-greek-nonfat",
+            "g": 250,
+            "at": "2026-12-08T20:15"
+          },
+          {
+            "food": "jam-homemade",
+            "g": 30,
+            "at": "2026-12-08T20:15"
+          },
+          {
+            "food": "granola-cascadian-blueberry",
+            "g": 40,
+            "at": "2026-12-08T20:15"
+          }
+        ],
+        "kcal": 399,
+        "protein": 30,
+        "carbs": 57,
+        "fat": 6
       }
     ],
-    "notes": ""
+    "notes": "Creatine 5g + D3 2,000 IU taken ~20:15 with the yogurt bowl."
   }
 ]
