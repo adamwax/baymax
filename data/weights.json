@@ -14376,6 +14376,67 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "type": "legs",
+      "gym": "la fitness glassboro",
+      "notes": "Lower B (volume), cut wk 2, ~4:45 PM. Swapped leg press for the Hammer Strength Linear Hack Press (Adam dislikes leg press). Pre-lift: teriyaki chicken + rice + 2 eggs ~1:15, Bloom Crisp Apple (180 mg) ~2:00. Hack depth checked on video: thigh parallel to the platform, knee ~80 deg. Post-lift physique baseline in data/progress/2026-12-10.",
+      "exercises": [
+        {
+          "name": "Hack Squat",
+          "sets": [
+            {
+              "lb": 180,
+              "reps": [
+                10,
+                10,
+                10
+              ]
+            }
+          ],
+          "notes": "Hammer Strength Linear Hack Press. Plates only (2/side = 180); the 110 lb sled is not counted. First time on it."
+        },
+        {
+          "name": "Leg Press Calf Raises",
+          "sets": [
+            {
+              "lb": 450,
+              "reps": [
+                10,
+                10,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Hamstring Curl",
+          "sets": [
+            {
+              "lb": 145,
+              "reps": [
+                10,
+                9,
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Unilateral Leg Extension",
+          "sets": [
+            {
+              "lb": 110,
+              "reps": [
+                12,
+                12,
+                9
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
