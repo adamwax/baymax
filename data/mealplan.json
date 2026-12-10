@@ -5692,7 +5692,7 @@
             },
             {
               "food": "ready-rice-jasmine",
-              "g": 160
+              "g": 241
             },
             {
               "food": "teriyaki-kikkoman",
@@ -5765,10 +5765,6 @@
             {
               "food": "egg",
               "g": 100
-            },
-            {
-              "food": "potato-roll",
-              "count": 1
             }
           ],
           "time": "22:00",
