@@ -5656,6 +5656,122 @@
           "gcal": "euhbeeanh5tkjpd6qg36atjt0k"
         }
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "lift": true,
+      "slots": [
+        {
+          "slot": "breakfast",
+          "meal": "nj-fage-bowl-bs",
+          "items": [
+            {
+              "food": "bowl-basket-greek-nonfat",
+              "g": 250
+            },
+            {
+              "food": "honey",
+              "g": 25
+            },
+            {
+              "food": "granola-cascadian-blueberry",
+              "g": 30
+            }
+          ],
+          "time": "11:00",
+          "status": "planned",
+          "gcal": "ctv5nhtj1oii577b89ekh9m4kg"
+        },
+        {
+          "slot": "lunch",
+          "meal": "nj-teriyaki-chicken-rice",
+          "items": [
+            {
+              "food": "chicken-breast-raw",
+              "g": 373
+            },
+            {
+              "food": "ready-rice-jasmine",
+              "g": 130
+            },
+            {
+              "food": "teriyaki-kikkoman",
+              "g": 20
+            }
+          ],
+          "time": "13:30",
+          "status": "planned",
+          "gcal": "utn144stb9o3bd4nmhqhg9nf38"
+        },
+        {
+          "slot": "pre-lift",
+          "meal": "nj-prelift-fruit",
+          "items": [
+            {
+              "food": "grapes",
+              "g": 150
+            }
+          ],
+          "time": "16:00",
+          "status": "planned",
+          "gcal": "beirqr8c9itqfnf1maegst0pfc"
+        },
+        {
+          "slot": "post-lift",
+          "meal": "chobani-drink-snack",
+          "items": [
+            {
+              "food": "chobani-20g-strawberry",
+              "count": 1
+            }
+          ],
+          "time": "18:30",
+          "status": "planned",
+          "gcal": "s5mjebpcc330epvbp13or6psmo"
+        },
+        {
+          "slot": "dinner",
+          "meal": "nj-beef-tacos-cut",
+          "items": [
+            {
+              "food": "ground-beef-85",
+              "g": 150
+            },
+            {
+              "food": "taco-seasoning",
+              "g": 8
+            },
+            {
+              "food": "tortilla-street-taco",
+              "count": 3
+            },
+            {
+              "food": "cheddar-shredded",
+              "g": 15
+            }
+          ],
+          "time": "19:30",
+          "status": "planned",
+          "gcal": "pcssrif1tvr465lbvbr14kcg9o"
+        },
+        {
+          "slot": "nightcap",
+          "meal": "nj-egg-sandwich",
+          "items": [
+            {
+              "food": "egg",
+              "g": 100
+            },
+            {
+              "food": "potato-roll",
+              "count": 1
+            }
+          ],
+          "time": "22:00",
+          "status": "planned",
+          "gcal": "m062jar5du4k19hvhnp91qq8hs"
+        }
+      ]
     }
   ]
 }

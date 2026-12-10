@@ -2179,5 +2179,26 @@
       }
     ],
     "notes": "30-45 min before the gym: quick carbs on top of the lunch 1.5 h out."
+  },
+  {
+    "id": "nj-chicken-rao-pasta",
+    "name": "Chicken + Rao's pasta",
+    "slot": "main",
+    "meat": "chicken",
+    "items": [
+      {
+        "food": "chicken-breast-raw",
+        "g": 190
+      },
+      {
+        "food": "pasta-dry",
+        "g": 60
+      },
+      {
+        "food": "marinara-raos",
+        "g": 100
+      }
+    ],
+    "notes": "Chicken RAW weight. Slice or cube, season (salt, garlic powder, Italian seasoning), sear 5-6 min until 165F. Toss with the pasta and warmed Rao's."
   }
 ]
