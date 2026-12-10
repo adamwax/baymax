@@ -8728,10 +8728,10 @@
   },
   {
     "date": "2026-12-10",
-    "kcal": 316,
-    "protein": 28,
-    "carbs": 45,
-    "fat": 4,
+    "kcal": 1112,
+    "protein": 97,
+    "carbs": 123,
+    "fat": 24,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -8759,6 +8759,44 @@
         "protein": 28,
         "carbs": 45,
         "fat": 4
+      },
+      {
+        "desc": "13:14 Teriyaki chicken, rice + broccoli per the plan: 209g Chicken breast, boneless skinless, raw + 241g Ben's Original Ready Rice Jasmine (microwave pouch, 8.5 oz) + 20g Kikkoman Teriyaki Marinade & Sauce + 112g Eggland's Best egg, extra large.",
+        "at": "2026-12-10T13:14",
+        "items": [
+          {
+            "food": "chicken-breast-raw",
+            "g": 209,
+            "at": "2026-12-10T13:14"
+          },
+          {
+            "food": "ready-rice-jasmine",
+            "g": 241,
+            "at": "2026-12-10T13:14"
+          },
+          {
+            "food": "teriyaki-kikkoman",
+            "g": 20,
+            "at": "2026-12-10T13:14"
+          },
+          {
+            "food": "egg-eb-xl",
+            "g": 112,
+            "at": "2026-12-10T13:14"
+          }
+        ],
+        "kcal": 786,
+        "protein": 69,
+        "carbs": 76,
+        "fat": 20
+      },
+      {
+        "desc": "~14:00 Bloom Sparkling Energy, Crisp Apple, 12 fl oz can (label: 10 kcal, 0g sugar, 180 mg caffeine). Pre-lift (lift 4:45).",
+        "at": "2026-12-10T14:00",
+        "kcal": 10,
+        "protein": 0,
+        "carbs": 2,
+        "fat": 0
       }
     ],
     "notes": ""
