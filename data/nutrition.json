@@ -8725,5 +8725,42 @@
       }
     ],
     "notes": "Creatine 5g + D3 2,000 IU taken (evening, per Adam). Rhythm taken at bedtime (~00:00 12/10)."
+  },
+  {
+    "date": "2026-12-10",
+    "kcal": 316,
+    "protein": 28,
+    "carbs": 45,
+    "fat": 4,
+    "meals": [],
+    "method": "reported-as-eaten. DAY OPEN.",
+    "deviations": [
+      {
+        "desc": "10:45 Greek yogurt bowl (the day's one yogurt) per the plan: 250g Bowl & Basket Nonfat Plain Greek Yogurt + 25g Honey + 22g Cascadian Farm No Added Sugar Blueberry Vanilla Granola.",
+        "at": "2026-12-10T10:45",
+        "items": [
+          {
+            "food": "bowl-basket-greek-nonfat",
+            "g": 250,
+            "at": "2026-12-10T10:45"
+          },
+          {
+            "food": "honey",
+            "g": 25,
+            "at": "2026-12-10T10:45"
+          },
+          {
+            "food": "granola-cascadian-blueberry",
+            "g": 22,
+            "at": "2026-12-10T10:45"
+          }
+        ],
+        "kcal": 316,
+        "protein": 28,
+        "carbs": 45,
+        "fat": 4
+      }
+    ],
+    "notes": ""
   }
 ]
