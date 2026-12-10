@@ -169,6 +169,26 @@
     }
   },
   {
+    "id": "egg-eb-xl",
+    "name": "Eggland's Best egg, extra large",
+    "fdcType": "label",
+    "weighed": "each",
+    "unitG": 56,
+    "store": "shoprite",
+    "brand": "Eggland's Best",
+    "per100g": {
+      "kcal": 125,
+      "protein": 12.5,
+      "fat": 8.04,
+      "carbs": 0
+    },
+    "allergyChecked": "2026-12-10",
+    "shelfLife": {
+      "fridgeDays": 28
+    },
+    "notes": "label: 1 XL egg (56g) = 70 kcal / 7gP / 4.5gF / 0gC. The NJ house eggs (Adam, 12/10)."
+  },
+  {
     "id": "greek-yogurt-whole",
     "name": "Greek yogurt, plain, whole milk",
     "fdcId": 2259794,

@@ -1234,8 +1234,8 @@
     "name": "Fried eggs + rice",
     "items": [
       {
-        "food": "egg",
-        "g": 250
+        "food": "egg-eb-xl",
+        "g": 280
       },
       {
         "food": "ready-rice-jasmine",
@@ -1454,8 +1454,8 @@
     "name": "Fried eggs + rice + Fairlife",
     "items": [
       {
-        "food": "egg",
-        "g": 150
+        "food": "egg-eb-xl",
+        "g": 168
       },
       {
         "food": "ready-rice-jasmine",
@@ -1661,8 +1661,8 @@
     "name": "Breakfast tacos + Fairlife",
     "items": [
       {
-        "food": "egg",
-        "g": 150
+        "food": "egg-eb-xl",
+        "g": 168
       },
       {
         "food": "tortilla-street-taco",
@@ -1684,8 +1684,8 @@
     "name": "Egg + cheddar sandwich + Fairlife",
     "items": [
       {
-        "food": "egg",
-        "g": 150
+        "food": "egg-eb-xl",
+        "g": 168
       },
       {
         "food": "potato-roll",
@@ -2117,8 +2117,8 @@
     "name": "2 hard-boiled eggs + mango",
     "items": [
       {
-        "food": "egg",
-        "g": 100
+        "food": "egg-eb-xl",
+        "g": 112
       },
       {
         "food": "mango",

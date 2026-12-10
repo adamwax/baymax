@@ -2256,6 +2256,27 @@
       "to": "fridge",
       "source": "chat",
       "note": "opened jar 12/8 (assumed grape, k226); homemade no preservatives → fridge ~3 wk"
+    },
+    {
+      "id": "k231",
+      "at": "2026-12-10T12:56",
+      "type": "count",
+      "food": "egg",
+      "g": 0,
+      "where": "fridge",
+      "source": "chat",
+      "note": "NJ eggs are Eggland's Best XL; re-logged as egg-eb-xl"
+    },
+    {
+      "id": "k232",
+      "at": "2026-12-10T12:56",
+      "type": "count",
+      "food": "egg-eb-xl",
+      "g": 1512,
+      "where": "fridge",
+      "est": true,
+      "source": "chat",
+      "note": "Eggland's Best XL: the 11/23 count (~30) minus ~3 eaten since; estimate"
     }
   ],
   "legacy": [

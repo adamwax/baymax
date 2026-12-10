@@ -5699,8 +5699,8 @@
               "g": 20
             },
             {
-              "food": "egg",
-              "g": 100
+              "food": "egg-eb-xl",
+              "g": 112
             }
           ],
           "time": "13:30",
@@ -5763,8 +5763,8 @@
           "meal": "nj-egg-sandwich",
           "items": [
             {
-              "food": "egg",
-              "g": 100
+              "food": "egg-eb-xl",
+              "g": 112
             }
           ],
           "time": "22:00",
