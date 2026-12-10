@@ -8613,10 +8613,10 @@
   },
   {
     "date": "2026-12-09",
-    "kcal": 2249,
-    "protein": 166,
-    "carbs": 205,
-    "fat": 83,
+    "kcal": 2544,
+    "protein": 183,
+    "carbs": 230,
+    "fat": 95,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -8714,6 +8714,14 @@
         "protein": 21,
         "carbs": 10,
         "fat": 0
+      },
+      {
+        "desc": "~23:00 spaghetti & meatballs (bedtime snack, all eaten): 5 of Mom's Impossible meatballs (~95g, ~2.0 kcal/g est. as at 14:56) + ~50g cooked spaghetti (already cooked, family pot) + ~40g Rao's marinara.",
+        "at": "2026-12-09T23:00",
+        "kcal": 295,
+        "protein": 17,
+        "carbs": 25,
+        "fat": 12
       }
     ],
     "notes": ""
