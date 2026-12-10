@@ -572,6 +572,11 @@
       "id": "18876359",
       "g": 907,
       "name": "Strawberries, 2 lbs"
+    },
+    "shoprite": {
+      "sku": "00000000098458",
+      "g": 454,
+      "name": "Fresh Strawberries, 1 lb"
     }
   },
   {
@@ -2571,7 +2576,12 @@
       "fridgeDays": 14
     },
     "notes": "Added 12/6 from Adam's photo (blue-cap 52 oz fat-free bottle). Standard label 240 ml (~247 g) = 80 kcal / 13P / 0F / 6C. Same ingredients as the 2% (ultra-filtered skim milk, lactase, vitamins A and D3); no allergens on the profile list. Read the label once to confirm.",
-    "allergyChecked": "2026-12-06"
+    "allergyChecked": "2026-12-06",
+    "shoprite": {
+      "sku": "00856312002757",
+      "g": 1540,
+      "name": "Fairlife Fat Free Ultra-Filtered Milk, 52 fl oz"
+    }
   },
   {
     "id": "chobani-20g-strawberry",
