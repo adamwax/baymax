@@ -8610,5 +8610,112 @@
       }
     ],
     "notes": "Creatine 5g + D3 2,000 IU taken ~20:15 with the yogurt bowl."
+  },
+  {
+    "date": "2026-12-09",
+    "kcal": 2249,
+    "protein": 166,
+    "carbs": 205,
+    "fat": 83,
+    "meals": [],
+    "method": "reported-as-eaten. DAY OPEN.",
+    "deviations": [
+      {
+        "desc": "~10:30 (time est., 'about 3 hours ago' at 13:30) yogurt bowl (the day's one yogurt): 250g Bowl & Basket nonfat Greek yogurt + 35g Cascadian blueberry vanilla granola + 25g honey.",
+        "at": "2026-12-09T10:30",
+        "items": [
+          {
+            "food": "bowl-basket-greek-nonfat",
+            "g": 250,
+            "at": "2026-12-09T10:30"
+          },
+          {
+            "food": "granola-cascadian-blueberry",
+            "g": 35,
+            "at": "2026-12-09T10:30"
+          },
+          {
+            "food": "honey",
+            "g": 25,
+            "at": "2026-12-09T10:30"
+          }
+        ],
+        "kcal": 371,
+        "protein": 29,
+        "carbs": 54,
+        "fat": 6
+      },
+      {
+        "desc": "~13:32 350g Fairlife fat-free ultra-filtered milk.",
+        "at": "2026-12-09T13:32",
+        "items": [
+          {
+            "food": "fairlife-milk-fat-free",
+            "g": 350,
+            "at": "2026-12-09T13:32"
+          }
+        ],
+        "kcal": 113,
+        "protein": 18,
+        "carbs": 9,
+        "fat": 0
+      },
+      {
+        "desc": "~14:56 7 of Mom's Impossible meatballs, 154g on the scale incl. clinging Rao's (photo). Estimated by weight: ~130g cooked meatball (Impossible + egg + breadcrumbs + milk + parmesan + onion, ~2.0 kcal/g) + ~24g sauce.",
+        "at": "2026-12-09T14:56",
+        "kcal": 275,
+        "protein": 19,
+        "carbs": 16,
+        "fat": 14
+      },
+      {
+        "desc": "~18:00 (time not reported) Texas Roadhouse 9 oz USDA Choice sirloin, whole (est. scaled from TR published 6/8 oz sirloin).",
+        "at": "2026-12-09T18:00",
+        "kcal": 360,
+        "protein": 58,
+        "carbs": 0,
+        "fat": 14
+      },
+      {
+        "desc": "~18:00 Texas Roadhouse baked potato, half of a large one, toppings not reported (est. plain).",
+        "at": "2026-12-09T18:00",
+        "kcal": 140,
+        "protein": 3,
+        "carbs": 32,
+        "fat": 0
+      },
+      {
+        "desc": "~18:00 Texas Roadhouse house salad (cheese, egg, croutons, tomato, onion; est.) + honey mustard dressing (~2 oz cup, est.).",
+        "at": "2026-12-09T18:00",
+        "kcal": 430,
+        "protein": 9,
+        "carbs": 24,
+        "fat": 33
+      },
+      {
+        "desc": "~18:00 Texas Roadhouse rolls x2 (est. ~165 kcal each) + 1 Tbsp honey cinnamon butter (est.).",
+        "at": "2026-12-09T18:00",
+        "kcal": 430,
+        "protein": 9,
+        "carbs": 60,
+        "fat": 16
+      },
+      {
+        "desc": "~21:47 400g Fairlife fat-free ultra-filtered milk (replaces the planned 10:30 nightcap Fairlife; napped through Texas Roadhouse + lift).",
+        "at": "2026-12-09T21:47",
+        "items": [
+          {
+            "food": "fairlife-milk-fat-free",
+            "g": 400,
+            "at": "2026-12-09T21:47"
+          }
+        ],
+        "kcal": 130,
+        "protein": 21,
+        "carbs": 10,
+        "fat": 0
+      }
+    ],
+    "notes": ""
   }
 ]
