@@ -8728,10 +8728,10 @@
   },
   {
     "date": "2026-12-10",
-    "kcal": 1112,
-    "protein": 97,
-    "carbs": 123,
-    "fat": 24,
+    "kcal": 1252,
+    "protein": 120,
+    "carbs": 131,
+    "fat": 26,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -8797,6 +8797,21 @@
         "protein": 0,
         "carbs": 2,
         "fat": 0
+      },
+      {
+        "desc": "18:59 Oikos Pro drink, Mango Pineapple (swapped in for the planned Chobani): 215g Oikos Pro 23g protein drink, Mango Pineapple (7 fl oz).",
+        "at": "2026-12-10T18:59",
+        "items": [
+          {
+            "food": "oikos-pro-drink-mango-pineapple",
+            "g": 215,
+            "at": "2026-12-10T18:59"
+          }
+        ],
+        "kcal": 140,
+        "protein": 23,
+        "carbs": 8,
+        "fat": 2
       }
     ],
     "notes": ""

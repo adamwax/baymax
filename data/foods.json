@@ -2630,6 +2630,26 @@
     "allergyChecked": "2026-11-29"
   },
   {
+    "id": "oikos-pro-drink-mango-pineapple",
+    "name": "Oikos Pro 23g protein drink, Mango Pineapple (7 fl oz)",
+    "brand": "Oikos",
+    "store": "shoprite",
+    "fdcType": "label",
+    "weighed": "each",
+    "unitG": 215,
+    "per100g": {
+      "kcal": 65.12,
+      "protein": 10.7,
+      "fat": 0.7,
+      "carbs": 3.72
+    },
+    "allergyChecked": "2026-12-10",
+    "shelfLife": {
+      "fridgeDays": 14
+    },
+    "notes": "label (ShopRite listing): 1 bottle = 140 kcal / 23gP / 1.5gF, 4g sugar; carbs ~8g by difference. 7 fl oz ~215g. Counts as the day's one protein drink (like the Chobani)."
+  },
+  {
     "id": "jam-homemade",
     "name": "Jam, homemade (grape / blackberry), no preservatives",
     "fdcType": "SR Legacy",
