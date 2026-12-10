@@ -5688,15 +5688,19 @@
           "items": [
             {
               "food": "chicken-breast-raw",
-              "g": 373
+              "g": 209
             },
             {
               "food": "ready-rice-jasmine",
-              "g": 130
+              "g": 160
             },
             {
               "food": "teriyaki-kikkoman",
               "g": 20
+            },
+            {
+              "food": "egg",
+              "g": 100
             }
           ],
           "time": "13:30",
