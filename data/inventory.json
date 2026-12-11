@@ -2277,6 +2277,16 @@
       "est": true,
       "source": "chat",
       "note": "Eggland's Best XL: the 11/23 count (~30) minus ~3 eaten since; estimate"
+    },
+    {
+      "id": "k233",
+      "at": "2026-12-10T19:07",
+      "type": "buy",
+      "food": "ground-beef-85",
+      "g": 485,
+      "where": "fridge",
+      "source": "dad",
+      "note": "1.07 lb pack 85/15 (kosher, Dad bought separately 12/10)"
     }
   ],
   "legacy": [
