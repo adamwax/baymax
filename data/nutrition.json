@@ -8728,10 +8728,10 @@
   },
   {
     "date": "2026-12-10",
-    "kcal": 2147,
-    "protein": 184,
-    "carbs": 214,
-    "fat": 60,
+    "kcal": 2247,
+    "protein": 186,
+    "carbs": 224,
+    "fat": 66,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -8872,6 +8872,14 @@
         "protein": 25,
         "carbs": 12,
         "fat": 0
+      },
+      {
+        "desc": "~22:15 SkinnyPop Original popcorn, 100-calorie bag (0.65 oz; popcorn, sunflower oil, salt — allergy-safe). Label ~100 kcal / 2P / 10C / 6F.",
+        "at": "2026-12-10T22:15",
+        "kcal": 100,
+        "protein": 2,
+        "carbs": 10,
+        "fat": 6
       }
     ],
     "notes": ""
