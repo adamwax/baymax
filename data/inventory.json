@@ -2287,6 +2287,189 @@
       "where": "fridge",
       "source": "dad",
       "note": "1.07 lb pack 85/15 (kosher, Dad bought separately 12/10)"
+    },
+    {
+      "id": "k234",
+      "at": "2026-12-10T12:59",
+      "type": "count",
+      "food": "fage-bestself-0",
+      "g": 0,
+      "where": "fridge",
+      "source": "chat",
+      "note": "Adam 12/10: out of Fage before the ShopRite run"
+    },
+    {
+      "id": "k235",
+      "at": "2026-12-10T13:00",
+      "type": "buy",
+      "food": "fage-bestself-0",
+      "g": 1814,
+      "where": "fridge",
+      "est": true,
+      "source": "shoprite",
+      "note": "2x 32 oz; ShopRite list (Mom, 12/10); assumed bought as listed"
+    },
+    {
+      "id": "k236",
+      "at": "2026-12-10T13:00",
+      "type": "buy",
+      "food": "fairlife-milk-fat-free",
+      "g": 3080,
+      "where": "fridge",
+      "est": true,
+      "source": "shoprite",
+      "note": "2x 52 oz; ShopRite list (Mom, 12/10); assumed bought as listed"
+    },
+    {
+      "id": "k237",
+      "at": "2026-12-10T13:00",
+      "type": "buy",
+      "food": "granola-cascadian-blueberry",
+      "g": 312,
+      "where": "pantry",
+      "est": true,
+      "source": "shoprite",
+      "note": "ShopRite list (Mom, 12/10); assumed bought as listed"
+    },
+    {
+      "id": "k238",
+      "at": "2026-12-10T13:00",
+      "type": "buy",
+      "food": "honey",
+      "g": 454,
+      "where": "pantry",
+      "est": true,
+      "source": "shoprite",
+      "note": "Golden Blossom 16 oz; ShopRite list (Mom, 12/10); assumed bought as listed"
+    },
+    {
+      "id": "k239",
+      "at": "2026-12-10T13:00",
+      "type": "buy",
+      "food": "ready-rice-jasmine",
+      "g": 964,
+      "where": "pantry",
+      "est": true,
+      "source": "shoprite",
+      "note": "4 pouches; ShopRite list (Mom, 12/10); assumed bought as listed"
+    },
+    {
+      "id": "k240",
+      "at": "2026-12-10T13:00",
+      "type": "buy",
+      "food": "chobani-20g-strawberry",
+      "g": 1184,
+      "where": "fridge",
+      "est": true,
+      "source": "shoprite",
+      "note": "4-pack; ShopRite list (Mom, 12/10); assumed bought as listed"
+    },
+    {
+      "id": "k241",
+      "at": "2026-12-10T13:00",
+      "type": "buy",
+      "food": "grapes",
+      "g": 907,
+      "where": "fridge",
+      "est": true,
+      "source": "shoprite",
+      "note": "2 lb; ShopRite list (Mom, 12/10); assumed bought as listed"
+    },
+    {
+      "id": "k242",
+      "at": "2026-12-10T13:00",
+      "type": "buy",
+      "food": "strawberries",
+      "g": 454,
+      "where": "fridge",
+      "est": true,
+      "source": "shoprite",
+      "note": "1 lb; ShopRite list (Mom, 12/10); assumed bought as listed"
+    },
+    {
+      "id": "k243",
+      "at": "2026-12-11T10:50",
+      "type": "count",
+      "food": "bowl-basket-greek-nonfat",
+      "g": 77,
+      "where": "fridge",
+      "est": true,
+      "source": "chat",
+      "note": "Adam 12/11: last 77g went into the morning bowl"
+    },
+    {
+      "id": "k244",
+      "at": "2026-12-11T12:59",
+      "type": "toss",
+      "food": "strawberries",
+      "g": 324,
+      "source": "chat",
+      "note": "past use-by; assumed tossed or gone (12/11). kitchen undo if it is still there"
+    },
+    {
+      "id": "k245",
+      "at": "2026-12-11T12:59",
+      "type": "toss",
+      "food": "chicken-thigh",
+      "g": 160,
+      "source": "chat",
+      "note": "past use-by; assumed tossed or gone (12/11). kitchen undo if it is still there"
+    },
+    {
+      "id": "k246",
+      "at": "2026-12-11T12:59",
+      "type": "toss",
+      "food": "lettuce",
+      "g": 500,
+      "source": "chat",
+      "note": "past use-by; assumed tossed or gone (12/11). kitchen undo if it is still there"
+    },
+    {
+      "id": "k247",
+      "at": "2026-12-11T12:59",
+      "type": "toss",
+      "food": "marinara-raos",
+      "g": 230,
+      "source": "chat",
+      "note": "opened jar past use-by; assumed tossed or gone (12/11). kitchen undo if it is still there"
+    },
+    {
+      "id": "k248",
+      "at": "2026-12-11T12:59",
+      "type": "toss",
+      "food": "ground-beef-80",
+      "g": 3,
+      "source": "chat",
+      "note": "past use-by; assumed tossed or gone (12/11). kitchen undo if it is still there"
+    },
+    {
+      "id": "k249",
+      "at": "2026-12-11T12:59",
+      "type": "toss",
+      "food": "grapes",
+      "g": 500,
+      "source": "chat",
+      "note": "past use-by; assumed tossed or gone (12/11). kitchen undo if it is still there"
+    },
+    {
+      "id": "k250",
+      "at": "2026-12-11T12:59",
+      "type": "toss",
+      "food": "chicken-breast-raw",
+      "g": 164,
+      "source": "chat",
+      "note": "thawed 12/8; past use-by; assumed tossed or gone (12/11). kitchen undo if it is still there"
+    },
+    {
+      "id": "k251",
+      "at": "2026-12-11T13:15",
+      "type": "move",
+      "food": "chicken-breast-raw",
+      "g": 430,
+      "to": "fridge",
+      "est": true,
+      "source": "chat",
+      "note": "1 pack, cold-water thaw for tonight's dinner (12/11)"
     }
   ],
   "legacy": [

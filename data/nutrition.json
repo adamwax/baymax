@@ -8891,5 +8891,42 @@
       }
     ],
     "notes": ""
+  },
+  {
+    "date": "2026-12-11",
+    "kcal": 171,
+    "protein": 21,
+    "carbs": 24,
+    "fat": 0,
+    "meals": [],
+    "method": "reported-as-eaten. DAY OPEN.",
+    "deviations": [
+      {
+        "desc": "10:55 Fage bowl (honey, granola, grapes) per the plan: 77g Bowl & Basket Nonfat Plain Greek Yogurt + 123g Fage BestSelf 0% lactose-free plain Greek yogurt + 20g Honey. 77g Bowl & Basket + 123g Fage BestSelf (purple lid), 20g honey (10:1); no granola/fruit",
+        "at": "2026-12-11T10:55",
+        "items": [
+          {
+            "food": "bowl-basket-greek-nonfat",
+            "g": 77,
+            "at": "2026-12-11T10:55"
+          },
+          {
+            "food": "fage-bestself-0",
+            "g": 123,
+            "at": "2026-12-11T10:55"
+          },
+          {
+            "food": "honey",
+            "g": 20,
+            "at": "2026-12-11T10:55"
+          }
+        ],
+        "kcal": 171,
+        "protein": 21,
+        "carbs": 24,
+        "fat": 0
+      }
+    ],
+    "notes": ""
   }
 ]
