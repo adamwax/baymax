@@ -8728,12 +8728,12 @@
   },
   {
     "date": "2026-12-10",
-    "kcal": 2277,
+    "kcal": 2307,
     "protein": 186,
-    "carbs": 228,
-    "fat": 67,
+    "carbs": 232,
+    "fat": 68,
     "meals": [],
-    "method": "reported-as-eaten. DAY OPEN.",
+    "method": "reported-as-eaten. Day closed ~22:30.",
     "deviations": [
       {
         "desc": "10:45 Greek yogurt bowl (the day's one yogurt) per the plan: 250g Bowl & Basket Nonfat Plain Greek Yogurt + 25g Honey + 22g Cascadian Farm No Added Sugar Blueberry Vanilla Granola.",
@@ -8882,12 +8882,12 @@
         "fat": 6
       },
       {
-        "desc": "~22:25 Hadar Tirosh half-coated chocolate biscuit x1 (ShopRite label: 4 biscuits/25g = 120 kcal, 4gF → ~30 kcal each).",
+        "desc": "~22:25 Hadar Tirosh half-coated chocolate biscuits x2 (ShopRite label: 4 biscuits/25g = 120 kcal, 4gF → ~30 kcal each; 2 = 60).",
         "at": "2026-12-10T22:25",
-        "kcal": 30,
+        "kcal": 60,
         "protein": 0,
-        "carbs": 4,
-        "fat": 1
+        "carbs": 8,
+        "fat": 2
       }
     ],
     "notes": ""
