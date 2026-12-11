@@ -8728,9 +8728,9 @@
   },
   {
     "date": "2026-12-10",
-    "kcal": 1991,
-    "protein": 159,
-    "carbs": 202,
+    "kcal": 2147,
+    "protein": 184,
+    "carbs": 214,
     "fat": 60,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
@@ -8857,6 +8857,21 @@
         "protein": 38,
         "carbs": 44,
         "fat": 34
+      },
+      {
+        "desc": "20:17 Fairlife 480g (swapped in for the planned 2 fried eggs): 480g Fairlife ultra-filtered milk, fat free (lactose free).",
+        "at": "2026-12-10T20:17",
+        "items": [
+          {
+            "food": "fairlife-milk-fat-free",
+            "g": 480,
+            "at": "2026-12-10T20:17"
+          }
+        ],
+        "kcal": 156,
+        "protein": 25,
+        "carbs": 12,
+        "fat": 0
       }
     ],
     "notes": ""
