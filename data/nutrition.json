@@ -8728,10 +8728,10 @@
   },
   {
     "date": "2026-12-10",
-    "kcal": 2247,
+    "kcal": 2277,
     "protein": 186,
-    "carbs": 224,
-    "fat": 66,
+    "carbs": 228,
+    "fat": 67,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -8880,6 +8880,14 @@
         "protein": 2,
         "carbs": 10,
         "fat": 6
+      },
+      {
+        "desc": "~22:25 Hadar Tirosh half-coated chocolate biscuit x1 (ShopRite label: 4 biscuits/25g = 120 kcal, 4gF → ~30 kcal each).",
+        "at": "2026-12-10T22:25",
+        "kcal": 30,
+        "protein": 0,
+        "carbs": 4,
+        "fat": 1
       }
     ],
     "notes": ""
