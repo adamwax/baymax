@@ -5945,7 +5945,7 @@
             }
           ],
           "time": "17:00",
-          "status": "planned",
+          "status": "skipped",
           "gcal": "vfe5h8lil77djpt5ede4btlnf8"
         },
         {
@@ -5969,7 +5969,7 @@
               "g": 112
             }
           ],
-          "time": "20:00",
+          "time": "18:45",
           "status": "planned",
           "gcal": "2rv2230plptkht263plalneb2o"
         },
