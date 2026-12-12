@@ -5916,6 +5916,40 @@
         },
         {
           "slot": "lunch",
+          "meal": "nj-beef-rice-bowl",
+          "items": [
+            {
+              "food": "ground-beef-85",
+              "g": 165
+            },
+            {
+              "food": "ready-rice-jasmine",
+              "g": 241
+            },
+            {
+              "food": "teriyaki-kikkoman",
+              "g": 30
+            }
+          ],
+          "time": "15:15",
+          "status": "planned",
+          "gcal": "407tmk2hfkkevlpmesobf54ub4"
+        },
+        {
+          "slot": "snack",
+          "meal": "nj-prelift-fruit",
+          "items": [
+            {
+              "food": "grapes",
+              "g": 120
+            }
+          ],
+          "time": "17:00",
+          "status": "planned",
+          "gcal": "vfe5h8lil77djpt5ede4btlnf8"
+        },
+        {
+          "slot": "dinner",
           "meal": "nj-teriyaki-chicken-rice",
           "items": [
             {
@@ -5933,48 +5967,6 @@
             {
               "food": "egg-eb-xl",
               "g": 112
-            }
-          ],
-          "time": "14:00",
-          "status": "planned",
-          "gcal": "407tmk2hfkkevlpmesobf54ub4"
-        },
-        {
-          "slot": "snack",
-          "meal": "nj-eggs-grapes-snack",
-          "items": [
-            {
-              "food": "egg-eb-xl",
-              "g": 112
-            },
-            {
-              "food": "grapes",
-              "g": 120
-            }
-          ],
-          "time": "17:00",
-          "status": "planned",
-          "gcal": "vfe5h8lil77djpt5ede4btlnf8"
-        },
-        {
-          "slot": "dinner",
-          "meal": "nj-smash-burgers-cut",
-          "items": [
-            {
-              "food": "ground-beef-85",
-              "g": 165
-            },
-            {
-              "food": "potato-roll",
-              "g": 53
-            },
-            {
-              "food": "cheddar-sliced-sargento",
-              "g": 21
-            },
-            {
-              "food": "pickle-chips",
-              "g": 30
             }
           ],
           "time": "20:00",
