@@ -8894,12 +8894,12 @@
   },
   {
     "date": "2026-12-11",
-    "kcal": 1921,
-    "protein": 152,
-    "carbs": 161,
-    "fat": 73,
+    "kcal": 2281,
+    "protein": 169,
+    "carbs": 200,
+    "fat": 87,
     "meals": [],
-    "method": "reported-as-eaten. DAY OPEN.",
+    "method": "reported-as-eaten. DAY CLOSED.",
     "deviations": [
       {
         "desc": "10:55 Fage bowl (honey, granola, grapes) per the plan: 77g Bowl & Basket Nonfat Plain Greek Yogurt + 123g Fage BestSelf 0% lactose-free plain Greek yogurt + 20g Honey. 77g Bowl & Basket + 123g Fage BestSelf (purple lid), 20g honey (10:1); no granola/fruit",
@@ -9033,6 +9033,14 @@
         "protein": 16,
         "carbs": 7,
         "fat": 0
+      },
+      {
+        "desc": "Late snack: Stouffer's Vegetable Lasagna, single-serve box (297g, family freezer; allergy-checked 11/29). Box front ~360 kcal / 17P. Replaced the eggs (Fairlife ran out).",
+        "at": "2026-12-11T21:19",
+        "kcal": 360,
+        "protein": 17,
+        "carbs": 39,
+        "fat": 14
       }
     ],
     "notes": ""
