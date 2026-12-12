@@ -2667,5 +2667,25 @@
       "fridgeDays": 21
     },
     "notes": "Home-canned in 8 oz Ball jars (grape, blackberry). Macros from USDA SR Legacy 'Jams and preserves' (generic; homemade sugar ratio unknown). Fruit + sugar (+ pectin): no allergen ingredients. No preservatives, so once a jar is opened keep it in the fridge and use it within ~3 weeks; toss if moldy or the seal was broken. ~20g (1 Tbsp) ≈ 56 kcal / 14C."
+  },
+  {
+    "id": "maruchan-ramen-soy",
+    "name": "Maruchan Ramen Noodle Soup, Soy Sauce flavor (3 oz block + packet)",
+    "brand": "Maruchan",
+    "fdcType": "label",
+    "weighed": "each",
+    "unitG": 85,
+    "packageG": 85,
+    "per100g": {
+      "kcal": 224,
+      "protein": 4.7,
+      "fat": 8.2,
+      "carbs": 31.8
+    },
+    "allergyChecked": "2026-12-12",
+    "shelfLife": {
+      "pantryDays": 365
+    },
+    "notes": "Typical label: 2 servings per 3 oz block, 190 kcal / 7F / 27C / 4P each (whole block with packet ~380 kcal / 8P). Unverified against the exact package; correct if the label differs. Adam read the seasoning packet 12/12 and confirmed no fish/allergens. Fried noodles; packet is high sodium. Adam cooks it in water, drains most, adds Fairlife + the packet."
   }
 ]

@@ -9047,10 +9047,10 @@
   },
   {
     "date": "2026-12-12",
-    "kcal": 356,
-    "protein": 29,
-    "carbs": 54,
-    "fat": 5,
+    "kcal": 1090,
+    "protein": 86,
+    "carbs": 85,
+    "fat": 46,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -9083,6 +9083,36 @@
         "protein": 29,
         "carbs": 54,
         "fat": 5
+      },
+      {
+        "desc": "15:51 Beef rice bowl per the plan: 165g Ground beef 85/15, raw + 85g Maruchan Ramen Noodle Soup, Soy Sauce flavor (3 oz block + packet) + 150g Fairlife ultra-filtered milk, fat free (lactose free) + 112g Eggland's Best egg, extra large. Beef ramen: leftover cooked beef (last of the 165g raw), Maruchan soy block + packet, 150g Fairlife, 2 soft-boiled eggs",
+        "at": "2026-12-12T15:51",
+        "items": [
+          {
+            "food": "ground-beef-85",
+            "g": 165,
+            "at": "2026-12-12T15:51"
+          },
+          {
+            "food": "maruchan-ramen-soy",
+            "g": 85,
+            "at": "2026-12-12T15:51"
+          },
+          {
+            "food": "fairlife-milk-fat-free",
+            "g": 150,
+            "at": "2026-12-12T15:51"
+          },
+          {
+            "food": "egg-eb-xl",
+            "g": 112,
+            "at": "2026-12-12T15:51"
+          }
+        ],
+        "kcal": 734,
+        "protein": 57,
+        "carbs": 31,
+        "fat": 41
       }
     ],
     "notes": ""
