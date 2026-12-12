@@ -14513,6 +14513,72 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-12",
+      "type": "legs",
+      "gym": "la fitness glassboro",
+      "notes": "Lower A (heavy), cut wk 2, ~12:30 PM with Isaac. 3rd lift in a row (12/10 Lower B, 12/11 Upper B). Pre-lift: Fage bowl ~12:05 + Bloom. Squat 260x3 (e1RM ~286) matches the pre-cut 285x1 from 11/1. RDL done on the Smith machine with Isaac (20 lb counterbalanced bar, total incl. bar). Calf raises not recorded (blank).",
+      "exercises": [
+        {
+          "name": "Squat",
+          "sets": [
+            {
+              "lb": 260,
+              "reps": [
+                3
+              ]
+            },
+            {
+              "lb": 225,
+              "reps": [
+                5,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Smith Machine RDL",
+          "sets": [
+            {
+              "lb": 180,
+              "reps": [
+                8,
+                8,
+                8
+              ]
+            }
+          ],
+          "notes": "Smith bar = 20 lb start resistance; 45+25+10 per side."
+        },
+        {
+          "name": "Unilateral Leg Extension",
+          "sets": [
+            {
+              "lb": 120,
+              "reps": [
+                10,
+                10,
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Hamstring Curl",
+          "sets": [
+            {
+              "lb": 145,
+              "reps": [
+                9,
+                8,
+                5
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
