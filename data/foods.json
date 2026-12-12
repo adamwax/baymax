@@ -11,10 +11,11 @@
       "protein": 19,
       "fat": 6,
       "carbs": 10.7,
-      "sodium": 631
+      "sodium": 631,
+      "fiber": 0.5
     },
     "allergyChecked": "2026-08-29",
-    "notes": "label: 84g serving = 140kcal/16P/5F/9C. Contains milk, egg, wheat. RE-VERIFIED 8/29 against the published ingredient list (Costco / OpenFoodFacts, UPC 0196633951786): chicken breast, water, seasoning (sugar, salt, spices incl. paprika + celery seed, chicken fat, spice extractive, canola oil, soybean oil), RICE STARCH, breading (wheat flour, sugar, salt, nonfat dry milk, dried egg whites, baking powder, spice, paprika), set in vegetable oil. No legume binder - rice starch fills the role pea starch plays in most nuggets, which is the usual hidden risk in this category. Paprika/celery seed safe; soybean oil is refined oil, not the soy protein isolate on the avoid list. STILL UNVERIFIED: the bag's 'may contain' / shared-facility line, which is not published online - read it on the physical bag."
+    "notes": "label: 84g serving = 140kcal/16P/5F/9C. Contains milk, egg, wheat. RE-VERIFIED 8/29 against the published ingredient list (Costco / OpenFoodFacts, UPC 0196633951786): chicken breast, water, seasoning (sugar, salt, spices incl. paprika + celery seed, chicken fat, spice extractive, canola oil, soybean oil), RICE STARCH, breading (wheat flour, sugar, salt, nonfat dry milk, dried egg whites, baking powder, spice, paprika), set in vegetable oil. No legume binder - rice starch fills the role pea starch plays in most nuggets, which is the usual hidden risk in this category. Paprika/celery seed safe; soybean oil is refined oil, not the soy protein isolate on the avoid list. STILL UNVERIFIED: the bag's 'may contain' / shared-facility line, which is not published online - read it on the physical bag. Fiber g/100g estimated 12/12 from USDA reference / typical label; confirm against the package."
   },
   {
     "id": "chicken-thigh",
@@ -34,7 +35,8 @@
       "magnesium": 21.8,
       "potassium": 271.8,
       "sodium": 62.33,
-      "zinc": 1.35
+      "zinc": 1.35,
+      "fiber": 0
     },
     "allergyChecked": "2026-07-16",
     "shelfLife": {
@@ -180,7 +182,8 @@
       "kcal": 125,
       "protein": 12.5,
       "fat": 8.04,
-      "carbs": 0
+      "carbs": 0,
+      "fiber": 0
     },
     "allergyChecked": "2026-12-10",
     "shelfLife": {
@@ -207,7 +210,8 @@
       "potassium": 146.9,
       "sodium": 33.76,
       "zinc": 0.47,
-      "vitD": 0
+      "vitD": 0,
+      "fiber": 0
     },
     "allergyChecked": "2026-07-16",
     "shelfLife": {
@@ -230,7 +234,8 @@
       "kcal": 58.82,
       "protein": 10.59,
       "carbs": 4.12,
-      "fat": 0
+      "fat": 0,
+      "fiber": 0
     },
     "notes": "label serving: 170g=100kcal/18gP/7gC/0gF; used by the August 6 calendar plan"
   },
@@ -251,7 +256,8 @@
       "magnesium": 22.53,
       "potassium": 145.9,
       "sodium": 474.9,
-      "zinc": 0.94
+      "zinc": 0.94,
+      "fiber": 0
     },
     "allergyChecked": "2026-07-16"
   },
@@ -579,7 +585,8 @@
       "potassium": 160.7,
       "sodium": 0,
       "zinc": 0.11,
-      "vitC": 59.62
+      "vitC": 59.62,
+      "fiber": 2.0
     },
     "allergyChecked": "2026-07-16",
     "shelfLife": {
@@ -597,7 +604,8 @@
       "sku": "00000000098458",
       "g": 454,
       "name": "Fresh Strawberries, 1 lb"
-    }
+    },
+    "notes": "Fiber g/100g estimated 12/12 from USDA reference / typical label; confirm against the package."
   },
   {
     "id": "blueberries",
@@ -617,7 +625,8 @@
       "potassium": 85.64,
       "sodium": 0,
       "zinc": 0.09,
-      "vitC": 8.06
+      "vitC": 8.06,
+      "fiber": 2.4
     },
     "allergyChecked": "2026-07-16",
     "costco": {
@@ -627,7 +636,8 @@
     },
     "shelfLife": {
       "fridgeDays": 7
-    }
+    },
+    "notes": "Fiber g/100g estimated 12/12 from USDA reference / typical label; confirm against the package."
   },
   {
     "id": "mango",
@@ -980,10 +990,11 @@
       "kcal": 54,
       "protein": 3.27,
       "fat": 1.75,
-      "carbs": 6.28
+      "carbs": 6.28,
+      "fiber": 0.4
     },
     "allergyChecked": "2026-11-17",
-    "notes": "Whole soy is safe (profile.json). Brand unknown (Dad's carton at the NJ house); confirm no pea protein / soy isolate on the label. Unsweetened is ~33 kcal/100g."
+    "notes": "Whole soy is safe (profile.json). Brand unknown (Dad's carton at the NJ house); confirm no pea protein / soy isolate on the label. Unsweetened is ~33 kcal/100g. Fiber g/100g estimated 12/12 from USDA reference / typical label; confirm against the package."
   },
   {
     "id": "rotisserie-chicken",
@@ -1119,7 +1130,8 @@
       "protein": 0.5,
       "fat": 0.5,
       "carbs": 1.5,
-      "sodium": 2500
+      "sodium": 2500,
+      "fiber": 0
     },
     "allergyChecked": "2026-07-21",
     "notes": "Jared haul 7/20. per100g ESTIMATE pending FDC fetch (rate-limited); cayenne-based, safe per profile (bell pepper only)"
@@ -1151,10 +1163,11 @@
       "kcal": 433,
       "protein": 10,
       "carbs": 75,
-      "fat": 11.7
+      "fat": 11.7,
+      "fiber": 5.0
     },
     "allergyChecked": "2026-07-29",
-    "notes": "label serving: 60g=260kcal/6gP/45gC/7gF. Verify ingredients for tree nuts before rebuying if allergy-relevant batch changes."
+    "notes": "label serving: 60g=260kcal/6gP/45gC/7gF. Verify ingredients for tree nuts before rebuying if allergy-relevant batch changes. Fiber g/100g estimated 12/12 from USDA reference / typical label; confirm against the package."
   },
   {
     "id": "chick-fil-a-sauce",
@@ -1168,7 +1181,8 @@
       "protein": 0,
       "fat": 46.4,
       "carbs": 21.4,
-      "sodium": 607
+      "sodium": 607,
+      "fiber": 0
     },
     "allergyChecked": "2026-07-31",
     "notes": "label: 28g packet = 140kcal/0P/13F/6C/170mg sodium. Soybean oil (refined), egg yolk, honey, mustard, tomato, paprika — all safe per profile"
@@ -1186,7 +1200,8 @@
       "protein": 20.1,
       "carbs": 0,
       "fat": 0.5,
-      "sodium": 119
+      "sodium": 119,
+      "fiber": 0
     },
     "allergyChecked": "2026-07-31",
     "notes": "shellfish — explicitly safe per profile",
@@ -1309,7 +1324,8 @@
       "kcal": 120,
       "protein": 24,
       "fat": 2,
-      "carbs": 0
+      "carbs": 0,
+      "fiber": 0
     },
     "allergyChecked": "2026-08-26",
     "notes": "TJ's ground turkey BREAST is the 99/1 grind - much leaner than generic 93/7 ground turkey (170 kcal). Bought 8/26 as a focaccia-melt replacement."
@@ -1324,7 +1340,8 @@
       "kcal": 143,
       "protein": 18,
       "fat": 8,
-      "carbs": 0
+      "carbs": 0,
+      "fiber": 0
     },
     "allergyChecked": "2026-08-26",
     "notes": "Bought 8/26. Fattier than the turkey breast; use where calories are needed.",
@@ -1436,7 +1453,8 @@
       "kcal": 884,
       "protein": 0,
       "fat": 100,
-      "carbs": 0
+      "carbs": 0,
+      "fiber": 0
     },
     "allergyChecked": "2026-08-30",
     "notes": "Sesame is on profile.explicitlyOk.",
@@ -1705,7 +1723,8 @@
       "kcal": 110,
       "protein": 22.3,
       "carbs": 1,
-      "fat": 1.2
+      "fat": 1.2,
+      "fiber": 0
     },
     "allergyChecked": "2026-09-29",
     "notes": "Friend-made, no label. Macros from USDA Dungeness crab, cooked. Shellfish is safe. Adam OK'd the contents 9/29."
@@ -1719,7 +1738,8 @@
       "kcal": 200,
       "protein": 5,
       "carbs": 32,
-      "fat": 6
+      "fat": 6,
+      "fiber": 0
     },
     "allergyChecked": "2026-09-29",
     "notes": "Friend-made, no label. Generic egg/milk/sugar caramel custard estimate. Adam OK'd the contents 9/29."
@@ -1736,7 +1756,8 @@
       "protein": 18.8,
       "carbs": 3.5,
       "fat": 2.9,
-      "sodium": 1240
+      "sodium": 1240,
+      "fiber": 0
     },
     "packageG": 907,
     "allergyChecked": "2026-10-04",
@@ -1889,7 +1910,8 @@
       "protein": 0,
       "fat": 0,
       "carbs": 43,
-      "sodium": 570
+      "sodium": 570,
+      "fiber": 0
     },
     "allergyChecked": "2026-10-26",
     "notes": "approx label: 28g packet ≈ 50kcal/0P/0F/12C (from memory, verify vs CFA nutrition PDF). Honey, mustard, vinegar, sugar — no profile allergens"
@@ -1933,7 +1955,8 @@
       "kcal": 180,
       "protein": 19.5,
       "fat": 11,
-      "carbs": 0
+      "carbs": 0,
+      "fiber": 0
     },
     "allergyChecked": "2026-11-14",
     "shelfLife": {
@@ -1952,7 +1975,8 @@
       "kcal": 120,
       "protein": 22.5,
       "fat": 2.6,
-      "carbs": 0
+      "carbs": 0,
+      "fiber": 0
     },
     "allergyChecked": "2026-11-14",
     "shelfLife": {
@@ -1970,13 +1994,14 @@
       "kcal": 230,
       "protein": 22,
       "fat": 11,
-      "carbs": 10
+      "carbs": 10,
+      "fiber": 0.7
     },
     "allergyChecked": "2026-11-14",
     "shelfLife": {
       "fridgeDays": 4
     },
-    "notes": "Mom's panko-crumbed, pan-fried cutlet; macros est (breast + crumb + oil). Check the crumb tin for nuts if it's a store breading."
+    "notes": "Mom's panko-crumbed, pan-fried cutlet; macros est (breast + crumb + oil). Check the crumb tin for nuts if it's a store breading. Fiber g/100g estimated 12/12 from USDA reference / typical label; confirm against the package."
   },
   {
     "id": "challah",
@@ -2009,7 +2034,8 @@
       "kcal": 53,
       "protein": 10.6,
       "fat": 0,
-      "carbs": 3.5
+      "carbs": 3.5,
+      "fiber": 0
     },
     "packageG": 907,
     "allergyChecked": "2026-11-12",
@@ -2034,14 +2060,15 @@
       "kcal": 420,
       "protein": 8,
       "fat": 16,
-      "carbs": 66
+      "carbs": 66,
+      "fiber": 8.0
     },
     "packageG": 312,
     "allergyChecked": "2026-11-12",
     "shelfLife": {
       "pantryDays": 120
     },
-    "notes": "macros est from the category; confirm the panel on the bag. Ingredients have no nuts but include coconut oil (OK). The 'may contain' line isn't online: read it on the bag. ShopRite listing 11/29: allergy advice flags 'Nuts / Tree Nuts' + 'Coconut', allergy text 'Contains Coconut Ingredients': the tree-nut flag is the coconut (OK).",
+    "notes": "macros est from the category; confirm the panel on the bag. Ingredients have no nuts but include coconut oil (OK). The 'may contain' line isn't online: read it on the bag. ShopRite listing 11/29: allergy advice flags 'Nuts / Tree Nuts' + 'Coconut', allergy text 'Contains Coconut Ingredients': the tree-nut flag is the coconut (OK). Fiber g/100g estimated 12/12 from USDA reference / typical label; confirm against the package.",
     "shoprite": {
       "sku": "00021908133171",
       "g": 312,
@@ -2059,7 +2086,8 @@
       "kcal": 93,
       "protein": 13.3,
       "fat": 2,
-      "carbs": 4.7
+      "carbs": 4.7,
+      "fiber": 0
     },
     "allergyChecked": "2026-11-14",
     "shelfLife": {
@@ -2077,7 +2105,8 @@
       "kcal": 28,
       "protein": 2.8,
       "fat": 0.3,
-      "carbs": 5.4
+      "carbs": 5.4,
+      "fiber": 3.0
     },
     "packageG": 907,
     "allergyChecked": "2026-11-12",
@@ -2089,7 +2118,8 @@
       "sku": "00041190413775",
       "g": 907,
       "name": "Bowl & Basket Broccoli Florets (frozen), 32 oz"
-    }
+    },
+    "notes": "Fiber g/100g estimated 12/12 from USDA reference / typical label; confirm against the package."
   },
   {
     "id": "teriyaki-kikkoman",
@@ -2101,7 +2131,8 @@
       "kcal": 83,
       "protein": 5.6,
       "fat": 0,
-      "carbs": 16.7
+      "carbs": 16.7,
+      "fiber": 0
     },
     "allergyChecked": "2026-11-12",
     "shelfLife": {
@@ -2124,14 +2155,15 @@
       "kcal": 250,
       "protein": 3,
       "fat": 3,
-      "carbs": 50
+      "carbs": 50,
+      "fiber": 5.0
     },
     "packageG": 28,
     "allergyChecked": "2026-11-12",
     "shelfLife": {
       "pantryDays": 365
     },
-    "notes": "chili/paprika/red pepper only; no bell pepper.",
+    "notes": "chili/paprika/red pepper only; no bell pepper. Fiber g/100g estimated 12/12 from USDA reference / typical label; confirm against the package.",
     "shoprite": {
       "sku": "00046000288697",
       "g": 28,
@@ -2149,7 +2181,8 @@
       "kcal": 300,
       "protein": 7.7,
       "fat": 7.7,
-      "carbs": 50
+      "carbs": 50,
+      "fiber": 3.0
     },
     "packageG": 312,
     "allergyChecked": "2026-11-12",
@@ -2162,7 +2195,8 @@
       "sku": "00073731071519",
       "g": 312,
       "name": "Mission Street Tacos Flour Tortillas, 12 ct"
-    }
+    },
+    "notes": "Fiber g/100g estimated 12/12 from USDA reference / typical label; confirm against the package."
   },
   {
     "id": "tortilla-burrito",
@@ -2175,7 +2209,8 @@
       "kcal": 296,
       "protein": 7,
       "fat": 7,
-      "carbs": 49
+      "carbs": 49,
+      "fiber": 2.8
     },
     "packageG": 567,
     "allergyChecked": "2026-11-12",
@@ -2184,7 +2219,7 @@
       "fridgeDays": 30,
       "freezerDays": 180
     },
-    "notes": "label: 1 tortilla (71g) = 210 kcal / 5P / 5F / 35C",
+    "notes": "label: 1 tortilla (71g) = 210 kcal / 5P / 5F / 35C Fiber g/100g estimated 12/12 from USDA reference / typical label; confirm against the package.",
     "shoprite": {
       "sku": "00073731004197",
       "g": 567,
@@ -2201,7 +2236,8 @@
       "kcal": 393,
       "protein": 25,
       "fat": 32,
-      "carbs": 3.6
+      "carbs": 3.6,
+      "fiber": 0
     },
     "packageG": 454,
     "allergyChecked": "2026-11-12",
@@ -2224,7 +2260,8 @@
       "kcal": 32,
       "protein": 0,
       "fat": 0,
-      "carbs": 6.5
+      "carbs": 6.5,
+      "fiber": 1.6
     },
     "packageG": 439,
     "allergyChecked": "2026-11-12",
@@ -2235,7 +2272,8 @@
       "sku": "00028400055970",
       "g": 439,
       "name": "Tostitos Chunky Salsa Mild, 15.5 oz"
-    }
+    },
+    "notes": "Fiber g/100g estimated 12/12 from USDA reference / typical label; confirm against the package."
   },
   {
     "id": "franks-redhot",
@@ -2247,7 +2285,8 @@
       "kcal": 0,
       "protein": 0,
       "fat": 0,
-      "carbs": 0
+      "carbs": 0,
+      "fiber": 0
     },
     "allergyChecked": "2026-11-12",
     "shelfLife": {
@@ -2270,7 +2309,8 @@
       "kcal": 433,
       "protein": 1.7,
       "fat": 46.7,
-      "carbs": 6.7
+      "carbs": 6.7,
+      "fiber": 0
     },
     "allergyChecked": "2026-11-12",
     "shelfLife": {
@@ -2289,7 +2329,8 @@
       "kcal": 283,
       "protein": 9.4,
       "fat": 3.8,
-      "carbs": 51
+      "carbs": 51,
+      "fiber": 1.9
     },
     "packageG": 425,
     "allergyChecked": "2026-11-12",
@@ -2301,7 +2342,8 @@
       "sku": "00075185000039",
       "g": 425,
       "name": "Martin's Sandwich Potato Rolls, 8 ct"
-    }
+    },
+    "notes": "Fiber g/100g estimated 12/12 from USDA reference / typical label; confirm against the package."
   },
   {
     "id": "kraft-single",
@@ -2314,7 +2356,8 @@
       "kcal": 316,
       "protein": 15.8,
       "fat": 23.7,
-      "carbs": 5.3
+      "carbs": 5.3,
+      "fiber": 0
     },
     "allergyChecked": "2026-11-12",
     "shelfLife": {
@@ -2332,7 +2375,8 @@
       "kcal": 10,
       "protein": 0.5,
       "fat": 0,
-      "carbs": 1.5
+      "carbs": 1.5,
+      "fiber": 1.0
     },
     "allergyChecked": "2026-11-12",
     "shelfLife": {
@@ -2342,7 +2386,8 @@
       "sku": "00858996005000",
       "g": 473,
       "name": "Grillo's Classic Dill Pickle Chips, 16 fl oz"
-    }
+    },
+    "notes": "Fiber g/100g estimated 12/12 from USDA reference / typical label; confirm against the package."
   },
   {
     "id": "fries-ore-ida",
@@ -2354,7 +2399,8 @@
       "kcal": 143,
       "protein": 2.4,
       "fat": 4.8,
-      "carbs": 22.6
+      "carbs": 22.6,
+      "fiber": 2.4
     },
     "packageG": 907,
     "allergyChecked": "2026-11-12",
@@ -2362,7 +2408,7 @@
       "freezerDays": 365,
       "fromFrozen": true
     },
-    "notes": "air fryer, no added oil."
+    "notes": "air fryer, no added oil. Fiber g/100g estimated 12/12 from USDA reference / typical label; confirm against the package."
   },
   {
     "id": "lettuce",
@@ -2373,12 +2419,14 @@
       "kcal": 16,
       "protein": 1.1,
       "fat": 0.2,
-      "carbs": 3.1
+      "carbs": 3.1,
+      "fiber": 1.6
     },
     "allergyChecked": "2026-11-14",
     "shelfLife": {
       "fridgeDays": 7
-    }
+    },
+    "notes": "Fiber g/100g estimated 12/12 from USDA reference / typical label; confirm against the package."
   },
   {
     "id": "tomato",
@@ -2389,13 +2437,15 @@
       "kcal": 18,
       "protein": 0.9,
       "fat": 0.2,
-      "carbs": 3.9
+      "carbs": 3.9,
+      "fiber": 1.2
     },
     "allergyChecked": "2026-11-14",
     "shelfLife": {
       "fridgeDays": 7,
       "pantryDays": 5
-    }
+    },
+    "notes": "Fiber g/100g estimated 12/12 from USDA reference / typical label; confirm against the package."
   },
   {
     "id": "cheddar-sliced-sargento",
@@ -2409,7 +2459,8 @@
       "kcal": 381,
       "protein": 23.8,
       "fat": 28.6,
-      "carbs": 0
+      "carbs": 0,
+      "fiber": 0
     },
     "packageG": 227,
     "allergyChecked": "2026-11-14",
@@ -2434,7 +2485,8 @@
       "kcal": 58,
       "protein": 7.2,
       "fat": 1.2,
-      "carbs": 4.3
+      "carbs": 4.3,
+      "fiber": 0
     },
     "shelfLife": {
       "fridgeDays": 14
@@ -2453,7 +2505,8 @@
       "kcal": 157,
       "protein": 2.9,
       "fat": 2.5,
-      "carbs": 30
+      "carbs": 30,
+      "fiber": 0.7
     },
     "shelfLife": {
       "pantryDays": 300
@@ -2463,7 +2516,7 @@
       "g": 241,
       "name": "Ben's Original Ready Rice Jasmine, 8.5 oz"
     },
-    "notes": "Label est: 220 kcal / 4P per 1 cup (140g); pouch ~378 kcal / 7P. Ingredients: precooked jasmine rice + sunflower/canola oil. Plain jasmine only: the flavored Ready Rice (garden vegetable, fried rice) has peas. 90 s in the microwave. Planned as WHOLE pouches so nothing is left open. Allergy check 11/29 (agent): Standard ingredients: jasmine rice, sunflower and/or canola oil. Read the label once to confirm. ShopRite listing 11/29: 'CONTAINS: SOY' (likely soy lecithin; whole soy is fine per profile).",
+    "notes": "Label est: 220 kcal / 4P per 1 cup (140g); pouch ~378 kcal / 7P. Ingredients: precooked jasmine rice + sunflower/canola oil. Plain jasmine only: the flavored Ready Rice (garden vegetable, fried rice) has peas. 90 s in the microwave. Planned as WHOLE pouches so nothing is left open. Allergy check 11/29 (agent): Standard ingredients: jasmine rice, sunflower and/or canola oil. Read the label once to confirm. ShopRite listing 11/29: 'CONTAINS: SOY' (likely soy lecithin; whole soy is fine per profile). Fiber g/100g estimated 12/12 from USDA reference / typical label; confirm against the package.",
     "allergyChecked": "2026-11-29"
   },
   {
@@ -2478,7 +2531,8 @@
       "kcal": 188,
       "protein": 13.8,
       "fat": 14.6,
-      "carbs": 0
+      "carbs": 0,
+      "fiber": 0
     },
     "allergyChecked": "2026-11-23",
     "shelfLife": {
@@ -2500,13 +2554,14 @@
       "kcal": 121,
       "protein": 5.7,
       "fat": 4.7,
-      "carbs": 13.1
+      "carbs": 13.1,
+      "fiber": 1.3
     },
     "shelfLife": {
       "freezerDays": 365,
       "fromFrozen": true
     },
-    "notes": "Est ~360 kcal / 17P per box (box front: 17g protein). From the family freezer. Contains milk, wheat, egg; Adam to confirm the Contains line has no tree nuts/legumes. Adam confirmed 11/29 it's fine for him to eat (the bell-pepper worry was the agent's guess, not from the box).",
+    "notes": "Est ~360 kcal / 17P per box (box front: 17g protein). From the family freezer. Contains milk, wheat, egg; Adam to confirm the Contains line has no tree nuts/legumes. Adam confirmed 11/29 it's fine for him to eat (the bell-pepper worry was the agent's guess, not from the box). Fiber g/100g estimated 12/12 from USDA reference / typical label; confirm against the package.",
     "allergyChecked": "2026-11-29"
   },
   {
@@ -2520,7 +2575,8 @@
       "kcal": 53,
       "protein": 10.6,
       "fat": 0,
-      "carbs": 3.5
+      "carbs": 3.5,
+      "fiber": 0
     },
     "packageG": 907,
     "shelfLife": {
@@ -2545,7 +2601,8 @@
       "kcal": 59,
       "protein": 10.6,
       "fat": 0,
-      "carbs": 4.1
+      "carbs": 4.1,
+      "fiber": 0
     },
     "packageG": 907,
     "shelfLife": {
@@ -2565,7 +2622,8 @@
       "kcal": 50,
       "protein": 5.4,
       "fat": 1.9,
-      "carbs": 2.5
+      "carbs": 2.5,
+      "fiber": 0
     },
     "packageG": 1540,
     "shelfLife": {
@@ -2589,7 +2647,8 @@
       "kcal": 32.4,
       "protein": 5.26,
       "fat": 0,
-      "carbs": 2.43
+      "carbs": 2.43,
+      "fiber": 0
     },
     "packageG": 1540,
     "shelfLife": {
@@ -2616,7 +2675,8 @@
       "kcal": 57.4,
       "protein": 6.76,
       "fat": 1.01,
-      "carbs": 4.73
+      "carbs": 4.73,
+      "fiber": 0
     },
     "shelfLife": {
       "fridgeDays": 14
@@ -2641,7 +2701,8 @@
       "kcal": 65.12,
       "protein": 10.7,
       "fat": 0.7,
-      "carbs": 3.72
+      "carbs": 3.72,
+      "fiber": 0
     },
     "allergyChecked": "2026-12-10",
     "shelfLife": {
@@ -2659,14 +2720,15 @@
       "kcal": 278,
       "protein": 0.4,
       "fat": 0.1,
-      "carbs": 68.9
+      "carbs": 68.9,
+      "fiber": 1.0
     },
     "allergyChecked": "2026-12-08",
     "shelfLife": {
       "pantryDays": 365,
       "fridgeDays": 21
     },
-    "notes": "Home-canned in 8 oz Ball jars (grape, blackberry). Macros from USDA SR Legacy 'Jams and preserves' (generic; homemade sugar ratio unknown). Fruit + sugar (+ pectin): no allergen ingredients. No preservatives, so once a jar is opened keep it in the fridge and use it within ~3 weeks; toss if moldy or the seal was broken. ~20g (1 Tbsp) ≈ 56 kcal / 14C."
+    "notes": "Home-canned in 8 oz Ball jars (grape, blackberry). Macros from USDA SR Legacy 'Jams and preserves' (generic; homemade sugar ratio unknown). Fruit + sugar (+ pectin): no allergen ingredients. No preservatives, so once a jar is opened keep it in the fridge and use it within ~3 weeks; toss if moldy or the seal was broken. ~20g (1 Tbsp) ≈ 56 kcal / 14C. Fiber g/100g estimated 12/12 from USDA reference / typical label; confirm against the package."
   },
   {
     "id": "maruchan-ramen-soy",
@@ -2680,12 +2742,13 @@
       "kcal": 224,
       "protein": 4.7,
       "fat": 8.2,
-      "carbs": 31.8
+      "carbs": 31.8,
+      "fiber": 2.4
     },
     "allergyChecked": "2026-12-12",
     "shelfLife": {
       "pantryDays": 365
     },
-    "notes": "Typical label: 2 servings per 3 oz block, 190 kcal / 7F / 27C / 4P each (whole block with packet ~380 kcal / 8P). Unverified against the exact package; correct if the label differs. Adam read the seasoning packet 12/12 and confirmed no fish/allergens. Fried noodles; packet is high sodium. Adam cooks it in water, drains most, adds Fairlife + the packet."
+    "notes": "Typical label: 2 servings per 3 oz block, 190 kcal / 7F / 27C / 4P each (whole block with packet ~380 kcal / 8P). Unverified against the exact package; correct if the label differs. Adam read the seasoning packet 12/12 and confirmed no fish/allergens. Fried noodles; packet is high sodium. Adam cooks it in water, drains most, adds Fairlife + the packet. Fiber g/100g estimated 12/12 from USDA reference / typical label; confirm against the package."
   }
 ]
