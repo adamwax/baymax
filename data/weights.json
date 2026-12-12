@@ -14437,6 +14437,82 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "type": "upper",
+      "gym": "la fitness glassboro",
+      "notes": "Upper B (volume), cut wk 2, ~3:50 PM (moved up for a 5:45 dinner). Pre-lift: beef rice bowl w/ teriyaki ~3:15, Bloom Shirley Temple (180 mg) ~3:30. Incline cable fly skipped: machine down for maintenance. Curls + skulls superset, 3 rounds.",
+      "exercises": [
+        {
+          "name": "Incline DB Press",
+          "sets": [
+            {
+              "lb": 60,
+              "perSide": true,
+              "reps": [
+                10,
+                10,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Chest-Supported Row",
+          "sets": [
+            {
+              "lb": 170,
+              "reps": [
+                9,
+                7,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "name": "DB Lateral Raise",
+          "sets": [
+            {
+              "lb": 25,
+              "perSide": true,
+              "reps": [
+                15,
+                15,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Unilateral DB Curl",
+          "sets": [
+            {
+              "lb": 32.5,
+              "perSide": true,
+              "reps": [
+                10,
+                7,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "name": "EZ Bar Skull Crusher",
+          "sets": [
+            {
+              "lb": 60,
+              "reps": [
+                12,
+                12,
+                12
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
