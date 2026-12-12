@@ -5855,15 +5855,15 @@
         },
         {
           "slot": "post-lift",
-          "meal": "chobani-drink-snack",
+          "meal": "nj-fairlife-glass",
           "items": [
             {
-              "food": "chobani-20g-strawberry",
-              "g": 296
+              "food": "fairlife-milk-fat-free",
+              "g": 380
             }
           ],
-          "time": "20:30",
-          "status": "planned",
+          "time": "20:35",
+          "status": "eaten",
           "gcal": "ikpfs50h62vsi154326h0444lk"
         },
         {
@@ -5941,11 +5941,11 @@
         },
         {
           "slot": "snack",
-          "meal": "chobani-drink-snack",
+          "meal": "nj-fairlife-glass",
           "items": [
             {
-              "food": "chobani-20g-strawberry",
-              "g": 296
+              "food": "fairlife-milk-fat-free",
+              "g": 380
             }
           ],
           "time": "17:00",
@@ -6086,11 +6086,11 @@
         },
         {
           "slot": "post-lift",
-          "meal": "chobani-drink-snack",
+          "meal": "nj-fairlife-glass",
           "items": [
             {
-              "food": "chobani-20g-strawberry",
-              "g": 296
+              "food": "fairlife-milk-fat-free",
+              "g": 380
             }
           ],
           "time": "20:45",
@@ -6197,11 +6197,11 @@
         },
         {
           "slot": "post-lift",
-          "meal": "chobani-drink-snack",
+          "meal": "nj-fairlife-glass",
           "items": [
             {
-              "food": "chobani-20g-strawberry",
-              "g": 296
+              "food": "fairlife-milk-fat-free",
+              "g": 380
             }
           ],
           "time": "18:45",

@@ -240,7 +240,7 @@
         "g": 15
       }
     ],
-    "notes": "Adam favorite. Cocoa is just a 1g dusting. Fruit swappable: raspberries, blueberries, or blackberries (all in foods.json) \u2014 log whichever was used"
+    "notes": "Adam favorite. Cocoa is just a 1g dusting. Fruit swappable: raspberries, blueberries, or blackberries (all in foods.json) — log whichever was used"
   },
   {
     "id": "buffalo-chicken-wrap",
@@ -358,7 +358,7 @@
         "g": 15
       }
     ],
-    "notes": "No-fruit variant of cocoa-berry-yogurt-bowl for when fruit's out \u2014 granola instead, cocoa just a dusting (1g). 7/29 in-the-moment version."
+    "notes": "No-fruit variant of cocoa-berry-yogurt-bowl for when fruit's out — granola instead, cocoa just a dusting (1g). 7/29 in-the-moment version."
   },
   {
     "id": "beef-bolognese-pasta",
@@ -1931,7 +1931,7 @@
         "g": 50
       }
     ],
-    "notes": "Beef RAW weight (150g raw \u2248 100-105g cooked). Reheat with the taco seasoning + a splash of water until it clings. 3 warm tortillas, cheddar, lettuce, tomato. Optional Frank's/hot sauce. No yogurt topping (Adam 12/4)."
+    "notes": "Beef RAW weight (150g raw ≈ 100-105g cooked). Reheat with the taco seasoning + a splash of water until it clings. 3 warm tortillas, cheddar, lettuce, tomato. Optional Frank's/hot sauce. No yogurt topping (Adam 12/4)."
   },
   {
     "id": "nj-lamb-garlic-potatoes",
@@ -2230,5 +2230,16 @@
       }
     ],
     "notes": "Boil a batch (10 min, ice bath) and keep them in the fridge."
+  },
+  {
+    "id": "nj-fairlife-glass",
+    "name": "Fairlife glass (20P)",
+    "items": [
+      {
+        "food": "fairlife-milk-fat-free",
+        "g": 380
+      }
+    ],
+    "notes": "~1.5 cups / 13 oz fat-free Fairlife, cold. Stand-in for the Chobani 20g drink when there are none (same 20P, ~50 kcal less)."
   }
 ]

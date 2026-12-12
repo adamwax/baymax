@@ -2470,6 +2470,14 @@
       "est": true,
       "source": "chat",
       "note": "1 pack, cold-water thaw for tonight's dinner (12/11)"
+    },
+    {
+      "id": "k252",
+      "at": "2026-12-11T20:34",
+      "type": "undo",
+      "ref": "k240",
+      "source": "chat",
+      "note": "Dad didn't buy the Chobani 4-pack"
     }
   ],
   "legacy": [
