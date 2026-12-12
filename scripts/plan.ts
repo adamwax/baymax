@@ -242,7 +242,7 @@ export function calendar(days: PlanDay[], date: string, meals: Map<string, Meal>
     const dinner = s.slot === "dinner";
     const lines = [
       `[baymax] ~${Math.round(macro(items, foods, "kcal"))} kcal / ${Math.round(macro(items, foods, "protein"))}P`,
-      ...(dinner ? ["💊 TAKE WITH THIS MEAL: creatine 5g + vitamin D3 2,000 IU."] : []),
+      ...(dinner ? ["💊 TAKE WITH THIS MEAL: creatine 5g + vitamin D3 5,000 IU."] : []),
       ...items.map((it, j) => {
         const st = s.status === "planned" ? book.get(`${date} ${s.slot}`)?.[j] : undefined;
         return `• ${foods.get(it.food)!.name} — ${it.g ? `${it.g}g` : `${it.count}`}${st ? `  [${stateText(st, date, foods, tracked)}]` : ""}`;
