@@ -5911,7 +5911,7 @@
             }
           ],
           "time": "11:55",
-          "status": "planned",
+          "status": "eaten",
           "gcal": "pgakh1s221adgejsgspekc1ldk"
         },
         {
@@ -6138,7 +6138,7 @@
     },
     {
       "date": "2026-12-14",
-      "lift": true,
+      "lift": false,
       "slots": [
         {
           "slot": "breakfast",
