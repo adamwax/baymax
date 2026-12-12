@@ -107,6 +107,10 @@ starts with `[baymax]`) are the day's plan — Adam cooks from them:
   (creatine 5g + D3 5,000 IU; doses in `data/profile.json`). D3 needs the
   fat in a real meal, so if dinner moves or is skipped, move the line to
   the next real meal, not the nightcap.
+- **Walk after dinner**: every day gets a `🚶 Walk after dinner (20 min)`
+  event right after the dinner event (move it when dinner moves).
+- **Cardio on off days**: non-lifting days get a `🫀 Zone-2 cardio` event
+  (30+ min, HR ~125-145 or talk test), 2 per week. Lifts max 3-4 in a row.
 - **No same dish on consecutive days** — leftovers skip at least a day
   (Tue batch → Thu, not Wed). Daily fixtures (yogurt bowl, pre-lift
   toast, smoothie) are exempt.

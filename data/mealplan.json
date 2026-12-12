@@ -5998,7 +5998,7 @@
     },
     {
       "date": "2026-12-13",
-      "lift": true,
+      "lift": false,
       "slots": [
         {
           "slot": "breakfast",
@@ -6130,7 +6130,7 @@
     },
     {
       "date": "2026-12-14",
-      "lift": false,
+      "lift": true,
       "slots": [
         {
           "slot": "breakfast",
