@@ -2478,6 +2478,14 @@
       "ref": "k240",
       "source": "chat",
       "note": "Dad didn't buy the Chobani 4-pack"
+    },
+    {
+      "id": "k253",
+      "at": "2026-12-11T20:41",
+      "type": "undo",
+      "ref": "k236",
+      "source": "chat",
+      "note": "Fairlife 2x52oz was not bought; old carton finished 12/11"
     }
   ],
   "legacy": [
