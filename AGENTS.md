@@ -78,6 +78,9 @@ Daily logging flows (what to touch, and whether an import is needed):
   `--set food=g`, `--add food=g` for deviations) writes exact items to
   `data/nutrition.json`, which also subtracts them from the kitchen.
   Restaurant food is a hand-written `deviations` entry (macros, no items).
+  Logging a meal for today prints a cardio/steps nag (`scripts/nag.ts`:
+  2 × 30-min zone-2 a week, 7,000 steps a day). Adam asked to be called out;
+  relay it in chat, don't soften it. `--quiet` skips it
   Protocol: Adam eats the planned meals and reports deviations — the plan
   IS the intake record. Every normal
   app sync mirrors the full logged snapshot through today into Apple Health;

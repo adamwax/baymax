@@ -15,6 +15,7 @@
 
 import { join } from "node:path";
 import { type Food, type Item, type Lot, type Meal, compute, grams, load, macro, now, today, totals } from "./kitchen";
+import { nag } from "./nag";
 
 export type Slot = { slot: string; meal: string; items: Item[]; time: string; status: "planned" | "eaten" | "skipped"; fraction?: number; gcal?: string };
 export type PlanDay = { date: string; lift: boolean; slots: Slot[]; away?: string };
@@ -430,6 +431,10 @@ if (import.meta.main) {
       await save();
     }
     console.log(`logged ${date}: ${desc} → ${(dev as any).kcal} kcal / ${(dev as any).protein}P (day ${entry.kcal} kcal / ${entry.protein}P)`);
+    if (date === today() && !rest.includes("--quiet")) {
+      const n = nag();
+      if (n) console.log(`\n${n}`);
+    }
   } else if (cmd === "groceries") {
     const from = flag("--from") ?? today();
     const rows = groceries(plan.days.filter((d) => d.date >= from), foods, onHand, tracked);
