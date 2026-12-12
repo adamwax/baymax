@@ -2241,5 +2241,20 @@
       }
     ],
     "notes": "~1.5 cups / 13 oz fat-free Fairlife, cold. Stand-in for the Chobani 20g drink when there are none (same 20P, ~50 kcal less)."
+  },
+  {
+    "id": "nj-eggs-grapes-snack",
+    "name": "2 hard-boiled eggs + grapes",
+    "items": [
+      {
+        "food": "egg-eb-xl",
+        "g": 112
+      },
+      {
+        "food": "grapes",
+        "g": 120
+      }
+    ],
+    "notes": "Boil the eggs while the rice microwaves at lunch (10 min, ice bath). Grapes are the no-mango, no-Fairlife fallback."
   }
 ]

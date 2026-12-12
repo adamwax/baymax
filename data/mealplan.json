@@ -5887,7 +5887,7 @@
     },
     {
       "date": "2026-12-12",
-      "lift": false,
+      "lift": true,
       "slots": [
         {
           "slot": "breakfast",
@@ -5910,7 +5910,7 @@
               "g": 80
             }
           ],
-          "time": "11:30",
+          "time": "11:55",
           "status": "planned",
           "gcal": "pgakh1s221adgejsgspekc1ldk"
         },
@@ -5935,17 +5935,21 @@
               "g": 112
             }
           ],
-          "time": "14:30",
+          "time": "14:00",
           "status": "planned",
           "gcal": "407tmk2hfkkevlpmesobf54ub4"
         },
         {
           "slot": "snack",
-          "meal": "nj-fairlife-glass",
+          "meal": "nj-eggs-grapes-snack",
           "items": [
             {
-              "food": "fairlife-milk-fat-free",
-              "g": 380
+              "food": "egg-eb-xl",
+              "g": 112
+            },
+            {
+              "food": "grapes",
+              "g": 120
             }
           ],
           "time": "17:00",
