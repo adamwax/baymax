@@ -9047,10 +9047,10 @@
   },
   {
     "date": "2026-12-12",
-    "kcal": 1090,
-    "protein": 86,
-    "carbs": 85,
-    "fat": 46,
+    "kcal": 1874,
+    "protein": 142,
+    "carbs": 180,
+    "fat": 64,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -9113,6 +9113,41 @@
         "protein": 57,
         "carbs": 31,
         "fat": 41
+      },
+      {
+        "desc": "20:33 Teriyaki chicken + rice per the plan: 180g Chicken breast, boneless skinless, raw + 159g Martin's Sandwich Potato Roll + 28g Bowl & Basket Original BBQ sauce (ShopRite) + 30g Grillo's Classic Dill Pickle Chips + 7g Avocado oil, refined. BBQ chicken sliders: 3 Martin's potato rolls, no eggs. Avocado oil not measured, ~1/2 Tbsp absorbed est.",
+        "at": "2026-12-12T20:33",
+        "items": [
+          {
+            "food": "chicken-breast-raw",
+            "g": 180,
+            "at": "2026-12-12T20:33"
+          },
+          {
+            "food": "potato-roll",
+            "g": 159,
+            "at": "2026-12-12T20:33"
+          },
+          {
+            "food": "bbq-sauce-bowl-basket",
+            "g": 28,
+            "at": "2026-12-12T20:33"
+          },
+          {
+            "food": "pickle-chips",
+            "g": 30,
+            "at": "2026-12-12T20:33"
+          },
+          {
+            "food": "avocado-oil",
+            "g": 7,
+            "at": "2026-12-12T20:33"
+          }
+        ],
+        "kcal": 784,
+        "protein": 56,
+        "carbs": 95,
+        "fat": 18
       }
     ],
     "notes": ""

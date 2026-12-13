@@ -2750,5 +2750,23 @@
       "pantryDays": 365
     },
     "notes": "Typical label: 2 servings per 3 oz block, 190 kcal / 7F / 27C / 4P each (whole block with packet ~380 kcal / 8P). Unverified against the exact package; correct if the label differs. Adam read the seasoning packet 12/12 and confirmed no fish/allergens. Fried noodles; packet is high sodium. Adam cooks it in water, drains most, adds Fairlife + the packet. Fiber g/100g estimated 12/12 from USDA reference / typical label; confirm against the package."
+  },
+  {
+    "id": "avocado-oil",
+    "name": "Avocado oil, refined",
+    "fdcType": "label",
+    "weighed": "raw",
+    "per100g": {
+      "kcal": 884,
+      "protein": 0,
+      "fat": 100,
+      "carbs": 0,
+      "fiber": 0
+    },
+    "allergyChecked": "2026-12-12",
+    "shelfLife": {
+      "pantryDays": 365
+    },
+    "notes": "Cooking oil. REFINED avocado oil is explicitly OK in profile.diet (the avocado fruit is not). Adam pours without measuring: log ~7g (~1/2 Tbsp absorbed) for a pan-sear unless he says otherwise."
   }
 ]
