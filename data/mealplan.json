@@ -5957,20 +5957,16 @@
               "g": 180
             },
             {
-              "food": "ready-rice-jasmine",
-              "g": 241
+              "food": "potato-roll",
+              "g": 159
             },
             {
-              "food": "teriyaki-kikkoman",
+              "food": "bbq-sauce-bowl-basket",
+              "g": 28
+            },
+            {
+              "food": "pickle-chips",
               "g": 30
-            },
-            {
-              "food": "egg-eb-xl",
-              "g": 112
-            },
-            {
-              "food": "grapes",
-              "g": 120
             }
           ],
           "time": "18:45",
