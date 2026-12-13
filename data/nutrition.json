@@ -9047,12 +9047,12 @@
   },
   {
     "date": "2026-12-12",
-    "kcal": 1874,
-    "protein": 142,
-    "carbs": 180,
-    "fat": 64,
+    "kcal": 2222,
+    "protein": 179,
+    "carbs": 220,
+    "fat": 68,
     "meals": [],
-    "method": "reported-as-eaten. DAY OPEN.",
+    "method": "reported-as-eaten. DAY CLOSED.",
     "deviations": [
       {
         "desc": "12:05 Fage bowl (honey, granola, fruit) per the plan: 250g Fage BestSelf 0% lactose-free plain Greek yogurt + 25g Honey + 30g Cascadian Farm No Added Sugar Blueberry Vanilla Granola + 65g Strawberries.",
@@ -9148,6 +9148,31 @@
         "protein": 56,
         "carbs": 95,
         "fat": 18
+      },
+      {
+        "desc": "23:59 Fairlife + granola nightcap per the plan: 650g Fairlife ultra-filtered milk, fat free (lactose free) + 25g Cascadian Farm No Added Sugar Blueberry Vanilla Granola + 100g Strawberries.",
+        "at": "2026-12-12T23:59",
+        "items": [
+          {
+            "food": "fairlife-milk-fat-free",
+            "g": 650,
+            "at": "2026-12-12T23:59"
+          },
+          {
+            "food": "granola-cascadian-blueberry",
+            "g": 25,
+            "at": "2026-12-12T23:59"
+          },
+          {
+            "food": "strawberries",
+            "g": 100,
+            "at": "2026-12-12T23:59"
+          }
+        ],
+        "kcal": 348,
+        "protein": 37,
+        "carbs": 40,
+        "fat": 4
       }
     ],
     "notes": ""
