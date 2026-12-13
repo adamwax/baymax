@@ -11,6 +11,7 @@ test("zero cardio gets roasted, lifting doesn't count", () => {
 
 test("short walks don't count as cardio; 30+ min sessions do", () => {
   expect(nagText(null, [w("walking", 15)], 12)).toContain("ZERO");
+  expect(nagText(null, [w("walking", 29.5)], 12)).toContain("1/2 this week");
   expect(nagText(null, [w("walking", 35)], 12)).toContain("1/2 this week");
   expect(nagText(9000, [w("cycling", 40), w("walking", 30)], 21)).toContain("Goal hit");
   expect(nagText(9000, [w("cycling", 40), w("walking", 30)], 21)).toContain("2/2");

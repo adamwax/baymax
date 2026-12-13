@@ -6,7 +6,7 @@ import { HealthClient, defaultDbPath } from "@baymax/core";
 import { existsSync } from "node:fs";
 
 export const CARDIO_PER_WEEK = 2;
-export const CARDIO_MIN = 30;
+export const CARDIO_MIN = 25; // 30-min sessions log as ~29.5 on the Watch
 export const STEP_GOAL = 7000;
 const NOT_CARDIO = /strength|core|flexibility|cooldown|yoga|pilates|mind_and_body|preparation/;
 

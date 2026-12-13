@@ -2497,6 +2497,15 @@
       "est": true,
       "source": "chat",
       "note": "Adam: full 52 oz container in the fridge (12/12 evening)"
+    },
+    {
+      "id": "k255",
+      "at": "2026-12-13T13:16",
+      "type": "move",
+      "food": "lamb-shoulder-chop",
+      "g": 283,
+      "to": "fridge",
+      "source": "chat"
     }
   ],
   "legacy": [

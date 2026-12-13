@@ -6022,24 +6022,28 @@
             }
           ],
           "time": "11:30",
-          "status": "planned",
+          "status": "eaten",
           "gcal": "jn4mavm6pdfku82q0aloak57h0"
         },
         {
           "slot": "lunch",
-          "meal": "nj-lamb-pasta-cut",
+          "meal": "nj-lamb-rice-cut",
           "items": [
             {
               "food": "lamb-shoulder-chop",
-              "g": 175
+              "g": 283
             },
             {
-              "food": "pasta-dry",
-              "g": 60
+              "food": "ready-rice-jasmine",
+              "g": 241
             },
             {
-              "food": "marinara-raos",
-              "g": 100
+              "food": "olive-oil",
+              "g": 5
+            },
+            {
+              "food": "garlic",
+              "g": 5
             }
           ],
           "time": "14:00",
@@ -6064,7 +6068,7 @@
             }
           ],
           "time": "16:30",
-          "status": "planned",
+          "status": "skipped",
           "gcal": "lkqapdpja7v3u41qlb87dsr0eo"
         },
         {
@@ -6077,7 +6081,7 @@
             }
           ],
           "time": "18:00",
-          "status": "planned",
+          "status": "skipped",
           "gcal": "mtiflird2oou3rra6n3jsldhfo"
         },
         {
