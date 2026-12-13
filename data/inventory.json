@@ -2486,6 +2486,17 @@
       "ref": "k236",
       "source": "chat",
       "note": "Fairlife 2x52oz was not bought; old carton finished 12/11"
+    },
+    {
+      "id": "k254",
+      "at": "2026-12-12T19:00",
+      "type": "count",
+      "food": "fairlife-milk-fat-free",
+      "g": 1540,
+      "where": "fridge",
+      "est": true,
+      "source": "chat",
+      "note": "Adam: full 52 oz container in the fridge (12/12 evening)"
     }
   ],
   "legacy": [
