@@ -6167,7 +6167,7 @@
           "items": [
             {
               "food": "lamb-shoulder-chop",
-              "g": 175
+              "g": 67
             },
             {
               "food": "ready-rice-jasmine",
@@ -6175,7 +6175,7 @@
             },
             {
               "food": "egg-eb-xl",
-              "g": 112
+              "g": 168
             }
           ],
           "time": "14:00",
@@ -6214,7 +6214,7 @@
           "items": [
             {
               "food": "chicken-breast-raw",
-              "g": 178
+              "g": 250
             },
             {
               "food": "pasta-dry",
@@ -6238,8 +6238,8 @@
               "g": 450
             },
             {
-              "food": "granola-cascadian-blueberry",
-              "g": 30
+              "food": "strawberries",
+              "g": 209
             }
           ],
           "time": "22:30",

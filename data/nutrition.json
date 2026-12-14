@@ -9275,20 +9275,20 @@
   },
   {
     "date": "2026-12-14",
-    "kcal": 715,
-    "protein": 43,
-    "carbs": 42,
-    "fat": 39,
+    "kcal": 525,
+    "protein": 34,
+    "carbs": 41,
+    "fat": 23,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
       {
-        "desc": "~11:00 High Grounds Coffee Roasters (Glassboro) REPLACING the planned Fage bowl. Large iced latte, skim, extra shot (~300g skim milk: ~100/10P/15C/0F) + breakfast sandwich on English muffin, double egg (2 fried eggs), cheddar slice, Taylor pork roll. ESTIMATE, no published nutrition: muffin 130/5P/25C/1F + 2 eggs cooked in butter 180/12P/1C/13F + cheddar ~1oz 115/7P/0C/9F + pork roll ~2oz 190/9P/1C/16F.",
+        "desc": "~11:00 High Grounds Coffee Roasters (Glassboro) REPLACING the planned Fage bowl. Large iced latte, skim, extra shot (~300g skim milk: ~100/10P/15C/0F) + breakfast sandwich on English muffin, double egg (2 fried eggs), cheddar slice, NO pork roll. ESTIMATE, no published nutrition: muffin 130/5P/25C/1F + 2 eggs cooked in butter 180/12P/1C/13F + cheddar ~1oz 115/7P/0C/9F.",
         "at": "2026-12-14T11:00",
-        "kcal": 715,
-        "protein": 43,
-        "carbs": 42,
-        "fat": 39
+        "kcal": 525,
+        "protein": 34,
+        "carbs": 41,
+        "fat": 23
       }
     ],
     "notes": ""
