@@ -9179,10 +9179,10 @@
   },
   {
     "date": "2026-12-13",
-    "kcal": 2303,
-    "protein": 149,
-    "carbs": 195,
-    "fat": 106,
+    "kcal": 3203,
+    "protein": 162,
+    "carbs": 309,
+    "fat": 151,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -9253,6 +9253,22 @@
         "protein": 74,
         "carbs": 65,
         "fat": 49
+      },
+      {
+        "desc": "~22:00 Late-night snack run (photo): SkinnyPop Original 0.65oz bag (label 100/2P/10C/6F) + Entenmann's Little Bites Chocolate Chip Muffins 1.5oz pouch (label 180 kcal, ~2P/24C/9F) + Doritos Cool Ranch 1oz bag (label 150/2P/18C/8F) + Entenmann's cookie-brownie square (ESTIMATE ~230/3P/31C/11F, not weighed). Whole bags/pouch ASSUMED.",
+        "at": "2026-12-13T22:00",
+        "kcal": 660,
+        "protein": 9,
+        "carbs": 83,
+        "fat": 34
+      },
+      {
+        "desc": "~22:15 Green's Home Style Chocolate Mini Babka, 58g weighed (≈1/8 of the 16oz loaf). ESTIMATE from Green's chocolate babka label (~4.1 kcal/g): ~240/4P/31C/11F.",
+        "at": "2026-12-13T22:15",
+        "kcal": 240,
+        "protein": 4,
+        "carbs": 31,
+        "fat": 11
       }
     ],
     "notes": ""
