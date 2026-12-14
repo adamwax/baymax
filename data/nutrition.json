@@ -9179,10 +9179,10 @@
   },
   {
     "date": "2026-12-13",
-    "kcal": 361,
-    "protein": 29,
-    "carbs": 56,
-    "fat": 5,
+    "kcal": 2303,
+    "protein": 149,
+    "carbs": 195,
+    "fat": 106,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -9215,6 +9215,44 @@
         "protein": 29,
         "carbs": 56,
         "fat": 5
+      },
+      {
+        "desc": "~14:00 Lamb chops + rice per the plan: 283g Lamb shoulder blade chops, bone-in, raw (ShopRite glatt kosher tray) + 241g Ben's Original Ready Rice Jasmine (microwave pouch, 8.5 oz) + 5g Olive oil, extra virgin + 5g Garlic, raw.",
+        "at": "2026-12-13T14:00",
+        "items": [
+          {
+            "food": "lamb-shoulder-chop",
+            "g": 283,
+            "at": "2026-12-13T14:00"
+          },
+          {
+            "food": "ready-rice-jasmine",
+            "g": 241,
+            "at": "2026-12-13T14:00"
+          },
+          {
+            "food": "olive-oil",
+            "g": 5,
+            "at": "2026-12-13T14:00"
+          },
+          {
+            "food": "garlic",
+            "g": 5,
+            "at": "2026-12-13T14:00"
+          }
+        ],
+        "kcal": 962,
+        "protein": 46,
+        "carbs": 74,
+        "fat": 52
+      },
+      {
+        "desc": "~19:15 Chipotle bowl REPLACING the planned 19:30 honey-garlic chicken stir-fry. Published Chipotle nutrition, standard portions: brown rice (4oz, 210/4P/36C/6F) + chicken (4oz, 180/32P/0C/7F) + smoked brisket (4oz, NEW, ~360/30P/4C/25F, ESTIMATE from Chipotle's launch figures) + queso blanco (2oz, 120/5P/4C/9F) + roasted chili-corn salsa (80/3P/16C/1.5F) + fresh tomato (mild) salsa (25/0P/4C/0F) + romaine (5/0P/1C/0F). Bowl, no tortilla, ASSUMED. No beans, fajita veggies, guac, cheese, or sour cream (allergies/prefs).",
+        "at": "2026-12-13T19:15",
+        "kcal": 980,
+        "protein": 74,
+        "carbs": 65,
+        "fat": 49
       }
     ],
     "notes": ""

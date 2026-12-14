@@ -6047,7 +6047,7 @@
             }
           ],
           "time": "14:00",
-          "status": "planned",
+          "status": "eaten",
           "gcal": "4djbha4qc9l4manthtv1790juc"
         },
         {
@@ -6114,7 +6114,7 @@
             }
           ],
           "time": "19:30",
-          "status": "planned",
+          "status": "skipped",
           "gcal": "s6sjcbf5el32fds8ioujqm8f3o"
         },
         {
