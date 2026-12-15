@@ -9376,10 +9376,10 @@
   },
   {
     "date": "2026-12-15",
-    "kcal": 1138,
-    "protein": 60,
-    "carbs": 146,
-    "fat": 36,
+    "kcal": 942,
+    "protein": 58,
+    "carbs": 97,
+    "fat": 35,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -9409,39 +9409,24 @@
         "fat": 29
       },
       {
-        "desc": "18:20 Pre-lift Oikos Pro bowl (honey, granola, fruit) per the plan: 15g Honey + 25g Cascadian Farm No Added Sugar Blueberry Vanilla Granola + 150g Grapes, red or black seedless, raw + 150g Oikos Pro yogurt cup + 80g Strawberries.",
+        "desc": "18:20 Pre-lift: 1 Oikos Pro cup (150g) + 20g Cascadian Farm No Added Sugar Blueberry Vanilla Granola. No honey or fruit.",
         "at": "2026-12-15T18:20",
         "items": [
-          {
-            "food": "honey",
-            "g": 15,
-            "at": "2026-12-15T18:20"
-          },
-          {
-            "food": "granola-cascadian-blueberry",
-            "g": 25,
-            "at": "2026-12-15T18:20"
-          },
-          {
-            "food": "grapes",
-            "g": 150,
-            "at": "2026-12-15T18:20"
-          },
           {
             "food": "oikos-pro-cup",
             "g": 150,
             "at": "2026-12-15T18:20"
           },
           {
-            "food": "strawberries",
-            "g": 80,
+            "food": "granola-cascadian-blueberry",
+            "g": 20,
             "at": "2026-12-15T18:20"
           }
         ],
-        "kcal": 420,
-        "protein": 24,
-        "carbs": 69,
-        "fat": 7
+        "kcal": 224,
+        "protein": 22,
+        "carbs": 20,
+        "fat": 6
       }
     ],
     "notes": ""

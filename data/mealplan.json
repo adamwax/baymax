@@ -6315,24 +6315,12 @@
           "meal": "nj-fage-bowl-bs",
           "items": [
             {
-              "food": "honey",
-              "g": 15
-            },
-            {
-              "food": "granola-cascadian-blueberry",
-              "g": 25
-            },
-            {
-              "food": "grapes",
-              "g": 150
-            },
-            {
               "food": "oikos-pro-cup",
               "g": 150
             },
             {
-              "food": "strawberries",
-              "g": 80
+              "food": "granola-cascadian-blueberry",
+              "g": 20
             }
           ],
           "time": "18:20",
@@ -6362,7 +6350,7 @@
             },
             {
               "food": "pasta-dry",
-              "g": 60
+              "g": 80
             },
             {
               "food": "marinara-raos",
@@ -6379,11 +6367,11 @@
           "items": [
             {
               "food": "granola-cascadian-blueberry",
-              "g": 30
+              "g": 40
             },
             {
               "food": "fairlife-chocolate-2",
-              "g": 300
+              "g": 400
             }
           ],
           "time": "22:45",
