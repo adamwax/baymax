@@ -9275,9 +9275,9 @@
   },
   {
     "date": "2026-12-14",
-    "kcal": 1330,
-    "protein": 114,
-    "carbs": 111,
+    "kcal": 1453,
+    "protein": 134,
+    "carbs": 120,
     "fat": 38,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
@@ -9304,6 +9304,21 @@
         "kcal": 10,
         "protein": 0,
         "carbs": 2,
+        "fat": 0
+      },
+      {
+        "desc": "21:15 Fairlife glass (20P) per the plan: 380g Fairlife ultra-filtered milk, fat free (lactose free).",
+        "at": "2026-12-14T21:15",
+        "items": [
+          {
+            "food": "fairlife-milk-fat-free",
+            "g": 380,
+            "at": "2026-12-14T21:15"
+          }
+        ],
+        "kcal": 123,
+        "protein": 20,
+        "carbs": 9,
         "fat": 0
       }
     ],

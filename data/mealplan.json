@@ -6205,11 +6205,11 @@
           "items": [
             {
               "food": "fairlife-milk-fat-free",
-              "g": 120
+              "g": 380
             }
           ],
           "time": "20:15",
-          "status": "planned",
+          "status": "eaten",
           "gcal": "6r6li7a6bq4m5fe2h4f1cjde4k"
         },
         {
@@ -6226,7 +6226,7 @@
             },
             {
               "food": "ground-turkey-empire-85",
-              "g": 150
+              "g": 110
             }
           ],
           "time": "20:45",
