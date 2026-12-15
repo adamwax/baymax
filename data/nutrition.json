@@ -9275,9 +9275,9 @@
   },
   {
     "date": "2026-12-14",
-    "kcal": 2203,
-    "protein": 190,
-    "carbs": 205,
+    "kcal": 2151,
+    "protein": 189,
+    "carbs": 192,
     "fat": 60,
     "meals": [],
     "method": "reported-as-eaten. DAY CLOSED.",
@@ -9347,12 +9347,12 @@
         "fat": 22
       },
       {
-        "desc": "~23:45 Fage bowl nightcap (honey + strawberries) per the plan: 209g Strawberries + 250g Fage BestSelf 0% lactose-free plain Greek yogurt + 25g Honey.",
+        "desc": "~23:45 Fage bowl nightcap (honey + strawberries) per the plan: 50g Strawberries + 250g Fage BestSelf 0% lactose-free plain Greek yogurt + 25g Honey.",
         "at": "2026-12-14T23:45",
         "items": [
           {
             "food": "strawberries",
-            "g": 209,
+            "g": 50,
             "at": "2026-12-14T23:45"
           },
           {
@@ -9366,9 +9366,9 @@
             "at": "2026-12-14T23:45"
           }
         ],
-        "kcal": 277,
-        "protein": 28,
-        "carbs": 46,
+        "kcal": 225,
+        "protein": 27,
+        "carbs": 33,
         "fat": 0
       }
     ],
