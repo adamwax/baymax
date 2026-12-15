@@ -2527,6 +2527,17 @@
       "where": "fridge",
       "source": "chat",
       "note": "Adam 12/15: out of yogurt (records said 941g)"
+    },
+    {
+      "id": "k258",
+      "at": "2026-12-15T13:10",
+      "type": "count",
+      "food": "oikos-pro-cup",
+      "g": 300,
+      "where": "fridge",
+      "est": true,
+      "source": "chat",
+      "note": "photo 12/15: 2 Oikos Pro cups in the kitchen fridge"
     }
   ],
   "legacy": [
