@@ -6262,15 +6262,23 @@
       "slots": [
         {
           "slot": "breakfast",
-          "meal": "nj-eggs-grapes-snack",
+          "meal": "nj-fage-bowl-bs",
           "items": [
             {
-              "food": "egg-eb-xl",
-              "g": 168
+              "food": "honey",
+              "g": 15
+            },
+            {
+              "food": "granola-cascadian-blueberry",
+              "g": 25
             },
             {
               "food": "grapes",
               "g": 80
+            },
+            {
+              "food": "oikos-pro-cup",
+              "g": 150
             },
             {
               "food": "strawberries",
@@ -6278,7 +6286,7 @@
             }
           ],
           "time": "13:15",
-          "status": "planned",
+          "status": "skipped",
           "gcal": "0su8c0fvluf1hucvd11p3dipgg"
         },
         {
@@ -6298,34 +6306,46 @@
               "g": 30
             }
           ],
-          "time": "15:00",
+          "time": "13:30",
+          "status": "planned",
+          "gcal": "0su8c0fvluf1hucvd11p3dipgg"
+        },
+        {
+          "slot": "pre-lift",
+          "meal": "nj-fage-bowl-bs",
+          "items": [
+            {
+              "food": "honey",
+              "g": 15
+            },
+            {
+              "food": "granola-cascadian-blueberry",
+              "g": 25
+            },
+            {
+              "food": "grapes",
+              "g": 150
+            },
+            {
+              "food": "oikos-pro-cup",
+              "g": 150
+            },
+            {
+              "food": "strawberries",
+              "g": 80
+            }
+          ],
+          "time": "16:00",
           "status": "planned",
           "gcal": "jon7pu0tsr8qv5s4f7f8sv9658"
         },
         {
-          "slot": "pre-lift",
-          "meal": "nj-prelift-fruit",
-          "items": [
-            {
-              "food": "grapes",
-              "g": 150
-            }
-          ],
-          "time": "16:15",
-          "status": "planned",
-          "gcal": "6g6e1aghqptdjl8pp2risgv5u8"
-        },
-        {
           "slot": "post-lift",
-          "meal": "nj-eggs-fairlife-snack",
+          "meal": "nj-fairlife-glass",
           "items": [
-            {
-              "food": "egg-eb-xl",
-              "g": 112
-            },
             {
               "food": "fairlife-milk-fat-free",
-              "g": 250
+              "g": 380
             }
           ],
           "time": "18:30",
@@ -6358,12 +6378,12 @@
           "meal": "nj-fairlife-granola-nightcap",
           "items": [
             {
-              "food": "fairlife-milk-fat-free",
-              "g": 260
-            },
-            {
               "food": "granola-cascadian-blueberry",
               "g": 30
+            },
+            {
+              "food": "fairlife-chocolate-2",
+              "g": 300
             }
           ],
           "time": "22:00",

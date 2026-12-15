@@ -2538,6 +2538,17 @@
       "est": true,
       "source": "chat",
       "note": "photo 12/15: 2 Oikos Pro cups in the kitchen fridge"
+    },
+    {
+      "id": "k259",
+      "at": "2026-12-15T13:15",
+      "type": "count",
+      "food": "fairlife-chocolate-2",
+      "g": 1000,
+      "where": "fridge",
+      "est": true,
+      "source": "chat",
+      "note": "photo 12/15: opened 52oz bottle, level unknown"
     }
   ],
   "legacy": [

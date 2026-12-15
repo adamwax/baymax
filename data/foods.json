@@ -2659,6 +2659,24 @@
     "allergyChecked": "2026-11-29"
   },
   {
+    "id": "fairlife-chocolate-2",
+    "name": "Fairlife ultra-filtered chocolate milk, reduced fat 2% (lactose free)",
+    "fdcType": "label",
+    "weighed": "raw",
+    "per100g": {
+      "kcal": 56,
+      "protein": 5.2,
+      "fat": 1.8,
+      "carbs": 5.2,
+      "fiber": 0
+    },
+    "allergyChecked": "2026-12-15",
+    "shelfLife": {
+      "fridgeDays": 10
+    },
+    "notes": "ESTIMATE from the standard Fairlife chocolate 2% label (140 kcal / 13P / 4.5F / 13C per 240 mL); confirm on the bottle. 52 oz bottle seen in the NJ kitchen fridge 12/15."
+  },
+  {
     "id": "fairlife-milk-fat-free",
     "name": "Fairlife ultra-filtered milk, fat free (lactose free)",
     "brand": "Fairlife",
