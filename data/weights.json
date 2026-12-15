@@ -14579,6 +14579,107 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "type": "upper",
+      "gym": "la fitness glassboro",
+      "notes": "Upper A (heavy), cut wk 2, evening. Pre-lift: Clean Plate double-chicken flex bowl (both halves) + Bloom (180 mg caffeine). Bench top set 185x6 is a rep PR at 185 (e1RM ~222). Pulldown: last set 205x2 was a heavy single-ish test.",
+      "exercises": [
+        {
+          "name": "Bench Press",
+          "sets": [
+            {
+              "lb": 185,
+              "reps": [
+                6
+              ]
+            },
+            {
+              "lb": 175,
+              "reps": [
+                7,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Chest-Supported Row",
+          "sets": [
+            {
+              "lb": 170,
+              "reps": [
+                10,
+                7,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Lat Pulldown",
+          "sets": [
+            {
+              "lb": 150,
+              "reps": [
+                10
+              ]
+            },
+            {
+              "lb": 160,
+              "reps": [
+                10
+              ]
+            },
+            {
+              "lb": 205,
+              "reps": [
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "name": "DB Lateral Raise",
+          "sets": [
+            {
+              "lb": 25,
+              "perSide": true,
+              "reps": [
+                15,
+                13,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Tricep Pushdown",
+          "sets": [
+            {
+              "lb": 67.5,
+              "reps": [
+                12,
+                10,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Cable Curl",
+          "sets": [
+            {
+              "lb": 67.5,
+              "reps": [
+                7,
+                4
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

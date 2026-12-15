@@ -6183,7 +6183,7 @@
             }
           ],
           "time": "14:00",
-          "status": "planned",
+          "status": "skipped",
           "gcal": "9g1e6gh4bku6tn6179phca4sh0"
         },
         {
@@ -6196,7 +6196,7 @@
             }
           ],
           "time": "15:55",
-          "status": "planned",
+          "status": "skipped",
           "gcal": "tgf297cd0cvhrgdodhl4nulmls"
         },
         {
@@ -6208,7 +6208,7 @@
               "g": 380
             }
           ],
-          "time": "18:45",
+          "time": "20:15",
           "status": "planned",
           "gcal": "6r6li7a6bq4m5fe2h4f1cjde4k"
         },
@@ -6217,19 +6217,19 @@
           "meal": "nj-chicken-rao-pasta",
           "items": [
             {
-              "food": "chicken-breast-raw",
-              "g": 250
-            },
-            {
               "food": "pasta-dry",
               "g": 60
             },
             {
               "food": "marinara-raos",
               "g": 100
+            },
+            {
+              "food": "egg-eb-xl",
+              "g": 168
             }
           ],
-          "time": "20:15",
+          "time": "20:45",
           "status": "planned",
           "gcal": "02prgf13j6ku1efeggfjsffbs4"
         },
@@ -6238,12 +6238,16 @@
           "meal": "nj-fairlife-granola-nightcap",
           "items": [
             {
-              "food": "fairlife-milk-fat-free",
-              "g": 450
-            },
-            {
               "food": "strawberries",
               "g": 209
+            },
+            {
+              "food": "fage-bestself-0",
+              "g": 250
+            },
+            {
+              "food": "honey",
+              "g": 25
             }
           ],
           "time": "22:30",

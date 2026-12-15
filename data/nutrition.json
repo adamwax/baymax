@@ -9275,10 +9275,10 @@
   },
   {
     "date": "2026-12-14",
-    "kcal": 525,
-    "protein": 34,
-    "carbs": 41,
-    "fat": 23,
+    "kcal": 1330,
+    "protein": 114,
+    "carbs": 111,
+    "fat": 38,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -9289,6 +9289,22 @@
         "protein": 34,
         "carbs": 41,
         "fat": 23
+      },
+      {
+        "desc": "~15:15 Clean Plate Meal Prep (Glassboro) Chicken Flex Bowl REPLACING the planned lamb lunch, eaten in two halves: jasmine rice, double chicken (base + extra), no default toppings, + broccoli, spinach, grape tomatoes, jalapeños; teriyaki on the side, used. ESTIMATE (no published nutrition): ~9 oz cooked chicken ~430/72P/0C/10F + jasmine rice ~1 cup cooked ~205/4P/45C/0F + veg ~40/3P/7C/0F + teriyaki side ~75/1P/16C/0F + grill oil ~45/5F.",
+        "at": "2026-12-14T15:15",
+        "kcal": 795,
+        "protein": 80,
+        "carbs": 68,
+        "fat": 15
+      },
+      {
+        "desc": "~16:30 Bloom Sparkling Energy, 12 fl oz can (label: 10 kcal, 0g sugar, 180 mg caffeine). Pre-lift, in place of the grapes.",
+        "at": "2026-12-14T16:30",
+        "kcal": 10,
+        "protein": 0,
+        "carbs": 2,
+        "fat": 0
       }
     ],
     "notes": ""
