@@ -9275,10 +9275,10 @@
   },
   {
     "date": "2026-12-14",
-    "kcal": 1453,
-    "protein": 134,
-    "carbs": 120,
-    "fat": 38,
+    "kcal": 1926,
+    "protein": 162,
+    "carbs": 159,
+    "fat": 60,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -9320,6 +9320,31 @@
         "protein": 20,
         "carbs": 9,
         "fat": 0
+      },
+      {
+        "desc": "21:39 Turkey bolognese (Barilla penne) per the plan: 45g Pasta, wheat, dry (penne/spaghetti) + 100g Rao's Homemade Marinara + 110g Empire Kosher ground turkey 85/15, raw.",
+        "at": "2026-12-14T21:39",
+        "items": [
+          {
+            "food": "pasta-dry",
+            "g": 45,
+            "at": "2026-12-14T21:39"
+          },
+          {
+            "food": "marinara-raos",
+            "g": 100,
+            "at": "2026-12-14T21:39"
+          },
+          {
+            "food": "ground-turkey-empire-85",
+            "g": 110,
+            "at": "2026-12-14T21:39"
+          }
+        ],
+        "kcal": 473,
+        "protein": 28,
+        "carbs": 39,
+        "fat": 22
       }
     ],
     "notes": ""
