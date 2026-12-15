@@ -9373,5 +9373,42 @@
       }
     ],
     "notes": "Walk after dinner done indoors (rain). Chicken pack NOT cooked."
+  },
+  {
+    "date": "2026-12-15",
+    "kcal": 718,
+    "protein": 36,
+    "carbs": 77,
+    "fat": 29,
+    "meals": [],
+    "method": "reported-as-eaten. DAY OPEN.",
+    "deviations": [
+      {
+        "desc": "13:43 Teriyaki turkey rice bowl per the plan: 241g Ben's Original Ready Rice Jasmine (microwave pouch, 8.5 oz) + 150g Empire Kosher ground turkey 85/15, raw + 30g Kikkoman Teriyaki Marinade & Sauce.",
+        "at": "2026-12-15T13:43",
+        "items": [
+          {
+            "food": "ready-rice-jasmine",
+            "g": 241,
+            "at": "2026-12-15T13:43"
+          },
+          {
+            "food": "ground-turkey-empire-85",
+            "g": 150,
+            "at": "2026-12-15T13:43"
+          },
+          {
+            "food": "teriyaki-kikkoman",
+            "g": 30,
+            "at": "2026-12-15T13:43"
+          }
+        ],
+        "kcal": 718,
+        "protein": 36,
+        "carbs": 77,
+        "fat": 29
+      }
+    ],
+    "notes": ""
   }
 ]
