@@ -1331,6 +1331,27 @@
     "notes": "TJ's ground turkey BREAST is the 99/1 grind - much leaner than generic 93/7 ground turkey (170 kcal). Bought 8/26 as a focaccia-melt replacement."
   },
   {
+    "id": "ground-turkey-empire-85",
+    "name": "Empire Kosher ground turkey 85/15, raw",
+    "store": "shoprite",
+    "fdcType": "label",
+    "weighed": "raw",
+    "per100g": {
+      "kcal": 210,
+      "protein": 18.5,
+      "fat": 15,
+      "carbs": 0,
+      "fiber": 0
+    },
+    "allergyChecked": "2026-12-14",
+    "shelfLife": {
+      "fridgeDays": 2,
+      "freezerDays": 120,
+      "thawedDays": 2
+    },
+    "notes": "ESTIMATE from typical 85/15 ground turkey labels (~240 kcal / 21P / 17F per 4 oz); confirm against the Empire label. Plain turkey, no allergens. Pack size assumed 1 lb (454g), at the NJ house."
+  },
+  {
     "id": "ground-chicken",
     "name": "Natural ground chicken, ~92% lean, raw (Trader Joe's)",
     "store": "trader-joes",

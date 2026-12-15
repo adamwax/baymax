@@ -2506,6 +2506,17 @@
       "g": 283,
       "to": "fridge",
       "source": "chat"
+    },
+    {
+      "id": "k256",
+      "at": "2026-12-14T21:14",
+      "type": "buy",
+      "food": "ground-turkey-empire-85",
+      "g": 454,
+      "where": "fridge",
+      "est": true,
+      "source": "chat",
+      "note": "Adam has an Empire 85/15 pack at the NJ house; size assumed 1 lb"
     }
   ],
   "legacy": [

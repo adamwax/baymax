@@ -6218,15 +6218,15 @@
           "items": [
             {
               "food": "pasta-dry",
-              "g": 60
+              "g": 45
             },
             {
               "food": "marinara-raos",
               "g": 100
             },
             {
-              "food": "egg-eb-xl",
-              "g": 168
+              "food": "ground-turkey-empire-85",
+              "g": 150
             }
           ],
           "time": "20:45",
