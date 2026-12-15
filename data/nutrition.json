@@ -9275,12 +9275,12 @@
   },
   {
     "date": "2026-12-14",
-    "kcal": 1926,
-    "protein": 162,
-    "carbs": 159,
+    "kcal": 2203,
+    "protein": 190,
+    "carbs": 205,
     "fat": 60,
     "meals": [],
-    "method": "reported-as-eaten. DAY OPEN.",
+    "method": "reported-as-eaten. DAY CLOSED.",
     "deviations": [
       {
         "desc": "~11:00 High Grounds Coffee Roasters (Glassboro) REPLACING the planned Fage bowl. Large iced latte, skim, extra shot (~300g skim milk: ~100/10P/15C/0F) + breakfast sandwich on English muffin, double egg (2 fried eggs), cheddar slice, NO pork roll. ESTIMATE, no published nutrition: muffin 130/5P/25C/1F + 2 eggs cooked in butter 180/12P/1C/13F + cheddar ~1oz 115/7P/0C/9F.",
@@ -9345,8 +9345,33 @@
         "protein": 28,
         "carbs": 39,
         "fat": 22
+      },
+      {
+        "desc": "~23:45 Fage bowl nightcap (honey + strawberries) per the plan: 209g Strawberries + 250g Fage BestSelf 0% lactose-free plain Greek yogurt + 25g Honey.",
+        "at": "2026-12-14T23:45",
+        "items": [
+          {
+            "food": "strawberries",
+            "g": 209,
+            "at": "2026-12-14T23:45"
+          },
+          {
+            "food": "fage-bestself-0",
+            "g": 250,
+            "at": "2026-12-14T23:45"
+          },
+          {
+            "food": "honey",
+            "g": 25,
+            "at": "2026-12-14T23:45"
+          }
+        ],
+        "kcal": 277,
+        "protein": 28,
+        "carbs": 46,
+        "fat": 0
       }
     ],
-    "notes": ""
+    "notes": "Walk after dinner done indoors (rain). Chicken pack NOT cooked."
   }
 ]
