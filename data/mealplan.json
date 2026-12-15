@@ -6262,19 +6262,15 @@
       "slots": [
         {
           "slot": "breakfast",
-          "meal": "nj-fage-bowl-bs",
+          "meal": "nj-eggs-grapes-snack",
           "items": [
             {
-              "food": "fage-bestself-0",
-              "g": 250
+              "food": "egg-eb-xl",
+              "g": 168
             },
             {
-              "food": "honey",
-              "g": 25
-            },
-            {
-              "food": "granola-cascadian-blueberry",
-              "g": 30
+              "food": "grapes",
+              "g": 80
             },
             {
               "food": "strawberries",
@@ -6342,7 +6338,7 @@
           "items": [
             {
               "food": "chicken-breast-raw",
-              "g": 250
+              "g": 270
             },
             {
               "food": "pasta-dry",

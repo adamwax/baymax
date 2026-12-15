@@ -2517,6 +2517,16 @@
       "est": true,
       "source": "chat",
       "note": "Adam has an Empire 85/15 pack at the NJ house; size assumed 1 lb"
+    },
+    {
+      "id": "k257",
+      "at": "2026-12-15T13:05",
+      "type": "count",
+      "food": "fage-bestself-0",
+      "g": 0,
+      "where": "fridge",
+      "source": "chat",
+      "note": "Adam 12/15: out of yogurt (records said 941g)"
     }
   ],
   "legacy": [
