@@ -6345,16 +6345,16 @@
           "meal": "nj-chicken-rao-pasta",
           "items": [
             {
-              "food": "chicken-breast-raw",
-              "g": 270
-            },
-            {
               "food": "pasta-dry",
               "g": 80
             },
             {
               "food": "marinara-raos",
               "g": 100
+            },
+            {
+              "food": "ground-turkey-empire-85",
+              "g": 194
             }
           ],
           "time": "22:45",
@@ -6367,7 +6367,7 @@
           "items": [
             {
               "food": "fairlife-chocolate-2",
-              "g": 250
+              "g": 400
             }
           ],
           "time": "23:30",
