@@ -6336,7 +6336,7 @@
               "g": 380
             }
           ],
-          "time": "20:20",
+          "time": "22:45",
           "status": "planned",
           "gcal": "pifs8k8ldrss84gn7f4p89pvec"
         },
@@ -6357,7 +6357,7 @@
               "g": 100
             }
           ],
-          "time": "21:00",
+          "time": "22:45",
           "status": "planned",
           "gcal": "qtqdc7n63ttgm4rscel8ivd4pk"
         },
@@ -6366,15 +6366,11 @@
           "meal": "nj-fairlife-granola-nightcap",
           "items": [
             {
-              "food": "granola-cascadian-blueberry",
-              "g": 40
-            },
-            {
               "food": "fairlife-chocolate-2",
-              "g": 400
+              "g": 250
             }
           ],
-          "time": "22:45",
+          "time": "23:30",
           "status": "planned",
           "gcal": "phankn13j6omr1g322mbu58jhc"
         }
