@@ -10,7 +10,7 @@ enum Palette {
 }
 
 /// mDNS hostname, not an IP — the Mac's DHCP lease rotates and a hardcoded IP silently breaks sync.
-let defaultServerURL = "http://Adams-MacBook-Air.local:4321"
+let defaultServerURL = "http://Adams-MacBook-Pro.local:4321"
 
 /// The app saves the last /v1/tracker response here; the widget falls back to it
 /// when it can't reach the Mac itself (widgets don't get the app's local-network access).
