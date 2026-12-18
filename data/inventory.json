@@ -2549,6 +2549,88 @@
       "est": true,
       "source": "chat",
       "note": "photo 12/15: opened 52oz bottle, level unknown"
+    },
+    {
+      "id": "k260",
+      "at": "2026-12-16T23:32",
+      "type": "count",
+      "food": "fairlife-milk-fat-free",
+      "g": 0,
+      "where": "fridge",
+      "source": "chat",
+      "note": "Adam 12/16: none left"
+    },
+    {
+      "id": "k261",
+      "at": "2026-12-17T14:02",
+      "type": "buy",
+      "food": "fage-bestself-0",
+      "g": 1814,
+      "where": "fridge",
+      "est": true,
+      "source": "chat",
+      "note": "Adam 12/17: \"2 yogurt tubs\"; assumed the usual 2x 32 oz Fage BestSelf 0%"
+    },
+    {
+      "id": "k262",
+      "at": "2026-12-17T14:02",
+      "type": "buy",
+      "food": "fairlife-milk-fat-free",
+      "g": 3080,
+      "where": "fridge",
+      "est": true,
+      "source": "chat",
+      "note": "Adam 12/17: \"2 fairlifes\"; assumed the usual 2x 52 oz fat-free"
+    },
+    {
+      "id": "k263",
+      "at": "2026-12-17T14:02",
+      "type": "buy",
+      "food": "chobani-20g-strawberry",
+      "g": 2368,
+      "where": "fridge",
+      "est": true,
+      "source": "chat",
+      "note": "Adam 12/17: \"2 chobani 4 packs\" (8 drinks); flavor unstated, same macros"
+    },
+    {
+      "id": "k264",
+      "at": "2026-12-18T10:18",
+      "type": "toss",
+      "food": "chicken-breast-raw",
+      "g": 250,
+      "lot": "k251",
+      "source": "chat",
+      "note": "thawed 12/11, past use-by 12/13"
+    },
+    {
+      "id": "k265",
+      "at": "2026-12-18T10:18",
+      "type": "move",
+      "food": "chicken-breast-raw",
+      "g": 250,
+      "where": "freezer",
+      "to": "fridge",
+      "source": "chat"
+    },
+    {
+      "id": "k266",
+      "at": "2026-12-18T14:06",
+      "type": "count",
+      "food": "beef-chuck-steak",
+      "g": 270,
+      "where": "fridge",
+      "source": "chat",
+      "note": "ShopRite glatt kosher chuck shoulder steak tray, 0.595 lb label, sell-by 12/14, already thawed (photo IMG_5723)"
+    },
+    {
+      "id": "k267",
+      "at": "2026-12-18T14:27",
+      "type": "toss",
+      "food": "beef-chuck-steak",
+      "g": 60,
+      "source": "chat",
+      "note": "cooked leftover chunk from 12/18 lunch, not saved"
     }
   ],
   "legacy": [

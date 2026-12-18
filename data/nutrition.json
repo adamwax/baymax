@@ -9644,5 +9644,70 @@
       }
     ],
     "notes": ""
+  },
+  {
+    "date": "2026-12-18",
+    "kcal": 800,
+    "protein": 72,
+    "carbs": 70,
+    "fat": 26,
+    "meals": [],
+    "method": "reported-as-eaten. DAY OPEN.",
+    "deviations": [
+      {
+        "desc": "~10:30 Fage bowl (honey only today) per the plan: 250g Fage BestSelf 0% lactose-free plain Greek yogurt + 25g Honey.",
+        "at": "2026-12-18T10:30",
+        "items": [
+          {
+            "food": "fage-bestself-0",
+            "g": 250,
+            "at": "2026-12-18T10:30"
+          },
+          {
+            "food": "honey",
+            "g": 25,
+            "at": "2026-12-18T10:30"
+          }
+        ],
+        "kcal": 209,
+        "protein": 27,
+        "carbs": 29,
+        "fat": 0
+      },
+      {
+        "desc": "14:06 Chuck steak, rice + side salad per the plan: 210g Beef top chuck steak, boneless, raw (ShopRite) + 119g Ben's Original Ready Rice Jasmine (microwave pouch, 8.5 oz) + 20g Kikkoman Teriyaki Marinade & Sauce. Left ~60g raw-equivalent (~45g cooked chunk) on the plate (photo IMG_5724); rice scraps negligible.",
+        "at": "2026-12-18T14:06",
+        "items": [
+          {
+            "food": "beef-chuck-steak",
+            "g": 210,
+            "at": "2026-12-18T14:06"
+          },
+          {
+            "food": "ready-rice-jasmine",
+            "g": 119,
+            "at": "2026-12-18T14:06"
+          },
+          {
+            "food": "teriyaki-kikkoman",
+            "g": 20,
+            "at": "2026-12-18T14:06"
+          }
+        ],
+        "kcal": 581,
+        "protein": 45,
+        "carbs": 39,
+        "fat": 26
+      },
+      {
+        "desc": "~14:06 Bloom Sparkling Energy, Shirley Temple, 12 fl oz can (label: 10 kcal, 0g sugar, 180 mg caffeine), with lunch.",
+        "at": "2026-12-18T14:06",
+        "kcal": 10,
+        "protein": 0,
+        "carbs": 2,
+        "fat": 0
+      }
+    ],
+    "notes": ""
   }
 ]
