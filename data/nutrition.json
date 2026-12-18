@@ -9376,10 +9376,10 @@
   },
   {
     "date": "2026-12-15",
-    "kcal": 942,
-    "protein": 58,
-    "carbs": 97,
-    "fat": 35,
+    "kcal": 1721,
+    "protein": 106,
+    "carbs": 162,
+    "fat": 70,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -9427,6 +9427,220 @@
         "protein": 22,
         "carbs": 20,
         "fat": 6
+      },
+      {
+        "desc": "22:45 Chicken + Rao's pasta per the plan: 80g Pasta, wheat, dry (penne/spaghetti) + 100g Rao's Homemade Marinara + 194g Empire Kosher ground turkey 85/15, raw.",
+        "at": "2026-12-15T22:45",
+        "items": [
+          {
+            "food": "pasta-dry",
+            "g": 80,
+            "at": "2026-12-15T22:45"
+          },
+          {
+            "food": "marinara-raos",
+            "g": 100,
+            "at": "2026-12-15T22:45"
+          },
+          {
+            "food": "ground-turkey-empire-85",
+            "g": 194,
+            "at": "2026-12-15T22:45"
+          }
+        ],
+        "kcal": 779,
+        "protein": 48,
+        "carbs": 65,
+        "fat": 35
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "date": "2026-12-16",
+    "kcal": 1712,
+    "protein": 143,
+    "carbs": 168,
+    "fat": 55,
+    "meals": [],
+    "method": "reported-as-eaten. DAY OPEN.",
+    "deviations": [
+      {
+        "desc": "Morning: Starbucks espresso with cream (estimate: splash of cream, about 60 kcal).",
+        "at": "2026-12-16T13:00",
+        "kcal": 60,
+        "protein": 1,
+        "carbs": 1,
+        "fat": 6
+      },
+      {
+        "desc": "13:40 Breakfast bowl: 1 Chobani 20g Protein Vanilla cup (150g) + 20g Cascadian Farm No Added Sugar Blueberry Vanilla Granola + 10g honey (flavored cup, so less honey than 10:1).",
+        "at": "2026-12-16T13:40",
+        "items": [
+          {
+            "food": "chobani-20g-vanilla-cup",
+            "g": 150,
+            "at": "2026-12-16T13:40"
+          },
+          {
+            "food": "granola-cascadian-blueberry",
+            "g": 20,
+            "at": "2026-12-16T13:40"
+          },
+          {
+            "food": "honey",
+            "g": 10,
+            "at": "2026-12-16T13:40"
+          }
+        ],
+        "kcal": 254,
+        "protein": 22,
+        "carbs": 30,
+        "fat": 6
+      },
+      {
+        "desc": "15:35 Pre-lift meal at home: 241g Ben's Original Ready Rice Jasmine (whole pouch) + 3 Eggland's Best XL eggs, fried over-medium (~1 tsp fat, not logged) + 30g Kikkoman teriyaki. Replaced lunch and pre-lift grapes; Chick-fil-A moved to after the lift.",
+        "at": "2026-12-16T15:35",
+        "items": [
+          {
+            "food": "ready-rice-jasmine",
+            "g": 241,
+            "at": "2026-12-16T15:35"
+          },
+          {
+            "food": "egg-eb-xl",
+            "g": 168,
+            "at": "2026-12-16T15:35"
+          },
+          {
+            "food": "teriyaki-kikkoman",
+            "g": 30,
+            "at": "2026-12-16T15:35"
+          }
+        ],
+        "kcal": 613,
+        "protein": 30,
+        "carbs": 77,
+        "fat": 20
+      },
+      {
+        "desc": "~20:00 Post-lift Chick-fil-A (restaurant, macros only): 12-count grilled nuggets (CFA published ~200 kcal / 38P / 4.5F / 2C) + half a honey mustard packet (~14g, ~25 kcal). No fries. Grilled chosen over fried because of the peanut allergy (CFA fries its regular chicken in peanut oil).",
+        "at": "2026-12-16T20:00",
+        "kcal": 225,
+        "protein": 38,
+        "carbs": 8,
+        "fat": 5
+      },
+      {
+        "desc": "~20:15 Post-lift: 276g Fairlife ultra-filtered chocolate milk, reduced fat 2% (instead of the planned fat-free glass). More chocolate Fairlife later as the nightcap.",
+        "at": "2026-12-16T20:15",
+        "items": [
+          {
+            "food": "fairlife-chocolate-2",
+            "g": 276,
+            "at": "2026-12-16T20:15"
+          }
+        ],
+        "kcal": 155,
+        "protein": 14,
+        "carbs": 14,
+        "fat": 5
+      },
+      {
+        "desc": "~20:30 More chocolate Fairlife: 231g Fairlife ultra-filtered chocolate milk, reduced fat 2%.",
+        "at": "2026-12-16T20:30",
+        "items": [
+          {
+            "food": "fairlife-chocolate-2",
+            "g": 231,
+            "at": "2026-12-16T20:30"
+          }
+        ],
+        "kcal": 129,
+        "protein": 12,
+        "carbs": 12,
+        "fat": 4
+      },
+      {
+        "desc": "~21:00 Finished the chocolate Fairlife: remaining ~493g Fairlife ultra-filtered chocolate milk, reduced fat 2% (bottle now empty; amount = lot remainder, not weighed). No dinner; going to bed.",
+        "at": "2026-12-16T21:00",
+        "items": [
+          {
+            "food": "fairlife-chocolate-2",
+            "g": 493,
+            "at": "2026-12-16T21:00"
+          }
+        ],
+        "kcal": 276,
+        "protein": 26,
+        "carbs": 26,
+        "fat": 9
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "date": "2026-12-17",
+    "kcal": 1898,
+    "protein": 178,
+    "carbs": 176,
+    "fat": 45,
+    "meals": [],
+    "method": "reported-as-eaten. DAY OPEN.",
+    "deviations": [
+      {
+        "desc": "~13:20 Clean Plate Meal Prep (Glassboro) chicken bowl, Toast order #42 ($21.84), picked up ~13:15: jasmine rice + chicken (receipt lists Chicken twice → treated as double chicken, same as 12/14) + edamame, grape tomatoes, carrots + teriyaki. ESTIMATE (no published nutrition): ~9 oz cooked chicken ~430/72P/0C/10F + jasmine rice ~1 cup cooked ~205/4P/45C/0F + edamame ~1/4 cup ~50/4P/4C/2F + tomatoes/carrots ~25/1P/5C/0F + teriyaki ~75/1P/16C/0F + grill oil ~45/5F.",
+        "at": "2026-12-17T13:20",
+        "kcal": 830,
+        "protein": 82,
+        "carbs": 70,
+        "fat": 17
+      },
+      {
+        "desc": "~13:45 Bloom Sparkling Energy, Shirley Temple, 12 fl oz can (label: 10 kcal, 0g sugar, 180 mg caffeine).",
+        "at": "2026-12-17T13:45",
+        "kcal": 10,
+        "protein": 0,
+        "carbs": 2,
+        "fat": 0
+      },
+      {
+        "desc": "~20:00 Aloha Poke Glassboro (restaurant, macros only, estimate): double shrimp bowl on full white rice + edamame, cucumber, sweet corn, pineapple, scallions, spicy mayo, crispy onions. No krab/furikake/ponzu/eel sauce/roe/nuts/avocado; fish allergy flagged at the counter. Est: rice ~260, 2x shrimp ~200/46P, edamame ~50/5P, veg+pineapple ~55, spicy mayo ~150, crispy onions ~55.",
+        "at": "2026-12-17T20:00",
+        "kcal": 775,
+        "protein": 58,
+        "carbs": 81,
+        "fat": 25
+      },
+      {
+        "desc": "~23:05 Nightcap part 1: 1 Chobani 20g Protein drink, Strawberries & Cream (10 fl oz, 296g).",
+        "at": "2026-12-17T23:05",
+        "items": [
+          {
+            "food": "chobani-20g-strawberry",
+            "g": 296,
+            "at": "2026-12-17T23:05"
+          }
+        ],
+        "kcal": 170,
+        "protein": 20,
+        "carbs": 14,
+        "fat": 3
+      },
+      {
+        "desc": "~23:20 Nightcap part 2: 350g Fairlife ultra-filtered milk, fat free (no granola, bed in 30 min).",
+        "at": "2026-12-17T23:20",
+        "items": [
+          {
+            "food": "fairlife-milk-fat-free",
+            "g": 350,
+            "at": "2026-12-17T23:20"
+          }
+        ],
+        "kcal": 113,
+        "protein": 18,
+        "carbs": 9,
+        "fat": 0
       }
     ],
     "notes": ""
