@@ -14680,6 +14680,96 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "type": "push",
+      "exercises": [
+        {
+          "name": "Bench Press",
+          "sets": [
+            {
+              "lb": 175,
+              "reps": [
+                6,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Unilateral Tricep Pushdown",
+          "sets": [
+            {
+              "lb": 37,
+              "reps": [
+                10,
+                9
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "type": "legs",
+      "gym": "la fitness glassboro",
+      "notes": "Lower B (volume), cut wk 3, ~5 PM (moved from Mon 12/15, missed for work). Pre-lift: 241g jasmine rice + 3 fried eggs + teriyaki ~3:35. Post-lift: CFA 12-ct grilled nuggets.",
+      "exercises": [
+        {
+          "name": "Hack Squat",
+          "sets": [
+            {
+              "lb": 190,
+              "reps": [
+                10,
+                8,
+                5
+              ]
+            }
+          ],
+          "notes": "Hammer Strength Linear Hack Press, plates only (sled not counted)."
+        },
+        {
+          "name": "Leg Press Calf Raises",
+          "sets": [
+            {
+              "lb": 450,
+              "reps": [
+                10,
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Hamstring Curl",
+          "sets": [
+            {
+              "lb": 145,
+              "reps": [
+                10,
+                10,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Unilateral Leg Extension",
+          "sets": [
+            {
+              "lb": 120,
+              "reps": [
+                12,
+                12,
+                8
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

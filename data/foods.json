@@ -2674,7 +2674,12 @@
     "shelfLife": {
       "fridgeDays": 10
     },
-    "notes": "ESTIMATE from the standard Fairlife chocolate 2% label (140 kcal / 13P / 4.5F / 13C per 240 mL); confirm on the bottle. 52 oz bottle seen in the NJ kitchen fridge 12/15."
+    "notes": "ESTIMATE from the standard Fairlife chocolate 2% label (140 kcal / 13P / 4.5F / 13C per 240 mL); confirm on the bottle. 52 oz bottle seen in the NJ kitchen fridge 12/15.",
+    "shoprite": {
+      "sku": "00856312002795",
+      "g": 1538,
+      "name": "Fairlife Chocolate 2% Reduced Fat Ultra-Filtered Milk, 52 fl oz"
+    }
   },
   {
     "id": "fairlife-milk-fat-free",
@@ -2807,5 +2812,24 @@
       "pantryDays": 365
     },
     "notes": "Cooking oil. REFINED avocado oil is explicitly OK in profile.diet (the avocado fruit is not). Adam pours without measuring: log ~7g (~1/2 Tbsp absorbed) for a pan-sear unless he says otherwise."
+  },
+  {
+    "id": "chobani-20g-vanilla-cup",
+    "name": "Chobani 20g Protein yogurt cup, Vanilla (5.3 oz)",
+    "brand": "Chobani",
+    "fdcType": "label",
+    "weighed": "each",
+    "unitG": 150,
+    "per100g": {
+      "kcal": 93.3,
+      "protein": 13.3,
+      "fat": 2,
+      "carbs": 6,
+      "fiber": 0
+    },
+    "shelfLife": {
+      "fridgeDays": 14
+    },
+    "notes": "est per cup ~140 kcal / 20P / 3F / 9C (Chobani 20g Protein line); panel not read. Pre-sweetened, so only a ~5-10g honey drizzle, not 10:1. Allergy: standard ingredients are dairy-based (ultra-filtered milk, cream, vanilla, sweetener), no nut/legume/fish; read the label once to confirm."
   }
 ]
