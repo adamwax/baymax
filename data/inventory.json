@@ -2631,6 +2631,16 @@
       "g": 60,
       "source": "chat",
       "note": "cooked leftover chunk from 12/18 lunch, not saved"
+    },
+    {
+      "id": "k268",
+      "at": "2026-12-19T22:38",
+      "type": "count",
+      "food": "ground-beef-85",
+      "g": 635,
+      "where": "fridge",
+      "source": "chat",
+      "note": "1.4 lb pack found in NJ fridge 12/19; purchase/thaw date unknown, treat as use-by soon"
     }
   ],
   "legacy": [

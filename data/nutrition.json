@@ -9376,10 +9376,10 @@
   },
   {
     "date": "2026-12-15",
-    "kcal": 1721,
-    "protein": 106,
-    "carbs": 162,
-    "fat": 70,
+    "kcal": 1945,
+    "protein": 127,
+    "carbs": 183,
+    "fat": 77,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -9452,6 +9452,21 @@
         "protein": 48,
         "carbs": 65,
         "fat": 35
+      },
+      {
+        "desc": "23:30 Nightcap (backfilled 12/20): 400g Fairlife ultra-filtered chocolate milk, reduced fat 2% (lactose free). Reported in chat (commit 1b21850) but never written to nutrition.json.",
+        "at": "2026-12-15T23:30",
+        "items": [
+          {
+            "food": "fairlife-chocolate-2",
+            "g": 400,
+            "at": "2026-12-15T23:30"
+          }
+        ],
+        "kcal": 224,
+        "protein": 21,
+        "carbs": 21,
+        "fat": 7
       }
     ],
     "notes": ""
@@ -9647,10 +9662,10 @@
   },
   {
     "date": "2026-12-18",
-    "kcal": 800,
-    "protein": 72,
-    "carbs": 70,
-    "fat": 26,
+    "kcal": 1840,
+    "protein": 111,
+    "carbs": 114,
+    "fat": 29,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -9706,6 +9721,148 @@
         "protein": 0,
         "carbs": 2,
         "fat": 0
+      },
+      {
+        "desc": "18:53 Pre-lift fruit (fast carbs) per the plan: 100g Grapes, red or black seedless, raw.",
+        "at": "2026-12-18T18:53",
+        "items": [
+          {
+            "food": "grapes",
+            "g": 100,
+            "at": "2026-12-18T18:53"
+          }
+        ],
+        "kcal": 69,
+        "protein": 1,
+        "carbs": 18,
+        "fat": 0
+      },
+      {
+        "desc": "18:53 Chobani 20g protein drink per the plan: 296g Chobani 20g Protein drink, Strawberries & Cream (10 fl oz).",
+        "at": "2026-12-18T18:53",
+        "items": [
+          {
+            "food": "chobani-20g-strawberry",
+            "g": 296,
+            "at": "2026-12-18T18:53"
+          }
+        ],
+        "kcal": 170,
+        "protein": 20,
+        "carbs": 14,
+        "fat": 3
+      },
+      {
+        "desc": "19:01 Fairlife glass (20P) per the plan: 350g Fairlife ultra-filtered milk, fat free (lactose free).",
+        "at": "2026-12-18T19:01",
+        "items": [
+          {
+            "food": "fairlife-milk-fat-free",
+            "g": 350,
+            "at": "2026-12-18T19:01"
+          }
+        ],
+        "kcal": 113,
+        "protein": 18,
+        "carbs": 9,
+        "fat": 0
+      },
+      {
+        "desc": "~21:00-01:00 Girard Christmas party: ~8 shots Captain Morgan Original Spiced (1.5 fl oz, 70 proof; ~86 kcal each, ~12g ethanol each) + 2 Coke Zero (0 kcal). No party food reported (no cookies). Dinner (chicken + Rao penne) skipped; thawed chicken carried to 12/19. Alcohol kcal are not in P/C/F.",
+        "at": "2026-12-18T22:30",
+        "kcal": 688,
+        "protein": 0,
+        "carbs": 3,
+        "fat": 0
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "date": "2026-12-19",
+    "kcal": 2357,
+    "protein": 154,
+    "carbs": 272,
+    "fat": 70,
+    "meals": [],
+    "method": "reported-as-eaten. DAY OPEN.",
+    "deviations": [
+      {
+        "desc": "11:30 Fage bowl (honey, granola, fruit) per the plan: 250g Fage BestSelf 0% lactose-free plain Greek yogurt + 25g Honey.",
+        "at": "2026-12-19T11:30",
+        "items": [
+          {
+            "food": "fage-bestself-0",
+            "g": 250,
+            "at": "2026-12-19T11:30"
+          },
+          {
+            "food": "honey",
+            "g": 25,
+            "at": "2026-12-19T11:30"
+          }
+        ],
+        "kcal": 209,
+        "protein": 27,
+        "carbs": 29,
+        "fat": 0
+      },
+      {
+        "desc": "13:15 Chicken + Rao's pasta per the plan: 230g Chicken breast, boneless skinless, raw + 70g Pasta, wheat, dry (penne/spaghetti) + 70g Rao's Homemade Marinara. Pasta assumed 70g dry as planned; 20g raw chicken left from the thawed pack.",
+        "at": "2026-12-19T13:15",
+        "items": [
+          {
+            "food": "chicken-breast-raw",
+            "g": 230,
+            "at": "2026-12-19T13:15"
+          },
+          {
+            "food": "pasta-dry",
+            "g": 70,
+            "at": "2026-12-19T13:15"
+          },
+          {
+            "food": "marinara-raos",
+            "g": 70,
+            "at": "2026-12-19T13:15"
+          }
+        ],
+        "kcal": 588,
+        "protein": 62,
+        "carbs": 56,
+        "fat": 11
+      },
+      {
+        "desc": "~17:30 Lincoln Financial Field (Eagles vs Seahawks): 2 Dietz & Watson stadium franks (photo IMG_5731) on large rolls, one with ketchup (~17g), one with sweet relish (~30g). Adam says they were not the long 1/4-lb dog, so using D&W Philadelphia Eagles Beef Franks (75g: 200 kcal/9P/1C/17F each, dietzandwatson.com). Roll ESTIMATE ~60g ~160/5P/29C/2F each. Ketchup ~19/5C, relish ~40/10C. Total ~780/28P/75C/38F.",
+        "at": "2026-12-19T17:30",
+        "kcal": 780,
+        "protein": 28,
+        "carbs": 75,
+        "fat": 38
+      },
+      {
+        "desc": "~17:15 5 bites of a stadium soft pretzel, ~1/3 of a 5.5 oz pretzel (~488 kcal/12P/101C/3F whole, generic stadium figure; Aramark publishes none). ESTIMATE.",
+        "at": "2026-12-19T17:15",
+        "kcal": 170,
+        "protein": 4,
+        "carbs": 35,
+        "fat": 2
+      },
+      {
+        "desc": "Wawa Cookies & Cream milk, 16 fl oz bottle. LABEL (Adam read it): 470 kcal. Macros scaled from 3rd-party 16 oz labels (~14P/14F), carbs by difference.",
+        "at": "2026-12-19T19:00",
+        "kcal": 470,
+        "protein": 14,
+        "carbs": 72,
+        "fat": 14
+      },
+      {
+        "desc": "Quest Tortilla Style Protein Chips, Loaded Taco, 1 bag 32g (questnutrition.com: 140 kcal, 19P, 5C, 5F).",
+        "at": "2026-12-19T19:30",
+        "kcal": 140,
+        "protein": 19,
+        "carbs": 5,
+        "fat": 5
       }
     ],
     "notes": ""

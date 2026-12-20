@@ -14770,6 +14770,82 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-18",
+      "type": "upper",
+      "gym": "la fitness glassboro",
+      "notes": "Upper B (volume), cut wk 3, ~5 PM. Incline fly skipped again. Incline DB 65s x10 top set (+5/side vs 12/11). Skulls +10 lb.",
+      "exercises": [
+        {
+          "name": "Incline DB Press",
+          "sets": [
+            {
+              "lb": 65,
+              "perSide": true,
+              "reps": [
+                10,
+                9,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Chest-Supported Row",
+          "sets": [
+            {
+              "lb": 170,
+              "reps": [
+                10,
+                6,
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "name": "DB Lateral Raise",
+          "sets": [
+            {
+              "lb": 25,
+              "perSide": true,
+              "reps": [
+                15,
+                15,
+                13
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Unilateral DB Curl",
+          "sets": [
+            {
+              "lb": 30,
+              "perSide": true,
+              "reps": [
+                10,
+                10,
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "name": "EZ Bar Skull Crusher",
+          "sets": [
+            {
+              "lb": 70,
+              "reps": [
+                12,
+                12,
+                8
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
