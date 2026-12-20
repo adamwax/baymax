@@ -6580,7 +6580,8 @@
               "food": "granola-cascadian-blueberry",
               "g": 30
             }
-          ]
+          ],
+          "gcal": "070g06l6mkpdeu2esr5n0v7vrk"
         },
         {
           "slot": "lunch",
@@ -6600,7 +6601,8 @@
               "food": "marinara-raos",
               "g": 120
             }
-          ]
+          ],
+          "gcal": "ikbo0p8aqlm3k1f61g8q3s2sd4"
         },
         {
           "slot": "post-lift",
@@ -6612,7 +6614,8 @@
               "food": "chobani-20g-strawberry",
               "count": 1
             }
-          ]
+          ],
+          "gcal": "t13lu9cdh7ck61hkfc9fqjg77k"
         },
         {
           "slot": "dinner",
@@ -6632,7 +6635,8 @@
               "food": "honey",
               "g": 15
             }
-          ]
+          ],
+          "gcal": "qeagkb9j5594psg1toe859328k"
         },
         {
           "slot": "nightcap",
@@ -6648,7 +6652,8 @@
               "food": "granola-cascadian-blueberry",
               "g": 50
             }
-          ]
+          ],
+          "gcal": "3i3egqs4m9uq89cq25ilhkldvg"
         }
       ]
     }
