@@ -2641,6 +2641,16 @@
       "where": "fridge",
       "source": "chat",
       "note": "1.4 lb pack found in NJ fridge 12/19; purchase/thaw date unknown, treat as use-by soon"
+    },
+    {
+      "id": "k269",
+      "at": "2026-12-20T11:18",
+      "type": "move",
+      "food": "chicken-breast-raw",
+      "g": 178,
+      "where": "freezer",
+      "to": "fridge",
+      "source": "chat"
     }
   ],
   "legacy": [

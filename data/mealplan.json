@@ -6557,6 +6557,100 @@
           "gcal": "gd62kgl9osqud5n52p5bgf7d54"
         }
       ]
+    },
+    {
+      "date": "2026-12-20",
+      "lift": true,
+      "slots": [
+        {
+          "slot": "breakfast",
+          "meal": "nj-fage-bowl-bs",
+          "time": "11:30",
+          "status": "planned",
+          "items": [
+            {
+              "food": "fage-bestself-0",
+              "g": 250
+            },
+            {
+              "food": "honey",
+              "g": 25
+            },
+            {
+              "food": "granola-cascadian-blueberry",
+              "g": 30
+            }
+          ]
+        },
+        {
+          "slot": "lunch",
+          "meal": "nj-bolognese-cut",
+          "time": "13:45",
+          "status": "planned",
+          "items": [
+            {
+              "food": "ground-beef-85",
+              "g": 150
+            },
+            {
+              "food": "pasta-dry",
+              "g": 70
+            },
+            {
+              "food": "marinara-raos",
+              "g": 120
+            }
+          ]
+        },
+        {
+          "slot": "post-lift",
+          "meal": "chobani-drink-snack",
+          "time": "17:30",
+          "status": "planned",
+          "items": [
+            {
+              "food": "chobani-20g-strawberry",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "slot": "dinner",
+          "meal": "nj-honey-garlic-chicken",
+          "time": "19:30",
+          "status": "planned",
+          "items": [
+            {
+              "food": "chicken-breast-raw",
+              "g": 198
+            },
+            {
+              "food": "pasta-dry",
+              "g": 90
+            },
+            {
+              "food": "honey",
+              "g": 15
+            }
+          ]
+        },
+        {
+          "slot": "nightcap",
+          "meal": "nj-fairlife-granola-nightcap",
+          "time": "21:30",
+          "status": "planned",
+          "items": [
+            {
+              "food": "fairlife-milk-fat-free",
+              "g": 350
+            },
+            {
+              "food": "granola-cascadian-blueberry",
+              "g": 50
+            }
+          ]
+        }
+      ]
     }
   ]
 }
