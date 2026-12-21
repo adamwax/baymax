@@ -9977,10 +9977,10 @@
   },
   {
     "date": "2026-12-21",
-    "kcal": 356,
-    "protein": 29,
-    "carbs": 52,
-    "fat": 6,
+    "kcal": 1057,
+    "protein": 64,
+    "carbs": 124,
+    "fat": 35,
     "meals": [],
     "method": "reported-as-eaten. DAY OPEN.",
     "deviations": [
@@ -10008,6 +10008,26 @@
         "protein": 29,
         "carbs": 52,
         "fat": 6
+      },
+      {
+        "desc": "13:39 Beef rice bowl per the plan: 150g Ground beef 85/15, raw + 241g Ben's Original Ready Rice Jasmine (microwave pouch, 8.5 oz).",
+        "at": "2026-12-21T13:39",
+        "items": [
+          {
+            "food": "ground-beef-85",
+            "g": 150,
+            "at": "2026-12-21T13:39"
+          },
+          {
+            "food": "ready-rice-jasmine",
+            "g": 241,
+            "at": "2026-12-21T13:39"
+          }
+        ],
+        "kcal": 701,
+        "protein": 35,
+        "carbs": 72,
+        "fat": 29
       }
     ],
     "notes": ""

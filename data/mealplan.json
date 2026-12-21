@@ -6677,7 +6677,7 @@
           "slot": "lunch",
           "meal": "nj-beef-rice-bowl-cut",
           "time": "13:45",
-          "status": "planned",
+          "status": "eaten",
           "items": [
             {
               "food": "ground-beef-85",
