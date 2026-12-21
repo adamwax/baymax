@@ -14846,6 +14846,69 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-20",
+      "type": "legs",
+      "gym": "la fitness glassboro",
+      "notes": "Lower A (heavy), ~5:30 PM. Pre-lift: Marino's flank steak panini ~3:30. Squat 265x3 (e1RM ~292), new top set. RDL and hamstring curl 2 sets (3rd blank); calf raises not done.",
+      "exercises": [
+        {
+          "name": "Squat",
+          "sets": [
+            {
+              "lb": 265,
+              "reps": [
+                3
+              ]
+            },
+            {
+              "lb": 230,
+              "reps": [
+                5,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Smith Machine RDL",
+          "sets": [
+            {
+              "lb": 180,
+              "reps": [
+                8,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Unilateral Leg Extension",
+          "sets": [
+            {
+              "lb": 125,
+              "reps": [
+                10,
+                10,
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Hamstring Curl",
+          "sets": [
+            {
+              "lb": 145,
+              "reps": [
+                10,
+                10
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

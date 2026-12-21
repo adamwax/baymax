@@ -9866,5 +9866,113 @@
       }
     ],
     "notes": ""
+  },
+  {
+    "date": "2026-12-20",
+    "kcal": 2219,
+    "protein": 174,
+    "carbs": 166,
+    "fat": 91,
+    "meals": [],
+    "method": "reported-as-eaten. DAY OPEN.",
+    "deviations": [
+      {
+        "desc": "11:29 Fage bowl (honey, granola, fruit) per the plan: 250g Fage BestSelf 0% lactose-free plain Greek yogurt + 25g Honey + 30g Cascadian Farm No Added Sugar Blueberry Vanilla Granola + 3g Cocoa powder, unsweetened. Sprinkle of cocoa powder (~3g).",
+        "at": "2026-12-20T11:29",
+        "items": [
+          {
+            "food": "fage-bestself-0",
+            "g": 250,
+            "at": "2026-12-20T11:29"
+          },
+          {
+            "food": "honey",
+            "g": 25,
+            "at": "2026-12-20T11:29"
+          },
+          {
+            "food": "granola-cascadian-blueberry",
+            "g": 30,
+            "at": "2026-12-20T11:29"
+          },
+          {
+            "food": "cocoa-powder",
+            "g": 3,
+            "at": "2026-12-20T11:29"
+          }
+        ],
+        "kcal": 341,
+        "protein": 30,
+        "carbs": 51,
+        "fat": 5
+      },
+      {
+        "desc": "12:45 Double shot of espresso at Crescent Moon (plain, no milk/sugar). USDA espresso ~1 kcal per 1 fl oz shot, ~63 mg caffeine each; double ~2 kcal, ~125 mg caffeine.",
+        "at": "2026-12-20T12:45",
+        "kcal": 2,
+        "protein": 0,
+        "carbs": 0,
+        "fat": 0
+      },
+      {
+        "desc": "15:30 Marino's of Mullica Hill flank steak panini, whole (both slices of bread) + ~3 pickle chips. Menu: marinated flank steak, sauteed red onion, cheddar, arugula, tomato, black pepper aioli on griddled sourdough. No published nutrition: ESTIMATED from photo (thick steak pile ~180g cooked, 2 large butter-griddled sourdough slices ~140g, ~1 slice cheddar, ~1 tbsp aioli, onions in oil). Replaces planned beef bolognese lunch. Allergy-clean per menu.",
+        "at": "2026-12-20T15:30",
+        "kcal": 1150,
+        "protein": 73,
+        "carbs": 88,
+        "fat": 52
+      },
+      {
+        "desc": "19:37 Chobani 20g protein drink per the plan: 296g Chobani 20g Protein drink, Strawberries & Cream (10 fl oz).",
+        "at": "2026-12-20T19:37",
+        "items": [
+          {
+            "food": "chobani-20g-strawberry",
+            "g": 296,
+            "at": "2026-12-20T19:37"
+          }
+        ],
+        "kcal": 170,
+        "protein": 20,
+        "carbs": 14,
+        "fat": 3
+      },
+      {
+        "desc": "20:50 Fairlife nightcap (eggs dropped): 324g Fairlife ultra-filtered milk, fat free (lactose free) (planned 300g).",
+        "at": "2026-12-20T20:50",
+        "items": [
+          {
+            "food": "fairlife-milk-fat-free",
+            "g": 324,
+            "at": "2026-12-20T20:50"
+          }
+        ],
+        "kcal": 105,
+        "protein": 17,
+        "carbs": 8,
+        "fat": 0
+      },
+      {
+        "desc": "22:03 Beef bolognese + broccoli per the plan: 175g Ground beef 85/15, raw + 100g Rao's Homemade Marinara.",
+        "at": "2026-12-20T22:03",
+        "items": [
+          {
+            "food": "ground-beef-85",
+            "g": 175,
+            "at": "2026-12-20T22:03"
+          },
+          {
+            "food": "marinara-raos",
+            "g": 100,
+            "at": "2026-12-20T22:03"
+          }
+        ],
+        "kcal": 451,
+        "protein": 34,
+        "carbs": 5,
+        "fat": 31
+      }
+    ],
+    "notes": ""
   }
 ]

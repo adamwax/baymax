@@ -6566,7 +6566,7 @@
           "slot": "breakfast",
           "meal": "nj-fage-bowl-bs",
           "time": "11:30",
-          "status": "planned",
+          "status": "eaten",
           "items": [
             {
               "food": "fage-bestself-0",
@@ -6587,7 +6587,7 @@
           "slot": "lunch",
           "meal": "nj-bolognese-cut",
           "time": "13:45",
-          "status": "planned",
+          "status": "skipped",
           "items": [
             {
               "food": "ground-beef-85",
@@ -6607,8 +6607,8 @@
         {
           "slot": "post-lift",
           "meal": "chobani-drink-snack",
-          "time": "17:30",
-          "status": "planned",
+          "time": "18:45",
+          "status": "eaten",
           "items": [
             {
               "food": "chobani-20g-strawberry",
@@ -6619,38 +6619,30 @@
         },
         {
           "slot": "dinner",
-          "meal": "nj-honey-garlic-chicken",
-          "time": "19:30",
-          "status": "planned",
+          "meal": "nj-bolognese-cut",
+          "time": "21:45",
+          "status": "eaten",
           "items": [
             {
-              "food": "chicken-breast-raw",
-              "g": 198
+              "food": "ground-beef-85",
+              "g": 175
             },
             {
-              "food": "pasta-dry",
-              "g": 90
-            },
-            {
-              "food": "honey",
-              "g": 15
+              "food": "marinara-raos",
+              "g": 100
             }
           ],
           "gcal": "qeagkb9j5594psg1toe859328k"
         },
         {
           "slot": "nightcap",
-          "meal": "nj-fairlife-granola-nightcap",
+          "meal": "nj-eggs-fairlife-snack",
           "time": "21:30",
-          "status": "planned",
+          "status": "eaten",
           "items": [
             {
               "food": "fairlife-milk-fat-free",
-              "g": 350
-            },
-            {
-              "food": "granola-cascadian-blueberry",
-              "g": 50
+              "g": 324
             }
           ],
           "gcal": "3i3egqs4m9uq89cq25ilhkldvg"
