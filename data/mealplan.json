@@ -6648,6 +6648,117 @@
           "gcal": "3i3egqs4m9uq89cq25ilhkldvg"
         }
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "lift": true,
+      "slots": [
+        {
+          "slot": "breakfast",
+          "meal": "nj-fage-bowl-bs",
+          "time": "10:00",
+          "status": "eaten",
+          "items": [
+            {
+              "food": "fage-bestself-0",
+              "g": 250
+            },
+            {
+              "food": "granola-cascadian-blueberry",
+              "g": 35
+            },
+            {
+              "food": "honey",
+              "g": 25
+            }
+          ]
+        },
+        {
+          "slot": "lunch",
+          "meal": "nj-beef-rice-bowl-cut",
+          "time": "13:45",
+          "status": "planned",
+          "items": [
+            {
+              "food": "ground-beef-85",
+              "g": 150
+            },
+            {
+              "food": "ready-rice-jasmine",
+              "g": 241
+            }
+          ],
+          "gcal": "ihepmjql4pn9hl3vmjduu4arlg"
+        },
+        {
+          "slot": "pre-lift",
+          "meal": "nj-prelift-fruit",
+          "time": "15:15",
+          "status": "planned",
+          "items": [
+            {
+              "food": "grapes",
+              "g": 100
+            }
+          ],
+          "gcal": "01bob3omv95a0lrqp3528vuehs"
+        },
+        {
+          "slot": "post-lift",
+          "meal": "chobani-drink-snack",
+          "time": "17:15",
+          "status": "planned",
+          "items": [
+            {
+              "food": "chobani-20g-strawberry",
+              "count": 1
+            },
+            {
+              "food": "egg-eb-xl",
+              "g": 168
+            }
+          ],
+          "gcal": "2hgqqua2cf666sc35dvkkas8mg"
+        },
+        {
+          "slot": "dinner",
+          "meal": "nj-chicken-rao-pasta",
+          "time": "19:30",
+          "status": "planned",
+          "items": [
+            {
+              "food": "chicken-breast-raw",
+              "g": 178
+            },
+            {
+              "food": "pasta-dry",
+              "g": 55
+            },
+            {
+              "food": "marinara-raos",
+              "g": 100
+            }
+          ],
+          "gcal": "5ps665vmd1fdhfa3ukrv8jahuo"
+        },
+        {
+          "slot": "nightcap",
+          "meal": "nj-fairlife-granola-nightcap",
+          "time": "22:00",
+          "status": "planned",
+          "items": [
+            {
+              "food": "fairlife-milk-fat-free",
+              "g": 400
+            },
+            {
+              "food": "granola-cascadian-blueberry",
+              "g": 25
+            }
+          ],
+          "gcal": "3de0uf0j8amcb9rfhul1i67obk"
+        }
+      ]
     }
   ]
 }
