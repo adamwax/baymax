@@ -10169,5 +10169,58 @@
       }
     ],
     "notes": "No meal plan drafted for 12/22. Lions Gate sandwich macros estimated from photo (no published nutrition). Dinner: beef + full rice pouch + Fairlife; 163g rice left over from the pre-lift pouch."
+  },
+  {
+    "date": "2026-12-23",
+    "kcal": 877,
+    "protein": 64,
+    "carbs": 117,
+    "fat": 18,
+    "meals": [],
+    "method": "reported-as-eaten.",
+    "deviations": [
+      {
+        "desc": "~11:00 Breakfast (no plan drafted for 12/23): 250g Fage BestSelf 0% + 25g honey + 40g Cascadian granola.",
+        "at": "2026-12-23T11:00",
+        "items": [
+          {
+            "food": "fage-bestself-0",
+            "g": 250,
+            "at": "2026-12-23T11:00"
+          },
+          {
+            "food": "honey",
+            "g": 25,
+            "at": "2026-12-23T11:00"
+          },
+          {
+            "food": "granola-cascadian-blueberry",
+            "g": 40,
+            "at": "2026-12-23T11:00"
+          }
+        ],
+        "kcal": 377,
+        "protein": 30,
+        "carbs": 56,
+        "fat": 6
+      },
+      {
+        "desc": "~15:45 (time est.; before Wawa) Clio Zero Sugar Greek yogurt bar, 1 bar (42g; flavor not given). Retailer label: 100 kcal / 7P / 6F; carbs est. Allergy note: Clio says the line also processes peanuts and tree nuts (cross-contact).",
+        "at": "2026-12-23T15:45",
+        "kcal": 100,
+        "protein": 7,
+        "carbs": 9,
+        "fat": 6
+      },
+      {
+        "desc": "~16:04 (photo of the order screen) Wawa Oven Roasted Turkey Hoagie on a Shorti roll: single turkey (not double), not toasted, no cheese, spicy mustard, shredded lettuce, tomato, onion, pickles, sweet peppers. Wawa screen: 400 kcal total (roll 240). Protein/carbs/fat estimated from third-party plain-turkey-Shorti data (~27P). ALLERGY: the order included SWEET PEPPERS (bell pepper); Adam was asked whether he picked them off.",
+        "at": "2026-12-23T16:04",
+        "kcal": 400,
+        "protein": 27,
+        "carbs": 52,
+        "fat": 6
+      }
+    ],
+    "notes": "No meal plan drafted for 12/23."
   }
 ]
