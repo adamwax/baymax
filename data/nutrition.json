@@ -10058,10 +10058,10 @@
   },
   {
     "date": "2026-12-22",
-    "kcal": 2284,
-    "protein": 179,
-    "carbs": 191,
-    "fat": 84,
+    "kcal": 2340,
+    "protein": 176,
+    "carbs": 202,
+    "fat": 88,
     "meals": [],
     "method": "reported-as-eaten. DAY CLOSED.",
     "deviations": [
@@ -10115,6 +10115,14 @@
         "fat": 0
       },
       {
+        "desc": "Earlier today (time not reported) 1 Ghirardelli chocolate square (~10.6g; flavor not given). ESTIMATED ~60 kcal / 1P / 6C / 4F. Allergy note: several Ghirardelli squares carry a 'may contain tree nuts' warning; flavor unknown.",
+        "at": "2026-12-22T15:00",
+        "kcal": 60,
+        "protein": 1,
+        "carbs": 6,
+        "fat": 4
+      },
+      {
         "desc": "~17:35 Pre-lift: 78g Ben's Original Ready Rice Jasmine total (weighed: 63g + 15g second helping, from a 241g pouch; ~163g left for dinner). From untracked home stock (Adam: lots of Ready Rice on hand, not in inventory).",
         "at": "2026-12-22T17:35",
         "items": [
@@ -10130,7 +10138,7 @@
         "fat": 2
       },
       {
-        "desc": "~21:15 Dinner (replaces nothing; no plan drafted for 12/22): 230g cooked 85/15 ground beef, weighed = finishes the 12/19 pack, logged as 310g raw-equivalent (~74% cooked yield) + 1 full 241g Ben's Original Ready Rice Jasmine pouch (untracked home stock) + 300g Fairlife fat-free. Creatine + D3 with this meal.",
+        "desc": "~21:15 Dinner (replaces nothing; no plan drafted for 12/22): 230g cooked 85/15 ground beef, weighed = finishes the 12/19 pack, logged as 310g raw-equivalent (~74% cooked yield) + 1 full 241g Ben's Original Ready Rice Jasmine pouch (untracked home stock) + 150g Fairlife fat-free (cut from 300 to offset the square + teriyaki) + ~3 Tbsp (54g) Kikkoman teriyaki on the beef/rice (Adam's estimate; 'earlier', assumed with dinner). Creatine + D3 with this meal.",
         "at": "2026-12-22T21:15",
         "items": [
           {
@@ -10145,13 +10153,18 @@
           },
           {
             "food": "fairlife-milk-fat-free",
-            "g": 300,
+            "g": 150,
+            "at": "2026-12-22T21:15"
+          },
+          {
+            "food": "teriyaki-kikkoman",
+            "g": 54,
             "at": "2026-12-22T21:15"
           }
         ],
-        "kcal": 1142,
-        "protein": 80,
-        "carbs": 80,
+        "kcal": 1138,
+        "protein": 76,
+        "carbs": 85,
         "fat": 53
       }
     ],
