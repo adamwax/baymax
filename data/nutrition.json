@@ -10058,12 +10058,12 @@
   },
   {
     "date": "2026-12-22",
-    "kcal": 1142,
-    "protein": 99,
-    "carbs": 111,
-    "fat": 31,
+    "kcal": 2284,
+    "protein": 179,
+    "carbs": 191,
+    "fat": 84,
     "meals": [],
-    "method": "reported-as-eaten. DAY OPEN.",
+    "method": "reported-as-eaten. DAY CLOSED.",
     "deviations": [
       {
         "desc": "~10:30 (time est.; before the Lions Gate lunch) Fage bowl: 250g Fage BestSelf 0% lactose-free plain Greek yogurt + 30g Cascadian Farm No Added Sugar Blueberry Vanilla Granola + 25g Honey.",
@@ -10128,8 +10128,33 @@
         "protein": 2,
         "carbs": 23,
         "fat": 2
+      },
+      {
+        "desc": "~21:15 Dinner (replaces nothing; no plan drafted for 12/22): 230g cooked 85/15 ground beef, weighed = finishes the 12/19 pack, logged as 310g raw-equivalent (~74% cooked yield) + 1 full 241g Ben's Original Ready Rice Jasmine pouch (untracked home stock) + 300g Fairlife fat-free. Creatine + D3 with this meal.",
+        "at": "2026-12-22T21:15",
+        "items": [
+          {
+            "food": "ground-beef-85",
+            "g": 310,
+            "at": "2026-12-22T21:15"
+          },
+          {
+            "food": "ready-rice-jasmine",
+            "g": 241,
+            "at": "2026-12-22T21:15"
+          },
+          {
+            "food": "fairlife-milk-fat-free",
+            "g": 300,
+            "at": "2026-12-22T21:15"
+          }
+        ],
+        "kcal": 1142,
+        "protein": 80,
+        "carbs": 80,
+        "fat": 53
       }
     ],
-    "notes": "No meal plan drafted for 12/22. Lions Gate sandwich macros estimated from photo (no published nutrition)."
+    "notes": "No meal plan drafted for 12/22. Lions Gate sandwich macros estimated from photo (no published nutrition). Dinner: beef + full rice pouch + Fairlife; 163g rice left over from the pre-lift pouch."
   }
 ]
