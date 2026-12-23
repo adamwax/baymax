@@ -9977,12 +9977,12 @@
   },
   {
     "date": "2026-12-21",
-    "kcal": 1057,
-    "protein": 64,
-    "carbs": 124,
-    "fat": 35,
+    "kcal": 2307,
+    "protein": 170,
+    "carbs": 168,
+    "fat": 107,
     "meals": [],
-    "method": "reported-as-eaten. DAY OPEN.",
+    "method": "reported-as-eaten. DAY CLOSED.",
     "deviations": [
       {
         "desc": "13:33 Fage bowl (honey, granola, fruit) per the plan: 250g Fage BestSelf 0% lactose-free plain Greek yogurt + 35g Cascadian Farm No Added Sugar Blueberry Vanilla Granola + 25g Honey.",
@@ -10028,8 +10028,108 @@
         "protein": 35,
         "carbs": 72,
         "fat": 29
+      },
+      {
+        "desc": "13:52 Quest Nacho Cheese Tortilla Style Protein Chips, 1 bag (32g / 1.1 oz). Unplanned snack right after lunch. Label per questnutrition.com: 150 kcal, 18g protein, 5g carbs (1g fiber), 6g fat. Milk protein/whey/caseinate; paprika color (safe). No nuts, peanuts, pea or legume protein on the label.",
+        "at": "2026-12-21T13:52",
+        "kcal": 150,
+        "protein": 18,
+        "carbs": 5,
+        "fat": 6
+      },
+      {
+        "desc": "16:35 Latte, 12 oz with whole milk (single espresso shot, no syrup reported). Estimated from a Starbucks Tall latte with whole milk: ~180 kcal / 10P / 15C / 9F, ~75 mg caffeine. The day's only caffeine.",
+        "at": "2026-12-21T16:35",
+        "kcal": 180,
+        "protein": 10,
+        "carbs": 15,
+        "fat": 9
+      },
+      {
+        "desc": "21:08 Chick-fil-A (replaces planned chicken + Rao's pasta dinner; Applebee's skipped): 12-ct Grilled Nuggets (~200 kcal / 38P) + Cobb Salad with its standard fried nuggets and all toppings EXCEPT the crispy red bell peppers (Adam did not eat them; bell pepper allergy), + 1 Garden Herb Ranch. CORRECTED: chick-fil-a.com/menu/cobb-salad lists 830 kcal / 60F / 31C / 41P INCLUDING the default Avocado Lime Ranch (310) and crispy bell peppers (80). Base salad w/o those = ~440 kcal / 23.5F / 20C / 39P; + Garden Herb Ranch 280 kcal (~29F/2C/1P) = ~720; + 12-ct grilled ~200 kcal / 38P / 2C / 4.5F. Meal ~920 kcal. First pass (1,230) double-counted the dressing. Breaded nuggets are fried in peanut oil; Adam says refined peanut oil is fine for him.",
+        "at": "2026-12-21T21:08",
+        "kcal": 920,
+        "protein": 78,
+        "carbs": 24,
+        "fat": 57
       }
     ],
-    "notes": ""
+    "notes": "Unplanned: Quest chips, 12 oz whole-milk latte, Chick-fil-A dinner (replaced chicken Rao's pasta). Skipped: pre-lift grapes, Chobani + eggs, nightcap. No lift (Upper A moved to 12/22)."
+  },
+  {
+    "date": "2026-12-22",
+    "kcal": 1142,
+    "protein": 99,
+    "carbs": 111,
+    "fat": 31,
+    "meals": [],
+    "method": "reported-as-eaten. DAY OPEN.",
+    "deviations": [
+      {
+        "desc": "~10:30 (time est.; before the Lions Gate lunch) Fage bowl: 250g Fage BestSelf 0% lactose-free plain Greek yogurt + 30g Cascadian Farm No Added Sugar Blueberry Vanilla Granola + 25g Honey.",
+        "at": "2026-12-22T10:30",
+        "items": [
+          {
+            "food": "fage-bestself-0",
+            "g": 250,
+            "at": "2026-12-22T10:30"
+          },
+          {
+            "food": "granola-cascadian-blueberry",
+            "g": 30,
+            "at": "2026-12-22T10:30"
+          },
+          {
+            "food": "honey",
+            "g": 25,
+            "at": "2026-12-22T10:30"
+          }
+        ],
+        "kcal": 335,
+        "protein": 29,
+        "carbs": 49,
+        "fat": 5
+      },
+      {
+        "desc": "~13:10 (photo time) Lions Gate prepared grilled chicken sandwich: grilled chicken breast (~150g cooked, est. from photo) on a brioche bun with romaine, tomato, red onion; no cheese or sauce visible. No published nutrition found for Lions Gate, so estimated: chicken ~250 kcal/46P/6F, brioche bun ~70g ~230 kcal/7P/36C/6F, veg ~15 kcal, cooking oil/marinade allowance ~35 kcal. Allergy-check: no bell pepper visible; no nut/fish ingredients apparent (prepared food, label not seen).",
+        "at": "2026-12-22T13:10",
+        "kcal": 530,
+        "protein": 55,
+        "carbs": 38,
+        "fat": 14
+      },
+      {
+        "desc": "~13:10 2 hard-boiled eggs, large, from the same Lions Gate grab-and-go container (photo shows a 4-egg tub; Adam reports eating 2). Not from home stock. USDA: ~72 kcal / 6.3P / 0.4C / 4.8F each.",
+        "at": "2026-12-22T13:10",
+        "kcal": 145,
+        "protein": 13,
+        "carbs": 1,
+        "fat": 10
+      },
+      {
+        "desc": "Afternoon (time not reported) Bloom Sparkling Energy, 12 fl oz can (label: 10 kcal, 0g sugar, 180 mg caffeine).",
+        "at": "2026-12-22T14:00",
+        "kcal": 10,
+        "protein": 0,
+        "carbs": 0,
+        "fat": 0
+      },
+      {
+        "desc": "~17:35 Pre-lift: 78g Ben's Original Ready Rice Jasmine total (weighed: 63g + 15g second helping, from a 241g pouch; ~163g left for dinner). From untracked home stock (Adam: lots of Ready Rice on hand, not in inventory).",
+        "at": "2026-12-22T17:35",
+        "items": [
+          {
+            "food": "ready-rice-jasmine",
+            "g": 78,
+            "at": "2026-12-22T17:35"
+          }
+        ],
+        "kcal": 122,
+        "protein": 2,
+        "carbs": 23,
+        "fat": 2
+      }
+    ],
+    "notes": "No meal plan drafted for 12/22. Lions Gate sandwich macros estimated from photo (no published nutrition)."
   }
 ]

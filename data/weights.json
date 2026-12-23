@@ -14909,6 +14909,98 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "type": "upper",
+      "gym": "la fitness glassboro",
+      "notes": "Upper A (heavy), ~6-7 PM (moved from 12/21). Pre-lift: 78g Ready Rice ~5:35 + Bloom earlier. Bench 185x6 matched last week (175 back-off 6 vs 7). Laterals moved up to 30s; pushdown 72.5 new top weight. Cable curl logged as 12/33 in notes (typo for 12/22).",
+      "exercises": [
+        {
+          "name": "Bench Press",
+          "sets": [
+            {
+              "lb": 185,
+              "reps": [
+                6
+              ]
+            },
+            {
+              "lb": 175,
+              "reps": [
+                6,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Chest-Supported Row",
+          "sets": [
+            {
+              "lb": 170,
+              "reps": [
+                10,
+                8,
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Lat Pulldown",
+          "sets": [
+            {
+              "lb": 165,
+              "reps": [
+                10,
+                7,
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "name": "DB Lateral Raise",
+          "sets": [
+            {
+              "lb": 30,
+              "perSide": true,
+              "reps": [
+                10,
+                9,
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Tricep Pushdown",
+          "sets": [
+            {
+              "lb": 72.5,
+              "reps": [
+                12,
+                9,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Cable Curl",
+          "sets": [
+            {
+              "lb": 67.5,
+              "reps": [
+                7,
+                5,
+                2
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
