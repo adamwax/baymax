@@ -10277,10 +10277,10 @@
   },
   {
     "date": "2026-12-24",
-    "kcal": 247,
-    "protein": 20,
-    "carbs": 36,
-    "fat": 4,
+    "kcal": 988,
+    "protein": 80,
+    "carbs": 113,
+    "fat": 23,
     "meals": [],
     "method": "deviations (no plan drafted)",
     "deviations": [
@@ -10308,6 +10308,36 @@
         "protein": 20,
         "carbs": 36,
         "fat": 4
+      },
+      {
+        "desc": "~13:45 Post-lift lunch: 230g raw chicken breast (NJ home stock, untracked), cubed, cooked in ~½ Tbsp (7g) refined avocado oil + 1 full 241g Ben's Original Ready Rice Jasmine pouch + ~2 Tbsp (30g) Kikkoman teriyaki. Amounts from the 13:11 plan; eaten but not confirmed in chat until 18:10, time approximate.",
+        "at": "2026-12-24T13:45",
+        "items": [
+          {
+            "food": "chicken-breast-raw",
+            "g": 230,
+            "at": "2026-12-24T13:45"
+          },
+          {
+            "food": "ready-rice-jasmine",
+            "g": 241,
+            "at": "2026-12-24T13:45"
+          },
+          {
+            "food": "avocado-oil",
+            "g": 7,
+            "at": "2026-12-24T13:45"
+          },
+          {
+            "food": "teriyaki-kikkoman",
+            "g": 30,
+            "at": "2026-12-24T13:45"
+          }
+        ],
+        "kcal": 741,
+        "protein": 60,
+        "carbs": 77,
+        "fat": 19
       }
     ],
     "notes": "No meal plan drafted for 12/24."
