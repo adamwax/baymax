@@ -10172,10 +10172,10 @@
   },
   {
     "date": "2026-12-23",
-    "kcal": 1265,
-    "protein": 102,
-    "carbs": 150,
-    "fat": 32,
+    "kcal": 1920,
+    "protein": 176,
+    "carbs": 204,
+    "fat": 49,
     "meals": [],
     "method": "reported-as-eaten.",
     "deviations": [
@@ -10227,8 +10227,36 @@
         "protein": 38,
         "carbs": 33,
         "fat": 14
+      },
+      {
+        "desc": "~22:15 (time est., after pickleball) Chipotle bowl, second half: same bowl as the 19:30 entry (white rice, double chicken, queso, corn salsa, romaine), 50% of ~775 kcal / 76P. Creatine 5g + D3 5,000 IU taken tonight.",
+        "at": "2026-12-23T22:15",
+        "kcal": 388,
+        "protein": 38,
+        "carbs": 33,
+        "fat": 14
+      },
+      {
+        "desc": "~22:30 Nightcap (no granola): 300g Fairlife (logged as fat-free, the variant used recently; type not stated) + 1 Chobani 20g Protein drink (logged as Strawberries & Cream, 296g; flavor not stated).",
+        "at": "2026-12-23T22:30",
+        "items": [
+          {
+            "food": "fairlife-milk-fat-free",
+            "g": 300,
+            "at": "2026-12-23T22:30"
+          },
+          {
+            "food": "chobani-20g-strawberry",
+            "g": 296,
+            "at": "2026-12-23T22:30"
+          }
+        ],
+        "kcal": 267,
+        "protein": 36,
+        "carbs": 21,
+        "fat": 3
       }
     ],
-    "notes": "No meal plan drafted for 12/23."
+    "notes": "No meal plan drafted for 12/23. Day closed: Wawa + Chipotle split around 8-10 PM pickleball."
   }
 ]
