@@ -15001,6 +15001,57 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-24",
+      "type": "upper",
+      "gym": "la fitness glassboro",
+      "notes": "Pull with Joey, ~11:00-11:50 (gym closed at noon, Christmas Eve). Deload week. Planned 2 sets of hack squat first; not reported, so not logged. Pre-lift: small Fage bowl ~10:40. Plate-loaded row is a new machine (not the Chest-Supported Row at 170).",
+      "exercises": [
+        {
+          "name": "Plate-Loaded Row",
+          "sets": [
+            {
+              "lb": 315,
+              "reps": [
+                8,
+                8,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Lat Pulldown",
+          "sets": [
+            {
+              "lb": 165,
+              "reps": [
+                10,
+                7,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Bicep Curl Machine",
+          "sets": [
+            {
+              "lb": 110,
+              "reps": [
+                10
+              ]
+            },
+            {
+              "lb": 130,
+              "reps": [
+                6
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
