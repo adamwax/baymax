@@ -10277,10 +10277,10 @@
   },
   {
     "date": "2026-12-24",
-    "kcal": 988,
-    "protein": 80,
-    "carbs": 113,
-    "fat": 23,
+    "kcal": 1131,
+    "protein": 93,
+    "carbs": 114,
+    "fat": 33,
     "meals": [],
     "method": "deviations (no plan drafted)",
     "deviations": [
@@ -10338,6 +10338,21 @@
         "protein": 60,
         "carbs": 77,
         "fat": 19
+      },
+      {
+        "desc": "~18:20 Pre-dinner: 2 hard-boiled eggs (gift from Lions Gate, 12/22).",
+        "at": "2026-12-24T18:20",
+        "items": [
+          {
+            "food": "egg",
+            "g": 100,
+            "at": "2026-12-24T18:20"
+          }
+        ],
+        "kcal": 143,
+        "protein": 13,
+        "carbs": 1,
+        "fat": 10
       }
     ],
     "notes": "No meal plan drafted for 12/24."
