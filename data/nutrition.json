@@ -10172,10 +10172,10 @@
   },
   {
     "date": "2026-12-23",
-    "kcal": 877,
-    "protein": 64,
-    "carbs": 117,
-    "fat": 18,
+    "kcal": 1265,
+    "protein": 102,
+    "carbs": 150,
+    "fat": 32,
     "meals": [],
     "method": "reported-as-eaten.",
     "deviations": [
@@ -10219,6 +10219,14 @@
         "protein": 27,
         "carbs": 52,
         "fat": 6
+      },
+      {
+        "desc": "~19:30 (time est.) Chipotle bowl, HALF eaten: white rice, double chicken, queso blanco, roasted chili-corn salsa, romaine. Full bowl est. ~775 kcal / 76P / 66C / 27F (Chipotle published per-portion values, from memory); this entry is 50%. Other half saved for after pickleball.",
+        "at": "2026-12-23T19:30",
+        "kcal": 388,
+        "protein": 38,
+        "carbs": 33,
+        "fat": 14
       }
     ],
     "notes": "No meal plan drafted for 12/23."
