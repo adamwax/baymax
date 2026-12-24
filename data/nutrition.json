@@ -10172,10 +10172,10 @@
   },
   {
     "date": "2026-12-23",
-    "kcal": 1995,
-    "protein": 176.5,
-    "carbs": 215.5,
-    "fat": 52,
+    "kcal": 2095,
+    "protein": 177.5,
+    "carbs": 225.5,
+    "fat": 58,
     "meals": [],
     "method": "reported-as-eaten.",
     "deviations": [
@@ -10263,8 +10263,53 @@
         "protein": 0.5,
         "carbs": 11.5,
         "fat": 3
+      },
+      {
+        "desc": "~00:55 12/24 (before bed, counted to 12/23) SkinnyPop Original, 100-calorie snack bag (0.65 oz). Label approx: 100 kcal / 1P / 10C / 6F. Sunflower oil; brand says peanut- and tree-nut-free.",
+        "at": "2026-12-24T00:55",
+        "kcal": 100,
+        "protein": 1,
+        "carbs": 10,
+        "fat": 6
       }
     ],
     "notes": "No meal plan drafted for 12/23. Day closed: Wawa + Chipotle split around 8-10 PM pickleball."
+  },
+  {
+    "date": "2026-12-24",
+    "kcal": 247,
+    "protein": 20,
+    "carbs": 36,
+    "fat": 4,
+    "meals": [],
+    "method": "deviations (no plan drafted)",
+    "deviations": [
+      {
+        "desc": "~10:40 Small pre-lift Fage bowl: 170g Fage BestSelf 0% + 17g honey (10:1) + 25g Cascadian granola.",
+        "at": "2026-12-24T10:40",
+        "items": [
+          {
+            "food": "fage-bestself-0",
+            "g": 170,
+            "at": "2026-12-24T10:40"
+          },
+          {
+            "food": "honey",
+            "g": 17,
+            "at": "2026-12-24T10:40"
+          },
+          {
+            "food": "granola-cascadian-blueberry",
+            "g": 25,
+            "at": "2026-12-24T10:40"
+          }
+        ],
+        "kcal": 247,
+        "protein": 20,
+        "carbs": 36,
+        "fat": 4
+      }
+    ],
+    "notes": "No meal plan drafted for 12/24."
   }
 ]
