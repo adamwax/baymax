@@ -10172,10 +10172,10 @@
   },
   {
     "date": "2026-12-23",
-    "kcal": 1920,
-    "protein": 176,
-    "carbs": 204,
-    "fat": 49,
+    "kcal": 1995,
+    "protein": 176.5,
+    "carbs": 215.5,
+    "fat": 52,
     "meals": [],
     "method": "reported-as-eaten.",
     "deviations": [
@@ -10254,6 +10254,14 @@
         "kcal": 267,
         "protein": 36,
         "carbs": 21,
+        "fat": 3
+      },
+      {
+        "desc": "~00:50 12/24 (before bed, counted to 12/23) 1 Keebler Vienna Fingers cookie (~15.5g). Label: 150 kcal / 1P / 23C / 6F per 2 cookies (31g); this entry is half that. Allergens per retailer listings: wheat, soy, may contain milk; no peanut/tree-nut statement found online, so Adam was told to check the package.",
+        "at": "2026-12-24T00:50",
+        "kcal": 75,
+        "protein": 0.5,
+        "carbs": 11.5,
         "fat": 3
       }
     ],
