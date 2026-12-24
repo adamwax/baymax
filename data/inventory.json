@@ -2651,6 +2651,16 @@
       "where": "freezer",
       "to": "fridge",
       "source": "chat"
+    },
+    {
+      "id": "k270",
+      "at": "2026-12-22",
+      "type": "buy",
+      "food": "egg",
+      "g": 100,
+      "where": "fridge",
+      "source": "gift",
+      "note": "2 hard-boiled eggs from Lions Gate (grandma visit), in shell; HB eggs keep ~7d → eat by 12/29"
     }
   ],
   "legacy": [
