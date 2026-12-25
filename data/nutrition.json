@@ -10277,10 +10277,10 @@
   },
   {
     "date": "2026-12-24",
-    "kcal": 1131,
-    "protein": 93,
-    "carbs": 114,
-    "fat": 33,
+    "kcal": 1901,
+    "protein": 144,
+    "carbs": 169,
+    "fat": 72,
     "meals": [],
     "method": "deviations (no plan drafted)",
     "deviations": [
@@ -10353,6 +10353,14 @@
         "protein": 13,
         "carbs": 1,
         "fat": 10
+      },
+      {
+        "desc": "~18:40 Christmas Eve dinner at home (Mom cooked; family food, not kitchen stock, so macros only): 140g Kosher Experience cooked brisket (~350/39P, est. from USDA lean braised brisket + sauce; no label found) + ~150g ShopRite white oven potatoes roasted in a little oil (~195/4P) + 1 King's Hawaiian roll (90/3P, label) + ~150g brussels sprouts roasted in a little oil (~135/5P). Oil (~1 Tbsp total) included in the side estimates.",
+        "at": "2026-12-24T18:40",
+        "kcal": 770,
+        "protein": 51,
+        "carbs": 55,
+        "fat": 39
       }
     ],
     "notes": "No meal plan drafted for 12/24."
