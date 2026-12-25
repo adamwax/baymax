@@ -10277,9 +10277,9 @@
   },
   {
     "date": "2026-12-24",
-    "kcal": 2171,
+    "kcal": 2261,
     "protein": 165,
-    "carbs": 193,
+    "carbs": 215,
     "fat": 81,
     "meals": [],
     "method": "deviations (no plan drafted)",
@@ -10384,6 +10384,14 @@
         "protein": 1,
         "carbs": 10,
         "fat": 6
+      },
+      {
+        "desc": "~23:00 (movie / after, counted to 12/24) 2 Apple & Eve fruit strips (14g each, flavor unknown). Label: 45 kcal each, 0 fat, ~11C, 0P per strip.",
+        "at": "2026-12-24T23:00",
+        "kcal": 90,
+        "protein": 0,
+        "carbs": 22,
+        "fat": 0
       }
     ],
     "notes": "No meal plan drafted for 12/24. Day closed at the movie (Adam: 'then im good')."
