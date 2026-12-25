@@ -10403,5 +10403,32 @@
       }
     ],
     "notes": "No meal plan drafted for 12/24. Day closed at the movie (Adam: 'then im good'). Supps taken (creatine + D3 + magnesium)."
+  },
+  {
+    "date": "2026-12-25",
+    "kcal": 390,
+    "protein": 34,
+    "carbs": 47,
+    "fat": 8,
+    "meals": [],
+    "method": "deviations (no plan drafted)",
+    "deviations": [
+      {
+        "desc": "~13:15 Wake-up bowl: 2 Oikos 15g-protein cups, purple/mixed berry (Adam called them 'Oikos Pro 15g'. 15g protein = Triple Zero label, ~90 kcal/15P/7C/0F each. Macros only, flavor/line unconfirmed, so k258 Oikos Pro lot NOT subtracted) + 50g Cascadian granola.",
+        "at": "2026-12-25T13:15",
+        "items": [
+          {
+            "food": "granola-cascadian-blueberry",
+            "g": 50,
+            "at": "2026-12-25T13:15"
+          }
+        ],
+        "kcal": 390,
+        "protein": 34,
+        "carbs": 47,
+        "fat": 8
+      }
+    ],
+    "notes": "Christmas. Dinner 18:15 Samurai Japanese Hibachi (Glassboro), movie 20:45 Voorhees. No lift (deload; pull 12/24); zone-2 cardio planned."
   }
 ]
