@@ -10277,10 +10277,10 @@
   },
   {
     "date": "2026-12-24",
-    "kcal": 1901,
-    "protein": 144,
-    "carbs": 169,
-    "fat": 72,
+    "kcal": 2071,
+    "protein": 164,
+    "carbs": 183,
+    "fat": 75,
     "meals": [],
     "method": "deviations (no plan drafted)",
     "deviations": [
@@ -10361,6 +10361,21 @@
         "protein": 51,
         "carbs": 55,
         "fat": 39
+      },
+      {
+        "desc": "~19:45 Chobani 20g Protein drink, Strawberries & Cream (10 fl oz), on the way to the movie. Today's one.",
+        "at": "2026-12-24T19:45",
+        "items": [
+          {
+            "food": "chobani-20g-strawberry",
+            "g": 296,
+            "at": "2026-12-24T19:45"
+          }
+        ],
+        "kcal": 170,
+        "protein": 20,
+        "carbs": 14,
+        "fat": 3
       }
     ],
     "notes": "No meal plan drafted for 12/24."
