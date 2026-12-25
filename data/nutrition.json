@@ -10277,10 +10277,10 @@
   },
   {
     "date": "2026-12-24",
-    "kcal": 2071,
-    "protein": 164,
-    "carbs": 183,
-    "fat": 75,
+    "kcal": 2171,
+    "protein": 165,
+    "carbs": 193,
+    "fat": 81,
     "meals": [],
     "method": "deviations (no plan drafted)",
     "deviations": [
@@ -10376,8 +10376,16 @@
         "protein": 20,
         "carbs": 14,
         "fat": 3
+      },
+      {
+        "desc": "~20:30 SkinnyPop Original, 100-calorie snack bag (0.65 oz), at the movie. Label approx: 100 kcal / 1P / 10C / 6F.",
+        "at": "2026-12-24T20:30",
+        "kcal": 100,
+        "protein": 1,
+        "carbs": 10,
+        "fat": 6
       }
     ],
-    "notes": "No meal plan drafted for 12/24."
+    "notes": "No meal plan drafted for 12/24. Day closed at the movie (Adam: 'then im good')."
   }
 ]
