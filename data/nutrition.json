@@ -10277,10 +10277,10 @@
   },
   {
     "date": "2026-12-24",
-    "kcal": 2261,
-    "protein": 165,
-    "carbs": 215,
-    "fat": 81,
+    "kcal": 2351,
+    "protein": 168,
+    "carbs": 230,
+    "fat": 83,
     "meals": [],
     "method": "deviations (no plan drafted)",
     "deviations": [
@@ -10392,6 +10392,14 @@
         "protein": 0,
         "carbs": 22,
         "fat": 0
+      },
+      {
+        "desc": "~00:30 12/25 (before bed, counted to 12/24) 1 King's Hawaiian Original sweet roll (28g). Label: 90 kcal / 3P / 15C / 2F.",
+        "at": "2026-12-25T00:30",
+        "kcal": 90,
+        "protein": 3,
+        "carbs": 15,
+        "fat": 2
       }
     ],
     "notes": "No meal plan drafted for 12/24. Day closed at the movie (Adam: 'then im good'). Supps taken (creatine + D3 + magnesium)."
