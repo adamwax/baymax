@@ -10472,9 +10472,9 @@
   },
   {
     "date": "2026-12-26",
-    "kcal": 170,
-    "protein": 20,
-    "carbs": 14,
+    "kcal": 235,
+    "protein": 21,
+    "carbs": 30,
     "fat": 3,
     "meals": [],
     "method": "deviations (no plan drafted)",
@@ -10493,6 +10493,14 @@
         "protein": 20,
         "carbs": 14,
         "fat": 3
+      },
+      {
+        "desc": "~11:45 1 medium orange (peeled, ~140g edible; looked like a Cara Cara) at Grandma's. USDA ~47 kcal/100g.",
+        "at": "2026-12-26T11:45",
+        "kcal": 65,
+        "protein": 1,
+        "carbs": 16,
+        "fat": 0
       }
     ],
     "notes": "Planned: Lower B deload + 30 min zone-2 at LA Fitness Glassboro, then ShopRite Mullica Hill (no meat)."
