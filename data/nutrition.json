@@ -10406,9 +10406,9 @@
   },
   {
     "date": "2026-12-25",
-    "kcal": 2382,
-    "protein": 185,
-    "carbs": 212,
+    "kcal": 2350,
+    "protein": 180,
+    "carbs": 210,
     "fat": 87,
     "meals": [],
     "method": "deviations (no plan drafted)",
@@ -10445,18 +10445,18 @@
         "fat": 0
       },
       {
-        "desc": "~01:00 12/26 (nightcap, counted to 12/25) 500g Fairlife fat-free milk, chosen over the Chobani (more protein per kcal and more volume; munchies). Creatine + D3 + magnesium taken with it.",
+        "desc": "~01:00 12/26 (nightcap, counted to 12/25) 400g Fairlife fat-free milk, chosen over the Chobani (more protein per kcal and more volume; munchies). Creatine + D3 + magnesium taken with it.",
         "at": "2026-12-26T01:00",
         "items": [
           {
             "food": "fairlife-milk-fat-free",
-            "g": 500,
+            "g": 400,
             "at": "2026-12-26T01:00"
           }
         ],
-        "kcal": 162,
-        "protein": 26,
-        "carbs": 12,
+        "kcal": 130,
+        "protein": 21,
+        "carbs": 10,
         "fat": 0
       }
     ],
