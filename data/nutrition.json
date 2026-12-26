@@ -10406,10 +10406,10 @@
   },
   {
     "date": "2026-12-25",
-    "kcal": 390,
-    "protein": 34,
-    "carbs": 47,
-    "fat": 8,
+    "kcal": 2190,
+    "protein": 159,
+    "carbs": 194,
+    "fat": 87,
     "meals": [],
     "method": "deviations (no plan drafted)",
     "deviations": [
@@ -10427,6 +10427,14 @@
         "protein": 34,
         "carbs": 47,
         "fat": 8
+      },
+      {
+        "desc": "~18:15 Samurai Japanese Hibachi (Glassboro), chicken & steak hibachi dinner, estimated from 6 photos (no published nutrition; fried rice/noodle density from Benihana's 2025 PDF): 2 clear mushroom/scallion soups (~40) + small iceberg salad with ginger dressing (~90/1P) + ~8 edamame pods (~30/3P) + ~1¼ cup (~190g) fried rice (~415/8P) + ~1½ cup (~200g) hibachi noodles (~340/10P) + ~115g cooked steak cubes (~260/32P) + ~160g cooked chicken (~300/50P) + ~5 shrimp (~75/15P) + ~200g hibachi veg: zucchini/onion/broccoli/carrot/mushroom (~130/4P) + ginger and yum yum dipping sauces (~120, assumed 1 Tbsp yum yum + 2 Tbsp ginger). Assumes the whole plate was eaten. Allergy asks: no peas in the rice, cook before fish, no bell peppers.",
+        "at": "2026-12-25T18:15",
+        "kcal": 1800,
+        "protein": 125,
+        "carbs": 147,
+        "fat": 79
       }
     ],
     "notes": "Christmas. Dinner 18:15 Samurai Japanese Hibachi (Glassboro), movie 20:45 Voorhees. No lift (deload; pull 12/24); zone-2 cardio planned."
