@@ -10406,10 +10406,10 @@
   },
   {
     "date": "2026-12-25",
-    "kcal": 2350,
-    "protein": 180,
-    "carbs": 210,
-    "fat": 87,
+    "kcal": 2590,
+    "protein": 183,
+    "carbs": 242,
+    "fat": 99,
     "meals": [],
     "method": "deviations (no plan drafted)",
     "deviations": [
@@ -10458,6 +10458,14 @@
         "protein": 21,
         "carbs": 10,
         "fat": 0
+      },
+      {
+        "desc": "~01:30 12/26 (late cravings, counted to 12/25) 1 Kellogg's Rice Krispies Treat original (22g, label ~90 kcal/1P/17C/2F) + 28g SkinnyPop Original (label 1 oz = 150 kcal/2P/15C/10F).",
+        "at": "2026-12-26T01:30",
+        "kcal": 240,
+        "protein": 3,
+        "carbs": 32,
+        "fat": 12
       }
     ],
     "notes": "Christmas. Dinner 18:15 Samurai Japanese Hibachi (Glassboro), movie 20:45 Voorhees. No lift (deload; pull 12/24). Cardio and after-dinner walk SKIPPED. No Chobani today. Supps taken with the nightcap (creatine + D3 + magnesium); D3 with fat-free milk, so absorption will be poor."
