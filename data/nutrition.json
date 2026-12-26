@@ -10472,10 +10472,10 @@
   },
   {
     "date": "2026-12-26",
-    "kcal": 235,
-    "protein": 21,
-    "carbs": 30,
-    "fat": 3,
+    "kcal": 1405,
+    "protein": 129,
+    "carbs": 110,
+    "fat": 49,
     "meals": [],
     "method": "deviations (no plan drafted)",
     "deviations": [
@@ -10501,6 +10501,30 @@
         "protein": 1,
         "carbs": 16,
         "fat": 0
+      },
+      {
+        "desc": "~13:30 Healthy Garden Café (Voorhees), buffalo grilled-chicken lettuce-wrap appetizer, 2 plates, both eaten (photo): ~17 grilled breast strips (~250g cooked, ~413/78P) in buffalo glaze (~60) on romaine + ~2 Tbsp garlic aioli (~180). Estimate; no published nutrition.",
+        "at": "2026-12-26T13:30",
+        "kcal": 640,
+        "protein": 78,
+        "carbs": 3,
+        "fat": 34
+      },
+      {
+        "desc": "~13:30 Healthy Garden Café Shrimp Teriyaki Platter (brown rice, no avocado), ate ~5/9 now. Full plate from photo: 10 large shrimp (~150g cooked, ~150/36P) + ~3 Tbsp teriyaki (~90) + ~1½ cup brown rice (~300g, ~370/8P) + side greens/tomato with vinaigrette (~70) + cooking oil (~40) = ~720/46P/99C/16F. Rest (4/9, ~320/20P) boxed for later.",
+        "at": "2026-12-26T13:30",
+        "kcal": 400,
+        "protein": 26,
+        "carbs": 55,
+        "fat": 9
+      },
+      {
+        "desc": "~14:15 Kozy Shack Original Recipe rice pudding, 1 snack cup (4 oz / 113g). Label ~130 kcal/4P/22C/3F (milk, rice, sugar, eggs; no nuts).",
+        "at": "2026-12-26T14:15",
+        "kcal": 130,
+        "protein": 4,
+        "carbs": 22,
+        "fat": 3
       }
     ],
     "notes": "Planned: Lower B deload + 30 min zone-2 at LA Fitness Glassboro, then ShopRite Mullica Hill (no meat)."
