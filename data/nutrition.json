@@ -10406,9 +10406,9 @@
   },
   {
     "date": "2026-12-25",
-    "kcal": 2190,
-    "protein": 159,
-    "carbs": 194,
+    "kcal": 2382,
+    "protein": 185,
+    "carbs": 212,
     "fat": 87,
     "meals": [],
     "method": "deviations (no plan drafted)",
@@ -10435,8 +10435,31 @@
         "protein": 125,
         "carbs": 147,
         "fat": 79
+      },
+      {
+        "desc": "~22:30 At/after the movie: a small bite of mochi (~25 kcal, flavor/filling unknown) + 1 piece sugar-free peppermint gum (~5).",
+        "at": "2026-12-25T22:30",
+        "kcal": 30,
+        "protein": 0,
+        "carbs": 6,
+        "fat": 0
+      },
+      {
+        "desc": "~01:00 12/26 (nightcap, counted to 12/25) 500g Fairlife fat-free milk, chosen over the Chobani (more protein per kcal and more volume; munchies). Creatine + D3 + magnesium taken with it.",
+        "at": "2026-12-26T01:00",
+        "items": [
+          {
+            "food": "fairlife-milk-fat-free",
+            "g": 500,
+            "at": "2026-12-26T01:00"
+          }
+        ],
+        "kcal": 162,
+        "protein": 26,
+        "carbs": 12,
+        "fat": 0
       }
     ],
-    "notes": "Christmas. Dinner 18:15 Samurai Japanese Hibachi (Glassboro), movie 20:45 Voorhees. No lift (deload; pull 12/24); zone-2 cardio planned."
+    "notes": "Christmas. Dinner 18:15 Samurai Japanese Hibachi (Glassboro), movie 20:45 Voorhees. No lift (deload; pull 12/24). Cardio and after-dinner walk SKIPPED. No Chobani today. Supps taken with the nightcap (creatine + D3 + magnesium); D3 with fat-free milk, so absorption will be poor."
   }
 ]
