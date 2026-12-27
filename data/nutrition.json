@@ -10562,10 +10562,10 @@
   },
   {
     "date": "2026-12-27",
-    "kcal": 1460,
-    "protein": 127,
-    "carbs": 157,
-    "fat": 37,
+    "kcal": 1290,
+    "protein": 107,
+    "carbs": 143,
+    "fat": 34,
     "meals": [],
     "method": "deviations (no plan drafted)",
     "deviations": [
@@ -10598,21 +10598,6 @@
         "protein": 30,
         "carbs": 56,
         "fat": 5
-      },
-      {
-        "desc": "~12:05 Chobani 20g Protein drink, Strawberries & Cream (10 fl oz). Today's one.",
-        "at": "2026-12-27T12:05",
-        "items": [
-          {
-            "food": "chobani-20g-strawberry",
-            "g": 296,
-            "at": "2026-12-27T12:05"
-          }
-        ],
-        "kcal": 170,
-        "protein": 20,
-        "carbs": 14,
-        "fat": 3
       },
       {
         "desc": "~12:30 Bloom Sparkling Energy, Peach Mango (12 fl oz can), pre-lift. Label (ShopRite/Target listings): 10 kcal, 2C (1g fiber), 0 sugar, 180 mg caffeine.",
