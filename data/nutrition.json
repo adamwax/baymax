@@ -10562,10 +10562,10 @@
   },
   {
     "date": "2026-12-27",
-    "kcal": 1290,
-    "protein": 107,
-    "carbs": 143,
-    "fat": 34,
+    "kcal": 1460,
+    "protein": 127,
+    "carbs": 157,
+    "fat": 37,
     "meals": [],
     "method": "deviations (no plan drafted)",
     "deviations": [
@@ -10646,6 +10646,21 @@
         "protein": 77,
         "carbs": 85,
         "fat": 29
+      },
+      {
+        "desc": "~18:36 Chobani 20g Protein drink, Strawberries & Cream (10 fl oz). Today's one.",
+        "at": "2026-12-27T18:36",
+        "items": [
+          {
+            "food": "chobani-20g-strawberry",
+            "g": 296,
+            "at": "2026-12-27T18:36"
+          }
+        ],
+        "kcal": 170,
+        "protein": 20,
+        "carbs": 14,
+        "fat": 3
       }
     ],
     "notes": "Planned: Upper A (5-lift split, day 1)."
