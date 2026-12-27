@@ -110,7 +110,11 @@ starts with `[baymax]`) are the day's plan — Adam cooks from them:
 - **Walk after dinner**: every day gets a `🚶 Walk after dinner (20 min)`
   event right after the dinner event (move it when dinner moves).
 - **Cardio on off days**: non-lifting days get a `🫀 Zone-2 cardio` event
-  (30+ min, HR ~125-145 or talk test), 2 per week. Lifts max 3-4 in a row.
+  (30+ min, HR ~125-145 or talk test), 2 per week. Since 12/27/2026 the
+  week is 5 lifts (Sun Upper A, Mon Lower A, Tue off, Wed Upper B, Thu
+  Lower B, Fri Upper C, Sat off; `data/goals.json` notes), and Upper C gets a
+  `🫀 4×4 intervals` event after it (4 min at HR ~165-185, 3 min easy, ×4),
+  never the day before a leg day. Lifts max 3 in a row.
 - **No same dish on consecutive days** — leftovers skip at least a day
   (Tue batch → Thu, not Wed). Daily fixtures (yogurt bowl, pre-lift
   toast, smoothie) are exempt.
