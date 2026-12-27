@@ -15052,6 +15052,80 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-26",
+      "type": "legs",
+      "gym": "wolf sewell",
+      "notes": "Lower B at W.O.L.F. Fitness Sewell, first visit (free 7-day trial), ~7:30 PM. Planned as a deload (170 hack x 10,10) but went heavier. All new machines, so loads aren't comparable to LA Fitness Glassboro. Hack squat logged under its own name for that reason. Pre-lift: Healthy Garden shrimp teriyaki + buffalo chicken ~1:30.",
+      "exercises": [
+        {
+          "name": "Hack Squat (WOLF)",
+          "sets": [
+            {
+              "lb": 180,
+              "reps": [
+                10
+              ]
+            },
+            {
+              "lb": 230,
+              "reps": [
+                10,
+                8
+              ]
+            }
+          ],
+          "notes": "W.O.L.F. Sewell hack squat machine; not the LA Fitness Hammer Strength Linear Hack Press, so not on the same progression."
+        },
+        {
+          "name": "Leg Press Calf Raises",
+          "sets": [
+            {
+              "lb": 360,
+              "reps": [
+                10,
+                8,
+                7
+              ]
+            }
+          ],
+          "notes": "W.O.L.F. leg press, different machine than the 450 at LA Fitness."
+        },
+        {
+          "name": "Hamstring Curl",
+          "sets": [
+            {
+              "lb": 140,
+              "reps": [
+                10,
+                10,
+                10
+              ]
+            }
+          ],
+          "notes": "W.O.L.F. machine."
+        },
+        {
+          "name": "Unilateral Leg Extension",
+          "sets": [
+            {
+              "lb": 130,
+              "reps": [
+                7
+              ]
+            },
+            {
+              "lb": 110,
+              "reps": [
+                8,
+                6
+              ]
+            }
+          ],
+          "notes": "W.O.L.F. machine."
+        }
+      ]
     }
   ]
 }
