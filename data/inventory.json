@@ -2661,6 +2661,60 @@
       "where": "fridge",
       "source": "gift",
       "note": "2 hard-boiled eggs from Lions Gate (grandma visit), in shell; HB eggs keep ~7d → eat by 12/29"
+    },
+    {
+      "id": "k271",
+      "at": "2026-12-27T12:03",
+      "type": "buy",
+      "food": "fage-bestself-0",
+      "g": 1814,
+      "where": "fridge",
+      "source": "shoprite"
+    },
+    {
+      "id": "k272",
+      "at": "2026-12-27T12:03",
+      "type": "buy",
+      "food": "fairlife-milk-fat-free",
+      "g": 3080,
+      "where": "fridge",
+      "source": "shoprite"
+    },
+    {
+      "id": "k273",
+      "at": "2026-12-27T12:03",
+      "type": "buy",
+      "food": "honey",
+      "g": 454,
+      "where": "pantry",
+      "source": "shoprite"
+    },
+    {
+      "id": "k274",
+      "at": "2026-12-27T12:03",
+      "type": "buy",
+      "food": "chobani-20g-strawberry",
+      "g": 1184,
+      "where": "fridge",
+      "source": "shoprite"
+    },
+    {
+      "id": "k275",
+      "at": "2026-12-27T12:03",
+      "type": "buy",
+      "food": "strawberries",
+      "g": 454,
+      "where": "fridge",
+      "source": "shoprite"
+    },
+    {
+      "id": "k276",
+      "at": "2026-12-27T12:03",
+      "type": "buy",
+      "food": "potato-roll",
+      "g": 425,
+      "where": "pantry",
+      "source": "shoprite"
     }
   ],
   "legacy": [
