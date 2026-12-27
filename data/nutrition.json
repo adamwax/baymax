@@ -10562,10 +10562,10 @@
   },
   {
     "date": "2026-12-27",
-    "kcal": 541,
-    "protein": 50,
-    "carbs": 72,
-    "fat": 8,
+    "kcal": 1460,
+    "protein": 127,
+    "carbs": 157,
+    "fat": 37,
     "meals": [],
     "method": "deviations (no plan drafted)",
     "deviations": [
@@ -10621,6 +10621,46 @@
         "protein": 0,
         "carbs": 2,
         "fat": 0
+      },
+      {
+        "desc": "~16:45 Post-lift lunch (the planned teriyaki chicken + Ready Rice, Adam added 105g Brussels sprouts and 2 eggs on the gcal event): ~230g raw chicken breast cubed in 7g refined avocado oil + 1 full 241g Ready Rice Jasmine pouch + 30g Kikkoman teriyaki + 105g Brussels sprouts + 2 Eggland's XL eggs (cooking fat for the eggs not reported).",
+        "at": "2026-12-27T16:45",
+        "items": [
+          {
+            "food": "chicken-breast-raw",
+            "g": 230,
+            "at": "2026-12-27T16:45"
+          },
+          {
+            "food": "avocado-oil",
+            "g": 7,
+            "at": "2026-12-27T16:45"
+          },
+          {
+            "food": "ready-rice-jasmine",
+            "g": 241,
+            "at": "2026-12-27T16:45"
+          },
+          {
+            "food": "teriyaki-kikkoman",
+            "g": 30,
+            "at": "2026-12-27T16:45"
+          },
+          {
+            "food": "brussels-sprouts-cooked",
+            "g": 105,
+            "at": "2026-12-27T16:45"
+          },
+          {
+            "food": "egg-eb-xl",
+            "g": 112,
+            "at": "2026-12-27T16:45"
+          }
+        ],
+        "kcal": 919,
+        "protein": 77,
+        "carbs": 85,
+        "fat": 29
       }
     ],
     "notes": "Planned: Upper A (5-lift split, day 1)."

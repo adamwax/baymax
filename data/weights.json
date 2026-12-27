@@ -15126,6 +15126,113 @@
           "notes": "W.O.L.F. machine."
         }
       ]
+    },
+    {
+      "date": "2026-12-27",
+      "type": "upper",
+      "gym": "wolf sewell",
+      "notes": "Upper A (heavy), week 1 of the 5-lift split, afternoon (moved up from 5 PM for SOTC). Gym assumed W.O.L.F. Sewell (calendar + Arsenal lateral machine). Pre-lift: Fage bowl + Chobani ~12:05, Bloom ~12:30. Slept 9h16m. Bench 185x7 is a rep PR at 185 (was 6). Laterals done on an Arsenal machine, so logged under a new name.",
+      "exercises": [
+        {
+          "name": "Bench Press",
+          "sets": [
+            {
+              "lb": 185,
+              "reps": [
+                7
+              ]
+            },
+            {
+              "lb": 175,
+              "reps": [
+                5,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Chest-Supported Row",
+          "sets": [
+            {
+              "lb": 170,
+              "reps": [
+                10,
+                8
+              ]
+            },
+            {
+              "lb": 150,
+              "reps": [
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Lat Pulldown",
+          "sets": [
+            {
+              "lb": 170,
+              "reps": [
+                6,
+                5
+              ]
+            },
+            {
+              "lb": 160,
+              "reps": [
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Lateral Raise Machine (Arsenal)",
+          "sets": [
+            {
+              "lb": 60,
+              "reps": [
+                10
+              ]
+            },
+            {
+              "lb": 70,
+              "reps": [
+                9,
+                10
+              ]
+            }
+          ],
+          "notes": "Arsenal Strength lateral raise machine with grips; not comparable to DB laterals."
+        },
+        {
+          "name": "Tricep Pushdown",
+          "sets": [
+            {
+              "lb": 72.5,
+              "reps": [
+                12,
+                10,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Cable Curl",
+          "sets": [
+            {
+              "lb": 65,
+              "reps": [
+                8,
+                6,
+                3
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

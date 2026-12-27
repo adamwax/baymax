@@ -2831,5 +2831,20 @@
       "fridgeDays": 14
     },
     "notes": "est per cup ~140 kcal / 20P / 3F / 9C (Chobani 20g Protein line); panel not read. Pre-sweetened, so only a ~5-10g honey drizzle, not 10:1. Allergy: standard ingredients are dairy-based (ultra-filtered milk, cream, vanilla, sweetener), no nut/legume/fish; read the label once to confirm."
+  },
+  {
+    "id": "brussels-sprouts-cooked",
+    "name": "Brussels sprouts, cooked",
+    "weighed": "cooked",
+    "store": "any",
+    "per100g": {
+      "kcal": 36,
+      "protein": 2.55,
+      "carbs": 7.1,
+      "fat": 0.5,
+      "fiber": 2.6
+    },
+    "allergyChecked": "2026-12-27",
+    "notes": "USDA SR Legacy values for boiled/drained, no salt (fdcId not verified). Added 12/27; roasting oil is logged separately."
   }
 ]
