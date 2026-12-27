@@ -10562,9 +10562,9 @@
   },
   {
     "date": "2026-12-27",
-    "kcal": 531,
+    "kcal": 541,
     "protein": 50,
-    "carbs": 70,
+    "carbs": 72,
     "fat": 8,
     "meals": [],
     "method": "deviations (no plan drafted)",
@@ -10613,6 +10613,14 @@
         "protein": 20,
         "carbs": 14,
         "fat": 3
+      },
+      {
+        "desc": "~12:30 Bloom Sparkling Energy, Peach Mango (12 fl oz can), pre-lift. Label (ShopRite/Target listings): 10 kcal, 2C (1g fiber), 0 sugar, 180 mg caffeine.",
+        "at": "2026-12-27T12:30",
+        "kcal": 10,
+        "protein": 0,
+        "carbs": 2,
+        "fat": 0
       }
     ],
     "notes": "Planned: Upper A (5-lift split, day 1)."
