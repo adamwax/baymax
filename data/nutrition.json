@@ -10472,10 +10472,10 @@
   },
   {
     "date": "2026-12-26",
-    "kcal": 1822,
-    "protein": 165,
-    "carbs": 161,
-    "fat": 56,
+    "kcal": 2122,
+    "protein": 186,
+    "carbs": 197,
+    "fat": 65,
     "meals": [],
     "method": "deviations (no plan drafted)",
     "deviations": [
@@ -10548,6 +10548,14 @@
         "protein": 16,
         "carbs": 7,
         "fat": 0
+      },
+      {
+        "desc": "~22:30 Late snack: 1 bag Quest Protein Chips Nacho Cheese (32g, label ~140 kcal/19P/5C/6F) + 1 Eggo Homestyle waffle (35g, label 90/2P/14C/3F) + 25g homemade blueberry jam from a farmer friend (not a kitchen-inventory lot; macros at the jam-homemade rate, ~70 kcal/17C).",
+        "at": "2026-12-26T22:30",
+        "kcal": 300,
+        "protein": 21,
+        "carbs": 36,
+        "fat": 9
       }
     ],
     "notes": "Planned: Lower B deload + 30 min zone-2 at LA Fitness Glassboro, then ShopRite Mullica Hill (no meat)."
