@@ -1812,7 +1812,7 @@
         "fiber": 9
       },
       {
-        "desc": "Pre-lift toast ~12:00 (planned 15:30, eaten early): sourdough batard 85g, honey 25g, 1 mandarin. CORRECTED 9/1 22:15 from 100g to 85g batard on Adam's weigh-in. This is the day's ONLY bread item - the 15:30 sourdough+butter+oat milk (493/13) that the midday plan moved into the pre-lift slot was NOT eaten.",
+        "desc": "Pre-lift toast ~12:05 (planned 15:30, eaten early): sourdough batard 85g, honey 25g, 1 mandarin. CORRECTED 9/1 22:15 from 100g to 85g batard on Adam's weigh-in. This is the day's ONLY bread item - the 15:30 sourdough+butter+oat milk (493/13) that the midday plan moved into the pre-lift slot was NOT eaten.",
         "kcal": 354,
         "protein": 10,
         "carbs": 76,
@@ -5376,7 +5376,7 @@
     "method": "reported-as-eaten. DAY OPEN. Breakfast skipped; planned beef rice bowl lunch replaced by a taqueria quesadilla.",
     "deviations": [
       {
-        "desc": "~12:00 Taqueria in Hayes Valley: steak (carne asada) quesadilla, light sour cream, no pico/guac. No published nutrition; ESTIMATED: ~13in flour tortilla ~320/8P/50C/8F + ~110g melted cheese ~420/26P/2C/34F + ~140g carne asada ~315/40P/0C/16F + griddle oil ~50/0P/0C/6F + ~20g sour cream ~40/1P/1C/4F.",
+        "desc": "~12:05 Taqueria in Hayes Valley: steak (carne asada) quesadilla, light sour cream, no pico/guac. No published nutrition; ESTIMATED: ~13in flour tortilla ~320/8P/50C/8F + ~110g melted cheese ~420/26P/2C/34F + ~140g carne asada ~315/40P/0C/16F + griddle oil ~50/0P/0C/6F + ~20g sour cream ~40/1P/1C/4F.",
         "at": "2026-10-30T12:00",
         "kcal": 1145,
         "protein": 75,
@@ -7600,7 +7600,7 @@
         "fat": 4
       },
       {
-        "desc": "~12:00 Lion's Gate bistro (lunch w/ Grandma & Mom, replaced honey-garlic chicken): everything bagel (~120g deli bagel) + chicken salad (~140g, mayo-based) + lettuce + tomato. Estimated from photo; macaroni salad on the table was not his.",
+        "desc": "~12:05 Lion's Gate bistro (lunch w/ Grandma & Mom, replaced honey-garlic chicken): everything bagel (~120g deli bagel) + chicken salad (~140g, mayo-based) + lettuce + tomato. Estimated from photo; macaroni salad on the table was not his.",
         "at": "2026-12-01T12:00",
         "kcal": 620,
         "protein": 34,
@@ -8518,7 +8518,7 @@
         "fat": 0
       },
       {
-        "desc": "~12:00 Chick-fil-A chicken sandwich (classic). CFA published 420 kcal/29P/41C/18F. Fried in refined peanut oil (eaten before, 11/27).",
+        "desc": "~12:05 Chick-fil-A chicken sandwich (classic). CFA published 420 kcal/29P/41C/18F. Fried in refined peanut oil (eaten before, 11/27).",
         "at": "2026-12-08T12:00",
         "kcal": 420,
         "protein": 29,
@@ -8526,7 +8526,7 @@
         "fat": 18
       },
       {
-        "desc": "~12:00 half a Chick-fil-A Sauce packet (~14g of 28g; full packet 140 kcal/0P/6C/13F).",
+        "desc": "~12:05 half a Chick-fil-A Sauce packet (~14g of 28g; full packet 140 kcal/0P/6C/13F).",
         "at": "2026-12-08T12:00",
         "kcal": 70,
         "protein": 0,
@@ -10559,5 +10559,62 @@
       }
     ],
     "notes": "Planned: Lower B deload + 30 min zone-2 at LA Fitness Glassboro, then ShopRite Mullica Hill (no meat)."
+  },
+  {
+    "date": "2026-12-27",
+    "kcal": 531,
+    "protein": 50,
+    "carbs": 70,
+    "fat": 8,
+    "meals": [],
+    "method": "deviations (no plan drafted)",
+    "deviations": [
+      {
+        "desc": "~12:05 Morning bowl: 250g Fage BestSelf 0% + 25g honey + 30g Cascadian blueberry granola + 80g strawberries.",
+        "at": "2026-12-27T12:05",
+        "items": [
+          {
+            "food": "fage-bestself-0",
+            "g": 250,
+            "at": "2026-12-27T12:05"
+          },
+          {
+            "food": "honey",
+            "g": 25,
+            "at": "2026-12-27T12:05"
+          },
+          {
+            "food": "granola-cascadian-blueberry",
+            "g": 30,
+            "at": "2026-12-27T12:05"
+          },
+          {
+            "food": "strawberries",
+            "g": 80,
+            "at": "2026-12-27T12:05"
+          }
+        ],
+        "kcal": 361,
+        "protein": 30,
+        "carbs": 56,
+        "fat": 5
+      },
+      {
+        "desc": "~12:05 Chobani 20g Protein drink, Strawberries & Cream (10 fl oz). Today's one.",
+        "at": "2026-12-27T12:05",
+        "items": [
+          {
+            "food": "chobani-20g-strawberry",
+            "g": 296,
+            "at": "2026-12-27T12:05"
+          }
+        ],
+        "kcal": 170,
+        "protein": 20,
+        "carbs": 14,
+        "fat": 3
+      }
+    ],
+    "notes": "Planned: Upper A (5-lift split, day 1)."
   }
 ]
