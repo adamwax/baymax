@@ -10562,10 +10562,10 @@
   },
   {
     "date": "2026-12-27",
-    "kcal": 1836,
-    "protein": 155,
-    "carbs": 157,
-    "fat": 66,
+    "kcal": 2239,
+    "protein": 184,
+    "carbs": 210,
+    "fat": 75,
     "meals": [],
     "method": "deviations (no plan drafted)",
     "deviations": [
@@ -10663,17 +10663,49 @@
         "fat": 3
       },
       {
-        "desc": "Dinner: 200g lamb shoulder blade chop (bone-in, raw tray weight; Adam: 200g, not the planned 230g). Sides not reported.",
+        "desc": "~19:00 Dinner as on the gcal event but 200g lamb shoulder blade chop (raw, bone-in; Adam: 200g, not the 230-238g planned) cooked medium-well in 5g avocado oil + ~150g Brussels sprouts. 💊 creatine + D3.",
         "items": [
           {
             "food": "lamb-shoulder-chop",
-            "g": 200
+            "g": 200,
+            "at": "2026-12-27T19:00"
+          },
+          {
+            "food": "brussels-sprouts-cooked",
+            "g": 150,
+            "at": "2026-12-27T19:00"
+          },
+          {
+            "food": "avocado-oil",
+            "g": 5,
+            "at": "2026-12-27T19:00"
           }
         ],
-        "kcal": 376,
-        "protein": 28,
-        "carbs": 0,
-        "fat": 29
+        "kcal": 474,
+        "protein": 31,
+        "carbs": 11,
+        "fat": 35,
+        "at": "2026-12-27T19:00"
+      },
+      {
+        "desc": "~22:15 Nightcap: 450g Fairlife fat-free + 1 Eggo Homestyle waffle (35g, label 90/2P/14C/3F; not in foods.json) with 25g homemade jam (fridge jar).",
+        "at": "2026-12-27T22:15",
+        "items": [
+          {
+            "food": "fairlife-milk-fat-free",
+            "g": 450,
+            "at": "2026-12-27T22:15"
+          },
+          {
+            "food": "jam-homemade",
+            "g": 25,
+            "at": "2026-12-27T22:15"
+          }
+        ],
+        "kcal": 305,
+        "protein": 26,
+        "carbs": 42,
+        "fat": 3
       }
     ],
     "notes": "Planned: Upper A (5-lift split, day 1)."
