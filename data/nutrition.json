@@ -10562,10 +10562,10 @@
   },
   {
     "date": "2026-12-27",
-    "kcal": 1460,
-    "protein": 127,
+    "kcal": 1836,
+    "protein": 155,
     "carbs": 157,
-    "fat": 37,
+    "fat": 66,
     "meals": [],
     "method": "deviations (no plan drafted)",
     "deviations": [
@@ -10661,6 +10661,19 @@
         "protein": 20,
         "carbs": 14,
         "fat": 3
+      },
+      {
+        "desc": "Dinner: 200g lamb shoulder blade chop (bone-in, raw tray weight; Adam: 200g, not the planned 230g). Sides not reported.",
+        "items": [
+          {
+            "food": "lamb-shoulder-chop",
+            "g": 200
+          }
+        ],
+        "kcal": 376,
+        "protein": 28,
+        "carbs": 0,
+        "fat": 29
       }
     ],
     "notes": "Planned: Upper A (5-lift split, day 1)."
